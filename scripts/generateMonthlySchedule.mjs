@@ -197,7 +197,7 @@ async function topUpPoolFromTriviaApi(pool, minFreshNeeded) {
   ];
 
   // Fetch EASY heavily first, then MEDIUM — zero HARD questions
-  const difficultyPlan = ['easy', 'easy', 'medium', 'easy', 'medium'];
+  const difficultyPlan = ['easy', 'easy', 'medium', 'easy', 'medium', 'medium', 'easy', 'medium'];
 
   let added = 0;
   for (const diff of difficultyPlan) {
