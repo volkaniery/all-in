@@ -20,6 +20,8 @@ import {
   gameReducer,
   reconcileHydratedRunState,
 } from './engine/gameReducer';
+import { trackGameEvent } from './engine/analytics';
+import { computeRunMetrics } from './engine/shareFormatter';
 import {
   getLocalDateKey,
   loadRunState,
@@ -107,6 +109,7 @@ export const App: React.FC = () => {
     const freshDateKey = getLocalDateKey();
     soundEngine.unlockAndStartAmbient();
     soundEngine.playStartRun();
+    trackGameEvent('run_started', { dateKey: freshDateKey });
 
     setRunState((prev) => {
       const base =
@@ -205,7 +208,20 @@ export const App: React.FC = () => {
   const handleAdvanceNext = useCallback(() => {
     soundEngine.unlockAndStartAmbient();
     soundEngine.playChipTap();
-    setRunState((prev) => gameReducer(prev, { type: 'ADVANCE_NEXT' }));
+    setRunState((prev) => {
+      const next = gameReducer(prev, { type: 'ADVANCE_NEXT' });
+      if (prev.phase !== 'SUMMARY' && next.phase === 'SUMMARY') {
+        const m = computeRunMetrics(next);
+        trackGameEvent('run_completed', {
+          endReason: next.endReason ?? 'COMPLETED',
+          finalScore: m.finalScore,
+          peakBalance: m.peakBalance,
+          answered: m.answeredCount,
+          correct: m.correctCount,
+        });
+      }
+      return next;
+    });
   }, []);
 
   const handleBailOut = useCallback(() => {
@@ -213,12 +229,23 @@ export const App: React.FC = () => {
     soundEngine.playBailOut();
     setRunState((prev) => {
       const remaining = questions.slice(prev.rounds.length);
-      return gameReducer(prev, {
+      const next = gameReducer(prev, {
         type: 'BAIL_OUT',
         remainingQuestions: remaining,
         decodeAnswer: decodeQuestionAnswer,
         nowMs: Date.now(),
       });
+      if (next.phase === 'SUMMARY') {
+        const m = computeRunMetrics(next);
+        trackGameEvent('run_completed', {
+          endReason: 'BAILED_OUT',
+          finalScore: m.finalScore,
+          peakBalance: m.peakBalance,
+          answered: m.answeredCount,
+          correct: m.correctCount,
+        });
+      }
+      return next;
     });
   }, [questions]);
 

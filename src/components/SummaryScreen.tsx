@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { soundEngine } from '../audio/soundEngine';
+import { trackGameEvent } from '../engine/analytics';
 import { QUESTIONS_PER_RUN } from '../engine/constants';
 import {
   computeRunMetrics,
@@ -91,6 +92,10 @@ export const SummaryScreen: React.FC<SummaryScreenProps> = ({
     const ok = await copyTextToClipboard(shareText);
     if (ok) {
       soundEngine.playCopyConfirm();
+      trackGameEvent('score_shared', {
+        finalScore: metrics.finalScore,
+        endReason: runState.endReason ?? 'COMPLETED',
+      });
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2600);
     }
