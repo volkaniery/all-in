@@ -1,0 +1,44 @@
+name: Monthly Daily Questions Generator
+
+on:
+  schedule:
+    # Runs automatically on the 1st of every month at 03:00 UTC (zero upkeep, zero LLM tokens)
+    - cron: '0 3 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-daily-questions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate upcoming 3 months of daily trivia schedules
+        run: node scripts/generateMonthlySchedule.mjs --months=3
+
+      - name: Validate cooldown, uniqueness, and token integrity
+        run: npm run test
+
+      - name: Commit updated monthly schedules
+        run: |
+          git config user.name "all-in-schedule-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/daily data/pool.json data/usageHistory.json
+          if git diff --staged --quiet; then
+            echo "No new daily schedules to commit."
+          else
+            git commit -m "chore(daily): generate upcoming monthly trivia schedules"
+            git push
+          fi

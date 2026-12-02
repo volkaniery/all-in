@@ -1,0 +1,4407 @@
+{
+  "month": "2027-03",
+  "days": {
+    "2027-03-01": [
+      {
+        "id": "tapi-622a1c347cc59eab6f94f989",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which book contains the character 'The Whiskey Priest'?",
+        "options": [
+          "Post Office",
+          "Nine Stories",
+          "The Power and the Glory",
+          "The Remains of the Day"
+        ],
+        "answerToken": "bb199f6d",
+        "explanation": "The Power and the Glory is set amid Mexico's anti-clerical persecution, where the priest's faith is tested as he evades capture."
+      },
+      {
+        "id": "tapi-6398984a5c9a75021f310473",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "What was the name of the Allied invasion of Sicily in 1943?",
+        "options": [
+          "Operation Barbarossa",
+          "Operation Husky",
+          "Operation Market Garden",
+          "Operation Overlord"
+        ],
+        "answerToken": "c0443654",
+        "explanation": "Operation Husky began in July 1943; the Allies’ capture of Sicily helped lead to Italy’s armistice later that year."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f95075e",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which actor played the role of Superman's adoptive father in Batman v Superman: Dawn of Justice and Man of Steel?",
+        "options": [
+          "Dwayne Johnson",
+          "Kevin Costner",
+          "George Clooney",
+          "Gérard Depardieu"
+        ],
+        "answerToken": "c1dfbaef",
+        "explanation": "Kevin Costner also directed and starred in Dances with Wolves, which won the Academy Award for Best Picture."
+      },
+      {
+        "id": "tapi-64e6fce90b79e5bedd55c82f",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "For how many days did Lady Jane Grey reign in 1553?",
+        "options": [
+          "9",
+          "12",
+          "7",
+          "14"
+        ],
+        "answerToken": "44c48e4b",
+        "explanation": "Lady Jane Grey is often called the Nine Days' Queen. Mary I took the throne after support for Jane's claim collapsed."
+      },
+      {
+        "id": "tapi-622a1c3e7cc59eab6f95229f",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "How many hearts does an octopus have?",
+        "options": [
+          "0",
+          "2",
+          "1",
+          "3"
+        ],
+        "answerToken": "f1190f7a",
+        "explanation": "An octopus has three hearts: two pump blood through the gills, while the third circulates it to the rest of the body."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e71",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which author wrote 'The Stranger'?",
+        "options": [
+          "François-René de Chateaubriand",
+          "Anatole France",
+          "Guy de Maupassant",
+          "Albert Camus"
+        ],
+        "answerToken": "a5f748ae",
+        "explanation": "Albert Camus's novel is a landmark of absurdist literature, following Meursault, whose detachment from social expectations shapes the story."
+      },
+      {
+        "id": "tapi-622a1c3a7cc59eab6f950ffa",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Dutch company co-developed the compact disc with Sony?",
+        "options": [
+          "Panasonic",
+          "Philips",
+          "Toshiba",
+          "Siemens"
+        ],
+        "answerToken": "d8b1550c",
+        "explanation": "Philips introduced the compact cassette in 1963, another format that reshaped consumer audio."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f950595",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is astrobiology the study of?",
+        "options": [
+          "Black holes",
+          "Life in the universe",
+          "The ecology of any individual species",
+          "The biosphere"
+        ],
+        "answerToken": "cf80a5c6",
+        "explanation": "Astrobiology studies the origin, evolution and distribution of life in the universe."
+      },
+      {
+        "id": "tapi-65056e767a97013de78b52ec",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What chess piece can only move diagonally?",
+        "options": [
+          "Queen",
+          "King",
+          "Bishop",
+          "Rook"
+        ],
+        "answerToken": "65a300cd",
+        "explanation": "A bishop always stays on the same color squares because diagonal moves preserve square color."
+      },
+      {
+        "id": "tapi-65056e397a97013de78b5296",
+        "category": "FOOD & CULTURE",
+        "difficulty": "EASY",
+        "prompt": "Which fruit is typically used to make wine?",
+        "options": [
+          "Dates",
+          "Grapes",
+          "Apples",
+          "Cherries"
+        ],
+        "answerToken": "5c51b4b4",
+        "explanation": "Grapes contain natural sugars and acids that help produce wine with balanced flavor."
+      }
+    ],
+    "2027-03-02": [
+      {
+        "id": "tapi-622a1c367cc59eab6f950335",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Who was the first female American astronaut?",
+        "options": [
+          "Mary Winn",
+          "Joan Jett",
+          "Sally Ride",
+          "Ella Davis"
+        ],
+        "answerToken": "714500ad",
+        "explanation": "Sally Ride was a physicist who flew on Challenger in 1983, becoming the first American woman in space."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f950023",
+        "category": "SPORT",
+        "difficulty": "EASY",
+        "prompt": "With which sport is Muhammad Ali associated?",
+        "options": [
+          "Boxing",
+          "Football",
+          "Cricket",
+          "Rugby"
+        ],
+        "answerToken": "bc9a2cd1",
+        "explanation": "Boxing made Muhammad Ali a world-famous heavyweight champion; he also won Olympic gold as an amateur."
+      },
+      {
+        "id": "tapi-622a1c3d7cc59eab6f951b87",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "Which computer company was set up by Steven Jobs and Stephen Wozniak?",
+        "options": [
+          "Google",
+          "Apple",
+          "Microsoft",
+          "Blackberry"
+        ],
+        "answerToken": "42b99b2a",
+        "explanation": "Apple's Apple II became one of the first highly successful mass-market personal computers."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f879",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "With which sport is Hicham El Guerrouj associated?",
+        "options": [
+          "Ice Hockey",
+          "Rugby Union",
+          "Athletics",
+          "Cycling"
+        ],
+        "answerToken": "b64b8492",
+        "explanation": "Athletics includes track events, and Hicham El Guerrouj won Olympic gold in both the 1,500 meters and 5,000 meters at the 2004 Athens Games."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95016c",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Who killed Macbeth?",
+        "options": [
+          "Lady Macbeth",
+          "Macduff",
+          "Duncan",
+          "Macburn"
+        ],
+        "answerToken": "56677852",
+        "explanation": "Macduff reveals he was “from his mother's womb untimely ripped,” fulfilling the witches' equivocal prophecy before killing Macbeth in combat."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f950479",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is Theology the study of?",
+        "options": [
+          "Children",
+          "Religion",
+          "Trees",
+          "Blood"
+        ],
+        "answerToken": "7304e7e9",
+        "explanation": "Religion is the subject of theology; the term combines Greek roots for “god” and “discourse,” reflecting its focus on the divine."
+      },
+      {
+        "id": "tapi-623b5852fd6c701a921183b0",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "In which country would you find the UNESCO World Heritage site of The Erbil Citadel?",
+        "options": [
+          "Iraq",
+          "Peru",
+          "Austria",
+          "Bosnia & Herzegovina"
+        ],
+        "answerToken": "6e39c5e0",
+        "explanation": "Iraq’s Erbil Citadel was inscribed on UNESCO’s World Heritage List in 2014."
+      },
+      {
+        "id": "tapi-64a728e5a94f308c21c3c548",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which oil company did Exxon merge with in 1999?",
+        "options": [
+          "Shell",
+          "BP",
+          "Chevron",
+          "Mobil"
+        ],
+        "answerToken": "e3f02fad",
+        "explanation": "The merger united Exxon and Mobil under the name ExxonMobil, creating one of the world's largest publicly traded oil companies."
+      },
+      {
+        "id": "tapi-6477bada550bc819ad646b4d",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Released in 1937, what was the first Disney animated feature?",
+        "options": [
+          "Aladdin",
+          "Snow White and the Seven Dwarfs",
+          "The Little Mermaid",
+          "Beauty and the Beast"
+        ],
+        "answerToken": "dbf601f8",
+        "explanation": "Snow White and the Seven Dwarfs was adapted from a Brothers Grimm fairy tale. Its songs include Heigh-Ho and Someday My Prince Will Come."
+      },
+      {
+        "id": "tapi-647edb8d520523194910c343",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "What is the term for jumping forward from one foot to the other in ballet?",
+        "options": [
+          "Plié",
+          "Jeté",
+          "Pirouette",
+          "Relevé"
+        ],
+        "answerToken": "d9b97b49",
+        "explanation": "Jeté comes from the French verb jeter, meaning “to throw,” reflecting the dancer’s movement through the air."
+      }
+    ],
+    "2027-03-03": [
+      {
+        "id": "tapi-65056ee57a97013de78b5386",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Who was NOT a Russian painter?",
+        "options": [
+          "Sandro Botticelli",
+          "Wassily Kandinsky",
+          "Leonid Pasternak",
+          "Ivan Aivazovsky"
+        ],
+        "answerToken": "f3c99066",
+        "explanation": "Sandro Botticelli was an Italian Renaissance painter associated with Florence, unlike the three Russian painters named."
+      },
+      {
+        "id": "tapi-6243339fcfaae40c129613f3",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the word for a male deer?",
+        "options": [
+          "A Tom",
+          "A Cob",
+          "A Buck",
+          "A Macho"
+        ],
+        "answerToken": "d1033548",
+        "explanation": "A buck is also the usual term for an adult male rabbit."
+      },
+      {
+        "id": "tapi-65056e697a97013de78b52d9",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Who designed the AK-47, the world's most-produced firearm?",
+        "options": [
+          "Mikhail Kalashnikov",
+          "Artem Mikoyan",
+          "Samuel Colt",
+          "John Browning"
+        ],
+        "answerToken": "3239b24a",
+        "explanation": "Mikhail Kalashnikov served as a tank commander in the Soviet Army during World War II before becoming a weapons designer."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fbcc",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Which of these quotes is from the film 'Meet the Parents'?",
+        "options": [
+          "\"Take your stinking paws off me, you damned dirty ape.\"",
+          "\"We'll always have Paris.\"",
+          "\"With great power comes great responsibility.\"",
+          "\"I have nipples Greg. Could you milk me?\""
+        ],
+        "answerToken": "ae442d52",
+        "explanation": "Robert De Niro’s character, Jack Byrnes, uses the line to mock Greg Focker’s nursing profession."
+      },
+      {
+        "id": "tapi-646089e1de964ebc39016c94",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In 1839, which American inventor reportedly spilled a mix of rubber and sulfur onto a hot stove and found that it didn't melt?",
+        "options": [
+          "Thomas Edison",
+          "Henry Ford",
+          "Charles Goodyear",
+          "Eli Whitney"
+        ],
+        "answerToken": "02871be0",
+        "explanation": "Charles Goodyear’s discovery made rubber more durable and less sensitive to temperature changes, making it useful for many products."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e5b",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'A Wonder-Book for Girls and Boys'?",
+        "options": [
+          "Henryk Sienkiewicz",
+          "Robert E. Howard",
+          "Nathaniel Hawthorne",
+          "Charles Dickens"
+        ],
+        "answerToken": "9efa62bc",
+        "explanation": "Nathaniel Hawthorne retold Greek myths, including stories of Pandora and King Midas, for young readers in this collection."
+      },
+      {
+        "id": "tapi-6233849962eaad73716a8c1b",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the smallest Canadian province?",
+        "options": [
+          "Northwest Territories",
+          "Prince Edward Island",
+          "Alberta",
+          "Quebec"
+        ],
+        "answerToken": "d69a535e",
+        "explanation": "Prince Edward Island is Canada's smallest province by land area. Charlottetown hosted the 1864 conference that helped launch Canadian Confederation."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9503d4",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "What was Alexander The Great's wife's name?",
+        "options": [
+          "Diana",
+          "Roxana",
+          "Helen",
+          "Claudia"
+        ],
+        "answerToken": "c104ec76",
+        "explanation": "Roxana was a Bactrian princess. After Alexander died, she gave birth to their son, Alexander IV."
+      },
+      {
+        "id": "tapi-6463398e01d576cfac3aa38a",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What spice is used to cover steak in steak au poivre?",
+        "options": [
+          "Chilli Powder",
+          "Pepper",
+          "Cumin",
+          "Paprika"
+        ],
+        "answerToken": "1f2a7164",
+        "explanation": "Steak au poivre is French for “steak with pepper”; the meat is typically coated in crushed peppercorns."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f95070c",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which actress has featured in films including Spider-Man and Eternal Sunshine of the Spotless Mind?",
+        "options": [
+          "Kirsten Dunst",
+          "Reese Witherspoon",
+          "Emma Thompson",
+          "Charlize Theron"
+        ],
+        "answerToken": "8bd22ce7",
+        "explanation": "Kirsten Dunst won the Best Actress award at the Cannes Film Festival for her role in Melancholia."
+      }
+    ],
+    "2027-03-04": [
+      {
+        "id": "tapi-622a1c357cc59eab6f94fef9",
+        "category": "MUSIC",
+        "difficulty": "EASY",
+        "prompt": "Which singer released the song 'I Should Be So Lucky'?",
+        "options": [
+          "Mika",
+          "Hikaru Utada",
+          "Madonna",
+          "Kylie Minogue"
+        ],
+        "answerToken": "5ad83424",
+        "explanation": "Kylie Minogue's 1987 hit was written and produced by the British songwriting trio Stock Aitken Waterman, and it became her first UK number-one single."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e75",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Les Nouvelles Enquêtes de Maigret'?",
+        "options": [
+          "John le Carré",
+          "Dan Brown",
+          "Georges Simenon",
+          "Stephen King"
+        ],
+        "answerToken": "a1f74ee2",
+        "explanation": "Georges Simenon was a Belgian writer, and Inspector Maigret appeared in dozens of his novels and short stories."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9500ba",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "How many major tournaments make up golf's men's Grand Slam?",
+        "options": [
+          "4",
+          "3",
+          "5",
+          "6"
+        ],
+        "answerToken": "216af2c5",
+        "explanation": "The four tournaments are the Masters, the U.S. Open, the Open Championship, and the PGA Championship."
+      },
+      {
+        "id": "lit-10",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In F. Scott Fitzgerald’s The Great Gatsby, who narrates the story of his mysterious neighbor Jay Gatsby?",
+        "options": [
+          "Tom Buchanan",
+          "Nick Carraway",
+          "Meyer Wolfsheim",
+          "George Wilson"
+        ],
+        "answerToken": "cabbe81b",
+        "explanation": "Bond salesman Nick Carraway rents the small cottage next door to Gatsby’s West Egg mansion."
+      },
+      {
+        "id": "art-14",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "HARD",
+        "prompt": "Which Danish architect won the 1957 international competition to design the sail-like shells of the Sydney Opera House?",
+        "options": [
+          "Arne Jacobsen",
+          "Jorn Utzon",
+          "Eero Saarinen",
+          "Alvar Aalto"
+        ],
+        "answerToken": "08d07e16",
+        "explanation": "Jorn Utzon resolved the complex roof geometry by slicing every shell segment from a single uniform sphere."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950252",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which familiar carbonated soft drink contains quinine?",
+        "options": [
+          "Tonic Water",
+          "Soda Water",
+          "Coca Cola",
+          "Dr Pepper"
+        ],
+        "answerToken": "506b5700",
+        "explanation": "Tonic water contains quinine, which fluoresces blue under ultraviolet light."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f95056a",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "What is Cytomorphology the study of?",
+        "options": [
+          "Electricity",
+          "Feces",
+          "Human emotions",
+          "The structure of cells"
+        ],
+        "answerToken": "abff163e",
+        "explanation": "Cytomorphology is used in pathology to assess cell appearance; unusual shapes and sizes can help identify disease."
+      },
+      {
+        "id": "tapi-62374282cb85f7ce9e949dd4",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Syria?",
+        "options": [
+          "Mogadishu",
+          "Bamako",
+          "Damascus",
+          "Islamabad"
+        ],
+        "answerToken": "306dbb57",
+        "explanation": "Damascus is widely regarded as one of the world's oldest continuously inhabited cities, with a history stretching back thousands of years."
+      },
+      {
+        "id": "tapi-646140784d46e537ca8cd9c3",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "In Greek mythology, who were the inspirational sister goddesses that were born to Mnemosyne?",
+        "options": [
+          "The sirens",
+          "The muses",
+          "The fates",
+          "The graces"
+        ],
+        "answerToken": "45ec408c",
+        "explanation": "The Muses were traditionally nine, with each linked to a particular art or field of learning, such as epic poetry, history, or astronomy."
+      },
+      {
+        "id": "tapi-64e6fd5e0b79e5bedd55c882",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "On 'Downton Abbey', which piece of dining-room furniture does a footman stand beside?",
+        "options": [
+          "A chandelier",
+          "A wine rack",
+          "A china cabinet",
+          "A sideboard"
+        ],
+        "answerToken": "3ea1ab32",
+        "explanation": "A sideboard is a dining-room storage and serving piece, often used to keep dishes and serving utensils close at hand."
+      }
+    ],
+    "2027-03-05": [
+      {
+        "id": "tapi-622a1c367cc59eab6f950100",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Who is the Greek equivalent of the Roman god Mars?",
+        "options": [
+          "Athena",
+          "Hephaestus",
+          "Zeus",
+          "Ares"
+        ],
+        "answerToken": "6371bc00",
+        "explanation": "Ares was associated with the violence and bloodshed of battle, while the Romans’ Mars also became a major protector of the state and agriculture."
+      },
+      {
+        "id": "tapi-64e6fd230b79e5bedd55c867",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "In Greek mythology, why did Tithonus age and wither, despite being granted eternal life?",
+        "options": [
+          "He became sick",
+          "He refused to eat",
+          "He was not granted eternal youth",
+          "He angered the gods"
+        ],
+        "answerToken": "7de31169",
+        "explanation": "Eos, goddess of the dawn, asked Zeus to make Tithonus immortal but failed to ask that he remain young. In some versions, he eventually becomes a cicada."
+      },
+      {
+        "id": "tapi-636a5267990390307063f395",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "The song 'Girls Just Wanna Have Fun' was made popular by Cyndi Lauper, but who originally recorded it?",
+        "options": [
+          "Robert Hazard",
+          "David Bowie",
+          "Prince",
+          "Manfred Mann"
+        ],
+        "answerToken": "06abdadb",
+        "explanation": "Robert Hazard wrote and first recorded the song in 1979; Lauper's version changed its lyrics from a male perspective to a female one."
+      },
+      {
+        "id": "tapi-6addbc2fc588a7840e634c94",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What is the name of the default green-hill desktop photograph in Windows XP?",
+        "options": [
+          "Meadow",
+          "Serenity",
+          "Horizon",
+          "Bliss"
+        ],
+        "answerToken": "ca152c9b",
+        "explanation": "Bliss was photographed by Charles O'Rear in Sonoma County, California, and Microsoft licensed the image for Windows XP."
+      },
+      {
+        "id": "art-15",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "HARD",
+        "prompt": "Which Baroque master pioneered dramatic chiaroscuro (\"tenebrism\") in works such as The Calling of Saint Matthew and Judith Beheading Holofernes?",
+        "options": [
+          "Gian Lorenzo Bernini",
+          "Caravaggio",
+          "Peter Paul Rubens",
+          "Diego Velazquez"
+        ],
+        "answerToken": "09d07f89",
+        "explanation": "Michelangelo Merisi da Caravaggio revolutionized 17th-century painting with stark theatrical lighting and gritty realism."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f950747",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which French actor has featured in films including Cyrano de Bergerac and La Vie en Rose?",
+        "options": [
+          "Alain Delon",
+          "Jean Reno",
+          "Gérard Depardieu",
+          "Vincent Cassel"
+        ],
+        "answerToken": "37d984bf",
+        "explanation": "Gérard Depardieu received an Academy Award nomination for his title role in Cyrano de Bergerac."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fd6a",
+        "category": "LITERATURE",
+        "difficulty": "EASY",
+        "prompt": "Which singer wrote the autobiography 'Moonwalk'?",
+        "options": [
+          "Michael Jackson",
+          "Usher",
+          "Kylie Minogue",
+          "Elton John"
+        ],
+        "answerToken": "67d5f1fe",
+        "explanation": "Michael Jackson's autobiography was published in 1988 and recounts his early life and rise to fame."
+      },
+      {
+        "id": "tapi-62373fc6cb85f7ce9e949cba",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Brunei?",
+        "options": [
+          "Lilongwe",
+          "Apia",
+          "Beirut",
+          "Bandar Seri Begawan"
+        ],
+        "answerToken": "e0e5c62e",
+        "explanation": "Bandar Seri Begawan was renamed in 1970 in honor of Sultan Omar Ali Saifuddien III."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950c7e",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Irish rock band released the studio album 'All That You Can't Leave Behind'?",
+        "options": [
+          "The Cure",
+          "Public Image Ltd.",
+          "The Script",
+          "U2"
+        ],
+        "answerToken": "7167bc32",
+        "explanation": "U2 released the album in 2000, and it includes “Beautiful Day” and “Walk On,” both of which won Grammy Awards."
+      },
+      {
+        "id": "tapi-622a1c3e7cc59eab6f952299",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "How many ribs do most humans have?",
+        "options": [
+          "6",
+          "24",
+          "12",
+          "15"
+        ],
+        "answerToken": "3e19bf34",
+        "explanation": "The 24 ribs are arranged in 12 pairs. The lowest two pairs are called floating ribs because they do not attach directly to the breastbone."
+      }
+    ],
+    "2027-03-06": [
+      {
+        "id": "tapi-624c614fbadf21197f98f773",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Pho is a dish that is most associated with which part of the world?",
+        "options": [
+          "Russia",
+          "Thailand",
+          "Uzbekistan",
+          "Vietnam"
+        ],
+        "answerToken": "853b79d4",
+        "explanation": "Pho is a Vietnamese noodle soup, and its broth is often simmered with spices such as star anise and cinnamon."
+      },
+      {
+        "id": "cin-15",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Only three films have swept the \"Big Five\" Oscars (Picture, Director, Actor, Actress, Screenplay): It Happened One Night, One Flew Over the Cuckoo’s Nest, and which 1991 film?",
+        "options": [
+          "Unforgiven",
+          "The Silence of the Lambs",
+          "Schindler’s List",
+          "American Beauty"
+        ],
+        "answerToken": "d5df37cf",
+        "explanation": "Directed by Jonathan Demme, The Silence of the Lambs swept all five top Academy Award categories at the 64th Oscars."
+      },
+      {
+        "id": "tapi-646140784d46e537ca8cd9cb",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "What ancient city is also known as Ilium?",
+        "options": [
+          "Athens",
+          "Rome",
+          "Troy",
+          "Jerusalem"
+        ],
+        "answerToken": "0aedb26c",
+        "explanation": "Troy’s ruins are identified with the archaeological site of Hisarlik in modern-day Turkey."
+      },
+      {
+        "id": "tapi-63e13a2a106de6ffa7d4a7a9",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "In the human body, what is the name of the structure that runs down the middle of the back?",
+        "options": [
+          "Ribcage",
+          "Spinal cord",
+          "Vagus nerve",
+          "Trachea"
+        ],
+        "answerToken": "5d77f024",
+        "explanation": "The spinal cord is part of the central nervous system, along with the brain."
+      },
+      {
+        "id": "tapi-62ab332b5202de619af28143",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which of these is a model of car made by Honda?",
+        "options": [
+          "Phantom",
+          "Polo",
+          "Impala",
+          "CR-V"
+        ],
+        "answerToken": "063c5ebc",
+        "explanation": "The CR-V is Honda’s compact crossover SUV; its name is commonly expanded as Compact Recreational Vehicle."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950f12",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Captain's Daughter'?",
+        "options": [
+          "Henryk Sienkiewicz",
+          "Alexander Pushkin",
+          "Nikolai Gogol",
+          "Leo Tolstoy"
+        ],
+        "answerToken": "633325d4",
+        "explanation": "Alexander Pushkin's historical novel is set during the Pugachev Rebellion against Catherine the Great."
+      },
+      {
+        "id": "tapi-6471293544f8cbfa1325ce27",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "Which expert should you call if you're building with stone?",
+        "options": [
+          "Plumber",
+          "Carpenter",
+          "Mason",
+          "Electrician"
+        ],
+        "answerToken": "18aa9e9f",
+        "explanation": "A mason works with stone and brick, often building or repairing walls, chimneys, and foundations."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e42",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Ozymandias'?",
+        "options": [
+          "H. Rider Haggard",
+          "Percy Bysshe Shelley",
+          "Charles Darwin",
+          "Agatha Christie"
+        ],
+        "answerToken": "acf5146a",
+        "explanation": "Percy Bysshe Shelley was a leading English Romantic poet; his wife, Mary Shelley, wrote Frankenstein."
+      },
+      {
+        "id": "tapi-6355b7e9e8b368eed3a68236",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "In phonetics, which of these is an example of a plosive sound?",
+        "options": [
+          "The d in 'door'",
+          "The y in 'yellow'",
+          "The z in 'zoo'",
+          "The r in 'red'"
+        ],
+        "answerToken": "97f4937d",
+        "explanation": "The d in 'door' is a voiced alveolar plosive. The y and r sounds are approximants, while z is a fricative."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94facf",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Who won the Academy Award for Best Actor for playing King George VI in The King's Speech?",
+        "options": [
+          "Colin Firth",
+          "Javier Bardem",
+          "Jesse Eisenberg",
+          "Jeff Bridges"
+        ],
+        "answerToken": "f117dc64",
+        "explanation": "Colin Firth won the Academy Award for Best Actor for playing King George VI in The King's Speech, at the 83rd Academy Awards held in 2011."
+      }
+    ],
+    "2027-03-07": [
+      {
+        "id": "tapi-622a1c3a7cc59eab6f950fcc",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Man with the Twisted Lip'?",
+        "options": [
+          "George Orwell",
+          "Oscar Wilde",
+          "Agatha Christie",
+          "Arthur Conan Doyle"
+        ],
+        "answerToken": "daa60a3a",
+        "explanation": "Arthur Conan Doyle's story is narrated by Dr. Watson, as are many Sherlock Holmes adventures."
+      },
+      {
+        "id": "tapi-622a1c3a7cc59eab6f951044",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the meaning of the name of the constellation Equuleus?",
+        "options": [
+          "Kitten",
+          "Foal",
+          "Giraffe",
+          "Tiger"
+        ],
+        "answerToken": "b125dcfe",
+        "explanation": "Equuleus means “little horse” in Latin, and the constellation is also known as the Little Horse."
+      },
+      {
+        "id": "art-08",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Katsushika Hokusai’s famous woodblock print The Great Wave off Kanagawa includes which snow-capped peak in the background?",
+        "options": [
+          "Mount Kita",
+          "Mount Fuji",
+          "Mount Asama",
+          "Mount Ontake"
+        ],
+        "answerToken": "8ed375d2",
+        "explanation": "The Great Wave is the opening print in Hokusai’s series Thirty-Six Views of Mount Fuji (c. 1831)."
+      },
+      {
+        "id": "tapi-645a6490158db1bd1779f19b",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "For what valuable material do some people hunt walruses?",
+        "options": [
+          "Silver",
+          "Diamonds",
+          "Ivory",
+          "Gold"
+        ],
+        "answerToken": "ea2be295",
+        "explanation": "Ivory from walrus tusks, which are enlarged canine teeth, has been used for carving and engraving."
+      },
+      {
+        "id": "tapi-647a126555463d5ce2994fe9",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "In which 1977 film does Burt Reynolds drive a Trans Am from Georgia to Texas and back?",
+        "options": [
+          "Smokey and the Bandit",
+          "The Dukes of Hazzard",
+          "White Lightning",
+          "The Cannonball Run"
+        ],
+        "answerToken": "7d1dfd97",
+        "explanation": "Smokey and the Bandit also features Jerry Reed as Cledus “Snowman” Snow, the driver who helps with the run."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f973",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which book contains the character 'Janie Crawford'?",
+        "options": [
+          "The Wind in the Willows",
+          "The Member of the Wedding",
+          "Their Eyes Were Watching God",
+          "The Maltese Falcon"
+        ],
+        "answerToken": "08c3cecb",
+        "explanation": "Their Eyes Were Watching God is a landmark of African American literature, centered on Janie's search for love and self-determination."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f9518fe",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "What was E.T.'s favorite candy?",
+        "options": [
+          "Reese's Pieces",
+          "M&M's",
+          "Smores",
+          "Twinkies"
+        ],
+        "answerToken": "a62ffc4c",
+        "explanation": "Reese's Pieces, made by Hershey, got a huge sales boost after E.T. used them to lure the alien in 1982."
+      },
+      {
+        "id": "spo-09",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "Which NBA franchise shares the all-time record lead with 18 championships after winning the 2024 Finals?",
+        "options": [
+          "Los Angeles Lakers",
+          "Chicago Bulls",
+          "Boston Celtics",
+          "Golden State Warriors"
+        ],
+        "answerToken": "ca7acd3d",
+        "explanation": "Boston captured Banner 18 in June 2024, edging one title ahead of the 17-time champion Lakers."
+      },
+      {
+        "id": "tapi-648889175dba6c873ef650d6",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What term for someone who tells stories and anecdotes with skill and wit?",
+        "options": [
+          "A raconteur",
+          "A bard",
+          "A troubadour",
+          "A dilettante"
+        ],
+        "answerToken": "eeac1c59",
+        "explanation": "A raconteur’s name comes from the French verb raconter, meaning “to recount.”"
+      },
+      {
+        "id": "tapi-623740ddcb85f7ce9e949d2a",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "EASY",
+        "prompt": "What is the capital city of Italy?",
+        "options": [
+          "Venice",
+          "Rome",
+          "Milan",
+          "Florence"
+        ],
+        "answerToken": "497002b8",
+        "explanation": "Rome is often called the Eternal City, and its historic center preserves landmarks from the ancient Roman Empire."
+      }
+    ],
+    "2027-03-08": [
+      {
+        "id": "geo-05",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "EASY",
+        "prompt": "Which strait separates Spain from Morocco at the entrance to the Mediterranean Sea?",
+        "options": [
+          "Strait of Hormuz",
+          "Strait of Gibraltar",
+          "Bosporus Strait",
+          "Strait of Malacca"
+        ],
+        "answerToken": "6b4ea8d0",
+        "explanation": "At its narrowest point, the Strait of Gibraltar spans roughly 13 kilometers."
+      },
+      {
+        "id": "tapi-62611f364b176d54800e3d49",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "In which year did the Vietnam war begin?",
+        "options": [
+          "1947",
+          "1939",
+          "1955",
+          "1963"
+        ],
+        "answerToken": "a831ca42",
+        "explanation": "The Vietnam War is commonly dated from 1955, years before large-scale U.S. combat involvement began."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950d0b",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which English rock band released the song 'Please Please Me'?",
+        "options": [
+          "The Beatles",
+          "The Kinks",
+          "The Rolling Stones",
+          "The Who"
+        ],
+        "answerToken": "1a00c756",
+        "explanation": "The Beatles released the song in 1963, and it also became the title track of their debut album."
+      },
+      {
+        "id": "art-12",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Edward Hopper’s 1942 painting of four figures inside a brightly lit late-night corner diner is titled what?",
+        "options": [
+          "Automat",
+          "Early Sunday Morning",
+          "Nighthawks",
+          "Chop Suey"
+        ],
+        "answerToken": "0ed07dfc",
+        "explanation": "Housed at the Art Institute of Chicago, Nighthawks famously omits any visible exterior door to the diner."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950243",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which herb is used to flavour Pernod?",
+        "options": [
+          "Rosemary",
+          "Ginger",
+          "Cinnamon",
+          "Anise"
+        ],
+        "answerToken": "d1664d6e",
+        "explanation": "Pernod is an anise-flavored French aperitif; adding water makes it turn cloudy."
+      },
+      {
+        "id": "tapi-6250641be12f6dec240bdf9a",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "What song did Billy Paul have a hit with in 1972?",
+        "options": [
+          "Tainted Love",
+          "Two of Hearts",
+          "Me And Mrs. Jones",
+          "Round And Round"
+        ],
+        "answerToken": "bde9e14e",
+        "explanation": "Me and Mrs. Jones was written by Kenny Gamble, Leon Huff, and Cary Gilbert, and became one of Philadelphia soul’s signature recordings."
+      },
+      {
+        "id": "tapi-63a03949c7d86251f9b65c35",
+        "category": "FOOD & CULTURE",
+        "difficulty": "EASY",
+        "prompt": "What type of cheese is used on a pizza?",
+        "options": [
+          "Blue Cheese",
+          "Mozzarella",
+          "Feta",
+          "Gouda"
+        ],
+        "answerToken": "e566efe9",
+        "explanation": "Mozzarella is prized for its elastic melt; low-moisture versions brown well and release less water on pizza."
+      },
+      {
+        "id": "tapi-624dba15cd90beeca3531566",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which James Bond theme song was performed by A-ha?",
+        "options": [
+          "Quantum of Solace",
+          "The Living Daylights",
+          "From Russia With Love",
+          "Goldfinger"
+        ],
+        "answerToken": "cf362379",
+        "explanation": "A-ha’s song was co-written by band member Pål Waaktaar and Bond composer John Barry."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e6b",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Strange Pilgrims'?",
+        "options": [
+          "Ivan Turgenev",
+          "Voltaire",
+          "Gabriel García Márquez",
+          "Søren Kierkegaard"
+        ],
+        "answerToken": "ecf3abfa",
+        "explanation": "Gabriel García Márquez’s collection brings together twelve stories about Latin Americans living in Europe."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951ac5",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "In which country did the 1974 'Rumble in the Jungle' between Muhammad Ali and George Foreman take place?",
+        "options": [
+          "Zaire",
+          "Uganda",
+          "Ghana",
+          "Nigeria"
+        ],
+        "answerToken": "1de57ef3",
+        "explanation": "Zaire's capital, Kinshasa, hosted the bout; Ali won by knockout in the eighth round."
+      }
+    ],
+    "2027-03-09": [
+      {
+        "id": "tapi-622a1c377cc59eab6f95044f",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "During which king's reign did the Great Fire of London occur?",
+        "options": [
+          "Elizabeth I",
+          "James II",
+          "Charles II",
+          "Henry VIII"
+        ],
+        "answerToken": "dc0c2348",
+        "explanation": "Charles II was on the throne when the fire began in a bakery on Pudding Lane; it burned for four days and devastated much of the city."
+      },
+      {
+        "id": "tapi-64959827e831b1ab5aa11104",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which actor did the voice-over on the Michael Jackson song 'Thriller'?",
+        "options": [
+          "Boris Karloff",
+          "Bela Lugosi",
+          "Vincent Price",
+          "Christopher Lee"
+        ],
+        "answerToken": "c6ac750e",
+        "explanation": "Vincent Price was famous for his roles in horror films, making his ominous narration a natural fit for the song."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950094",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "What three-letter word describes a point that is replayed in tennis?",
+        "options": [
+          "Let",
+          "Out",
+          "Ace",
+          "Set"
+        ],
+        "answerToken": "e7c9455f",
+        "explanation": "A let on a serve does not count as a fault; the server repeats the serve."
+      },
+      {
+        "id": "tapi-62506471e12f6dec240bdfb3",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Who had a hit in 1992 with Jump Around?",
+        "options": [
+          "Digable Planets",
+          "Brownsville Station",
+          "Haddaway",
+          "House of Pain"
+        ],
+        "answerToken": "f46cc915",
+        "explanation": "House of Pain was a hip-hop trio whose members included Everlast, Danny Boy, and DJ Lethal."
+      },
+      {
+        "id": "tec-12",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "In cryptography and network security, what does TLS stand for (the successor to SSL)?",
+        "options": [
+          "Trusted Link Standard",
+          "Transport Layer Security",
+          "Tokenized Ledger System",
+          "Terminal Lock Specification"
+        ],
+        "answerToken": "5f4a6149",
+        "explanation": "TLS encrypts HTTPS traffic in transit between clients and servers."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950ef7",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Barsoom'?",
+        "options": [
+          "George R. R. Martin",
+          "Edgar Rice Burroughs",
+          "Jack Vance",
+          "Robert A. Heinlein"
+        ],
+        "answerToken": "336b6572",
+        "explanation": "Edgar Rice Burroughs created both Tarzan and John Carter; Barsoom is the name for Mars in his science-fantasy series."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950292",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "What type of food is a rollmop?",
+        "options": [
+          "Fish",
+          "Bread",
+          "Cake",
+          "Cheese"
+        ],
+        "answerToken": "d806ef37",
+        "explanation": "A rollmop is a piece of pickled herring rolled around a filling, often a pickle or onion."
+      },
+      {
+        "id": "tapi-6ae1a8b63f3b0b676f6e9baa",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Which animation studio began life as the computer graphics division of Lucasfilm?",
+        "options": [
+          "DreamWorks Animation",
+          "Illumination",
+          "Pixar",
+          "Blue Sky Studios"
+        ],
+        "answerToken": "84ebc3a6",
+        "explanation": "Pixar became an independent company after Steve Jobs purchased Lucasfilm's computer graphics division. Its feature debut, Toy Story, was the first fully computer-animated feature film."
+      },
+      {
+        "id": "tapi-65056f7a7a97013de78b5457",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the chemical symbol of gold?",
+        "options": [
+          "Gd",
+          "Go",
+          "Ar",
+          "Au"
+        ],
+        "answerToken": "d6dd4fea",
+        "explanation": "Au comes from aurum, the Latin word for gold."
+      },
+      {
+        "id": "tapi-647638d1f05ea6d6f587a150",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which term meaning \"to rigidly categorize\" comes from small desk compartments?",
+        "options": [
+          "Dovetail",
+          "Owlnook",
+          "Crowstuff",
+          "Pigeonhole"
+        ],
+        "answerToken": "f335ccae",
+        "explanation": "Pigeonholes were compartments for sorting letters and papers; the verb later came to mean assigning people or things to rigid categories."
+      }
+    ],
+    "2027-03-10": [
+      {
+        "id": "tapi-622a1c357cc59eab6f94fec9",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which British recording artist released the studio album 'The Dreaming'?",
+        "options": [
+          "Kate Bush",
+          "George Michael",
+          "David Bowie",
+          "John Lennon"
+        ],
+        "answerToken": "26cc380e",
+        "explanation": "The Dreaming was the first album Kate Bush produced entirely herself."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95023d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which dish is named after a 19th-century Russian count?",
+        "options": [
+          "Chicken Kiev",
+          "Goulash",
+          "Moussaka",
+          "Beef Stroganoff"
+        ],
+        "answerToken": "126f33ad",
+        "explanation": "Beef Stroganoff is generally linked to the Stroganov family, a powerful Russian noble family, though the precise origin story is uncertain."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950d8f",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which band is John Frusciante a part of?",
+        "options": [
+          "Red Hot Chili Peppers",
+          "Journey",
+          "Black Flag",
+          "The Monkees"
+        ],
+        "answerToken": "16147a21",
+        "explanation": "John Frusciante is the guitarist for the Red Hot Chili Peppers, known for albums such as Blood Sugar Sex Magik and Californication. He has left and rejoined the band several times."
+      },
+      {
+        "id": "tapi-6461403a4d46e537ca8cd991",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "What Charles Dickens novel deals with the living and working conditions brought about by industrialisation?",
+        "options": [
+          "A Tale of Two Cities",
+          "Hard Times",
+          "Oliver Twist",
+          "Great Expectations"
+        ],
+        "answerToken": "4e2edc3a",
+        "explanation": "Dickens uses Coketown to criticize a society that values facts and productivity while neglecting imagination and human needs."
+      },
+      {
+        "id": "tapi-65056fb77a97013de78b54a8",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "What region receives the most heat from the Sun?",
+        "options": [
+          "Tropical region",
+          "Arctic region",
+          "Temperate region",
+          "Polar region"
+        ],
+        "answerToken": "ab1b7a17",
+        "explanation": "The tropical region gets the most heat because sunlight arrives more directly there; near the poles, it strikes at a lower angle and spreads over a larger area."
+      },
+      {
+        "id": "tapi-625698f39da29df7b05f72a8",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "In the Marvel Cinematic Universe, which character is played by Natalie Portman?",
+        "options": [
+          "Agent Maria Hill",
+          "Gamora",
+          "Thena",
+          "Jane Foster"
+        ],
+        "answerToken": "fd44d2ae",
+        "explanation": "Natalie Portman plays Jane Foster, who becomes Mighty Thor in Thor: Love and Thunder."
+      },
+      {
+        "id": "tapi-622a1c3e7cc59eab6f9522fd",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "Which part of the body does emphysema affect?",
+        "options": [
+          "Eyes",
+          "Lungs",
+          "Heart",
+          "Skin"
+        ],
+        "answerToken": "eda23da6",
+        "explanation": "Emphysema affects the lungs by damaging their alveoli, the tiny air sacs where oxygen enters the blood."
+      },
+      {
+        "id": "tapi-64e6fd220b79e5bedd55c84d",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "In 1807, Congress passed a law to \"prohibit the importation of\" what, although it wasn't 100% effective?",
+        "options": [
+          "Weapons",
+          "Slaves",
+          "Alcohol",
+          "Tobacco"
+        ],
+        "answerToken": "e2ebd593",
+        "explanation": "The law took effect on January 1, 1808, when the Constitution’s restriction on banning the overseas slave trade expired; illegal imports still continued."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9502cb",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What does the abbreviation A.B.V. Stand for in alcoholic drinks?",
+        "options": [
+          "Alcohol By Volume",
+          "Alcohol Bucahol Variance",
+          "Alcoholic Barometric Vice",
+          "Alcoholic Barrier Vitality"
+        ],
+        "answerToken": "33b1ee45",
+        "explanation": "Alcohol By Volume is a percentage measure of how much of a drink’s total liquid is ethanol."
+      },
+      {
+        "id": "tapi-62611f2c4b176d54800e3d46",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "In which year did the communists come into to power in Beijing following the Chinese Civil War?",
+        "options": [
+          "1941",
+          "1949",
+          "1923",
+          "1970"
+        ],
+        "answerToken": "632f99aa",
+        "explanation": "In 1949, the Communist victory forced the Nationalist government to retreat to Taiwan, while the People's Republic was established on the mainland."
+      }
+    ],
+    "2027-03-11": [
+      {
+        "id": "his-04",
+        "category": "HISTORY",
+        "difficulty": "EASY",
+        "prompt": "Which ship rescued the surviving passengers of the RMS Titanic in April 1912?",
+        "options": [
+          "RMS Lusitania",
+          "RMS Carpathia",
+          "RMS Olympic",
+          "SS Californian"
+        ],
+        "answerToken": "2ddc7a0d",
+        "explanation": "Under Captain Arthur Rostron, RMS Carpathia steamed through icefields to rescue over 700 Titanic survivors."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f8ee",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which actor played the role of Rev. Harry Powell in The Night of the Hunter?",
+        "options": [
+          "James Stewart",
+          "Dennis Hopper",
+          "Robert Mitchum",
+          "John Belushi"
+        ],
+        "answerToken": "470b5702",
+        "explanation": "Robert Mitchum's chilling performance became one of his most famous roles; The Night of the Hunter was actor Charles Laughton's only film as a director."
+      },
+      {
+        "id": "tapi-645c9fc842ea81e2554c5f87",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What does the term 'D.B.A.' stand for in the legal industry?",
+        "options": [
+          "Demanding Better Accountability",
+          "Doing Business As",
+          "Direct Business Action",
+          "Digital Business Analytics"
+        ],
+        "answerToken": "fbcecea8",
+        "explanation": "Doing Business As (DBA) lets a person or company use a trade name without creating a separate legal entity."
+      },
+      {
+        "id": "tapi-64fb150b717513cb79190393",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the name given to a poison that acts on the nervous system?",
+        "options": [
+          "Endotoxins",
+          "Neurotoxins",
+          "Neurovenoms",
+          "Endovenoms"
+        ],
+        "answerToken": "dc5fef7b",
+        "explanation": "Neurotoxins affect nerve cells or their signaling. Botulinum toxin is one example; it disrupts communication between nerves and muscles."
+      },
+      {
+        "id": "tapi-622a1c387cc59eab6f950b36",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which English rock band released the song 'Every Breath You Take'?",
+        "options": [
+          "Level 42",
+          "The Police",
+          "Ultravox",
+          "Wings"
+        ],
+        "answerToken": "36e82ff0",
+        "explanation": "The Police's hit is often mistaken for a love song, but its lyrics describe possessive surveillance."
+      },
+      {
+        "id": "tapi-65056f967a97013de78b547d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In which country did the philosophy of Taoism originate?",
+        "options": [
+          "China",
+          "France",
+          "Mexico",
+          "India"
+        ],
+        "answerToken": "62fb2891",
+        "explanation": "Taoism is traditionally linked to Laozi, whose Tao Te Ching is a foundational text of the tradition."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951a48",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "The first ever Olympic Games to be held south of the equator opened in which city in 1956?",
+        "options": [
+          "Cape Town",
+          "Rio de Janeiro",
+          "Buenos Aires",
+          "Melbourne"
+        ],
+        "answerToken": "9023ea0f",
+        "explanation": "Melbourne hosted the main Games, but strict horse-import rules meant the equestrian events were held in Stockholm several months earlier."
+      },
+      {
+        "id": "tapi-65056e2e7a97013de78b5286",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "EASY",
+        "prompt": "In which US state can we find the Golden Gate Bridge?",
+        "options": [
+          "Nevada",
+          "Connecticut",
+          "California",
+          "New Jersey"
+        ],
+        "answerToken": "a00370bc",
+        "explanation": "California's Golden Gate Bridge is famous for its International Orange color, chosen to stand out in the area's frequent fog."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9503fd",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Which Chinese dynasty lasted from 1368 to 1644?",
+        "options": [
+          "Qin",
+          "Han",
+          "Ming",
+          "Tang"
+        ],
+        "answerToken": "bd0e470f",
+        "explanation": "The Ming dynasty followed the Mongol-led Yuan dynasty and was succeeded by the Qing."
+      },
+      {
+        "id": "tapi-624c614bbadf21197f98f772",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Plov is a dish that is most associated with which part of the world?",
+        "options": [
+          "Guyana",
+          "Ghana",
+          "Switzerland",
+          "Uzbekistan"
+        ],
+        "answerToken": "6e0b001e",
+        "explanation": "Uzbek plov is commonly made with rice, meat, carrots, and onions, often cooked in a large kazan."
+      }
+    ],
+    "2027-03-12": [
+      {
+        "id": "tapi-63a039cdc7d86251f9b65cb7",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "What year did the United States enter World War II?",
+        "options": [
+          "1945",
+          "1939",
+          "1948",
+          "1941"
+        ],
+        "answerToken": "382986c5",
+        "explanation": "The United States entered World War II in 1941, declaring war on Japan after the attack on Pearl Harbor and on Germany several days later."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fa16",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "HARD",
+        "prompt": "Which artist painted \"Impression, Sunrise\"?",
+        "options": [
+          "Claude Monet",
+          "Leonardo da Vinci",
+          "Pieter Bruegel the Elder",
+          "Hokusai"
+        ],
+        "answerToken": "b0552ea7",
+        "explanation": "Claude Monet’s painting prompted critic Louis Leroy to use “Impressionist” as a label for the artists; they later embraced the term."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f953",
+        "category": "LITERATURE",
+        "difficulty": "EASY",
+        "prompt": "Which book contains the character 'Eeyore'?",
+        "options": [
+          "In Our Time",
+          "Nine Stories",
+          "Winnie the Pooh",
+          "1984"
+        ],
+        "answerToken": "81383d8c",
+        "explanation": "Winnie the Pooh was created by A. A. Milne, and Eeyore is the gloomy donkey among the bear's friends."
+      },
+      {
+        "id": "tapi-622a1c3a7cc59eab6f95106b",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What did Wilhelm Roentgen discover in 1895?",
+        "options": [
+          "The Galapagos Islands",
+          "Nuclear radiation",
+          "The jet engine",
+          "X-rays"
+        ],
+        "answerToken": "132f582a",
+        "explanation": "X-rays pass through soft tissue more readily than bone, which is why they became useful for medical imaging."
+      },
+      {
+        "id": "tapi-6461407e4d46e537ca8cd9de",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the term used for a burn in which only the epidermis is affected?",
+        "options": [
+          "a cut",
+          "a flesh wound",
+          "a first-degree burn",
+          "a contact burn"
+        ],
+        "answerToken": "563071dc",
+        "explanation": "A first-degree burn typically causes redness and pain without blistering."
+      },
+      {
+        "id": "tapi-622a1c3b7cc59eab6f951639",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the main ingredient of a traditional fondue?",
+        "options": [
+          "Eggs",
+          "Ice Cream",
+          "Cheese",
+          "Chocolate"
+        ],
+        "answerToken": "c68f433d",
+        "explanation": "Traditional Swiss fondue often combines Gruyère and Emmental with wine, then diners dip bread into the melted mixture."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f950466",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is Xenobiology the study of?",
+        "options": [
+          "Life in extremely cold climates",
+          "People from different continents",
+          "Refugees",
+          "The synthesis of non-terrestial life"
+        ],
+        "answerToken": "6c0ad10a",
+        "explanation": "Xenobiology explores biological systems unlike those known on Earth, including alternatives to familiar genetic and biochemical systems."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f9cb",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Who was the 35th president of the USA, in term during the period 1961–1963?",
+        "options": [
+          "Lyndon Johnson",
+          "John Adams",
+          "Dwight Eisenhower",
+          "John F. Kennedy"
+        ],
+        "answerToken": "c0bd915a",
+        "explanation": "John F. Kennedy was assassinated in Dallas in November 1963, and Vice President Lyndon Johnson succeeded him."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9502d4",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which creatures are served as the French dish escargots?",
+        "options": [
+          "Oysters",
+          "Snails",
+          "Mussels",
+          "Frogs"
+        ],
+        "answerToken": "d3a8c028",
+        "explanation": "Escargots are usually land snails, commonly prepared with garlic butter in French cuisine."
+      },
+      {
+        "id": "tapi-623741b2cb85f7ce9e949d80",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Niger?",
+        "options": [
+          "Asmara",
+          "Niamey",
+          "Juba",
+          "Doha"
+        ],
+        "answerToken": "1f895e57",
+        "explanation": "Niamey is also the country's largest city."
+      }
+    ],
+    "2027-03-13": [
+      {
+        "id": "tapi-622a1c367cc59eab6f9502c8",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "What drink did Paul Daniels and Debbie McGee advertise singing off-key around a piano?",
+        "options": [
+          "Dr Pepper",
+          "Heineken Lager",
+          "Coca Cola",
+          "Sunny Delight"
+        ],
+        "answerToken": "49b076a0",
+        "explanation": "Heineken Lager was promoted in Britain with the slogan “Refreshes the parts other beers cannot reach,” a long-running advertising catchphrase."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fe2c",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What is the currency of Iceland?",
+        "options": [
+          "Franc",
+          "Króna",
+          "Euro",
+          "Mark"
+        ],
+        "answerToken": "f559e99b",
+        "explanation": "Iceland uses the króna and is not a member of the eurozone."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950342",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Which of Henry VIII's six wives was third?",
+        "options": [
+          "Anne Boleyn",
+          "Catherine Howard",
+          "Catherine Parr",
+          "Jane Seymour"
+        ],
+        "answerToken": "c64e9f8c",
+        "explanation": "Jane Seymour died shortly after giving birth to Edward VI."
+      },
+      {
+        "id": "tapi-625fd6ecdc0dd3b72da64d15",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "In which year was Up first released in the cinema?",
+        "options": [
+          "2011",
+          "2009",
+          "2007",
+          "2013"
+        ],
+        "answerToken": "bf23d2f7",
+        "explanation": "Up was also the second animated feature nominated for the Academy Award for Best Picture, after Beauty and the Beast."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9500c7",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "How many cards is each player dealt in a two-player game of gin rummy?",
+        "options": [
+          "7",
+          "13",
+          "5",
+          "10"
+        ],
+        "answerToken": "f768e2a6",
+        "explanation": "Each player is dealt 10 cards. The undealt cards form the stock, and one card is turned face up to start the discard pile."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950ef1",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Pickwick Papers'?",
+        "options": [
+          "Oscar Wilde",
+          "Henryk Sienkiewicz",
+          "Charles Dickens",
+          "Joseph Conrad"
+        ],
+        "answerToken": "396b6fe3",
+        "explanation": "The Pickwick Papers was Charles Dickens's first novel and was published in monthly installments, helping make him widely popular."
+      },
+      {
+        "id": "tapi-64746ac15a4c31088dd9cfde",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the name given to the USA's failed 1961 invasion of Cuba?",
+        "options": [
+          "Bay of Cows",
+          "Bay of Dogs",
+          "Bay of Pigs",
+          "Bay of Sharks"
+        ],
+        "answerToken": "e1ad33fa",
+        "explanation": "The Bay of Pigs invasion was carried out by Cuban exiles backed by the CIA in an attempt to overthrow Fidel Castro."
+      },
+      {
+        "id": "tapi-6256989c9da29df7b05f7292",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "EASY",
+        "prompt": "Which actor plays the role of Dr Strange in the Marvel Cinematic Universe?",
+        "options": [
+          "Jeff Goldblum",
+          "Michael Douglas",
+          "Benedict Cumberbatch",
+          "J.K. Simmons"
+        ],
+        "answerToken": "37a4720e",
+        "explanation": "Benedict Cumberbatch made his Marvel Cinematic Universe debut as Doctor Strange in the 2016 film Doctor Strange."
+      },
+      {
+        "id": "tapi-6237414ecb85f7ce9e949d58",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Mali?",
+        "options": [
+          "Bamako",
+          "Managua",
+          "Zagreb",
+          "Lomé"
+        ],
+        "answerToken": "f0d6a651",
+        "explanation": "Bamako is Mali’s largest city and spreads across both banks of the Niger River."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94ff07",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which singer released the album 'Rebel Heart'?",
+        "options": [
+          "Cyndi Lauper",
+          "Whitney Houston",
+          "Madonna",
+          "Kylie Minogue"
+        ],
+        "answerToken": "90288be9",
+        "explanation": "Released in 2015, Rebel Heart was Madonna’s 13th studio album and included the single “Living for Love.”"
+      }
+    ],
+    "2027-03-14": [
+      {
+        "id": "cin-12",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Which 1957 courtroom drama directed by Sidney Lumet takes place almost entirely inside a single jury deliberation room?",
+        "options": [
+          "Witness for the Prosecution",
+          "Anatomy of a Murder",
+          "12 Angry Men",
+          "Judgment at Nuremberg"
+        ],
+        "answerToken": "d4df365a",
+        "explanation": "Henry Fonda stars as Juror 8, initially the lone holdout for acquittal in 12 Angry Men."
+      },
+      {
+        "id": "tapi-622a1c3b7cc59eab6f951771",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Queen of England was known as Bloody Mary?",
+        "options": [
+          "Mary I",
+          "Elizabeth I",
+          "Marie Antoinette",
+          "Mary II"
+        ],
+        "answerToken": "530fbc4a",
+        "explanation": "Mary I earned the nickname through the persecution of Protestants during her effort to restore Catholicism in England. She was the daughter of Henry VIII and Catherine of Aragon."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9503b9",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "Where did the first atomic bomb explode?",
+        "options": [
+          "New Mexico",
+          "Bikini Atoll",
+          "Nagasaki",
+          "Hiroshima"
+        ],
+        "answerToken": "fe00632c",
+        "explanation": "The first atomic bomb was detonated at the Trinity test site in New Mexico in July 1945."
+      },
+      {
+        "id": "tapi-622a1c387cc59eab6f950bc3",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which English rock band formed in Manchester in 1991 released the studio album 'Definitely Maybe'?",
+        "options": [
+          "Goldfrapp",
+          "Oasis",
+          "Kaiser Chiefs",
+          "Jethro Tull"
+        ],
+        "answerToken": "b0a6c808",
+        "explanation": "Definitely Maybe was Oasis's debut album and includes the singles Supersonic and Live Forever."
+      },
+      {
+        "id": "tapi-645a6490158db1bd1779f199",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Who succeeded Anthony Eden as the Prime Minister of the United Kingdom in 1957?",
+        "options": [
+          "Margaret Thatcher",
+          "Winston Churchill",
+          "Clement Attlee",
+          "Harold Macmillan"
+        ],
+        "answerToken": "dd2ba229",
+        "explanation": "Macmillan remained prime minister until 1963, when Alec Douglas-Home succeeded him."
+      },
+      {
+        "id": "tapi-6affe4a561cc4cb84e4a69c1",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "Which Pacific island nation's 'land diving' ritual inspired modern bungee jumping?",
+        "options": [
+          "Vanuatu",
+          "Samoa",
+          "Tonga",
+          "Fiji"
+        ],
+        "answerToken": "c57f0a54",
+        "explanation": "Vanuatu's land-diving ceremony, called naghol, involves leaping from wooden towers with vines tied to the ankles. It helped inspire modern bungee jumping."
+      },
+      {
+        "id": "tapi-622a1c3b7cc59eab6f95164f",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "At which stage of a meal would you have an hors d'oeuvre?",
+        "options": [
+          "Between Courses",
+          "With A Soup",
+          "The End",
+          "The Beginning"
+        ],
+        "answerToken": "ab9f8788",
+        "explanation": "Hors d'oeuvre is French for “outside the work,” and refers to a small dish served before the main courses."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e74",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Annotated Lolita (1991 Vintage Books ed.)'?",
+        "options": [
+          "Vladimir Nabokov",
+          "Kurt Vonnegut",
+          "Mikhail Bulgakov",
+          "Ayn Rand"
+        ],
+        "answerToken": "a0f7508d",
+        "explanation": "Vladimir Nabokov was also a dedicated butterfly researcher whose scientific work included describing several species."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950228",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which crisp, thinly sliced bread is named after an Australian opera singer?",
+        "options": [
+          "Rye bread",
+          "Ciabatta",
+          "Melba toast",
+          "Sourdough"
+        ],
+        "answerToken": "506914a9",
+        "explanation": "Melba toast was created by French chef Auguste Escoffier for soprano Nellie Melba, who also inspired Peach Melba."
+      },
+      {
+        "id": "tapi-645c9f8642ea81e2554c5f33",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Which country produces more theatrical feature films every year than any other country?",
+        "options": [
+          "China",
+          "India",
+          "United States",
+          "France"
+        ],
+        "answerToken": "5e75887c",
+        "explanation": "India's film industry produces movies in many languages; Bollywood refers specifically to its Hindi-language cinema."
+      }
+    ],
+    "2027-03-15": [
+      {
+        "id": "tapi-622a1c367cc59eab6f950387",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Who is famous for historically riding naked on horseback through Coventry, England?",
+        "options": [
+          "Lady Geronimo",
+          "Lady Gaga",
+          "Lady Godiva",
+          "Lady Galebe"
+        ],
+        "answerToken": "f3acb5f7",
+        "explanation": "Lady Godiva's ride is a medieval legend: her husband supposedly agreed to ease the taxes if she rode through Coventry unclothed. The Peeping Tom episode was added to the story later."
+      },
+      {
+        "id": "tapi-622a1c387cc59eab6f950bab",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which American rock band released the studio album 'Mechanical Animals'?",
+        "options": [
+          "Marilyn Manson",
+          "Ministry",
+          "Nine Inch Nails",
+          "Rob Zombie"
+        ],
+        "answerToken": "9b9cb86e",
+        "explanation": "Marilyn Manson's name combines actress Marilyn Monroe's first name with Charles Manson's surname."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950235",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which seed is the basic ingredient for tahini paste?",
+        "options": [
+          "Sunflower",
+          "Chia",
+          "Pumpkin",
+          "Sesame"
+        ],
+        "answerToken": "436ffd90",
+        "explanation": "Sesame seeds are ground into tahini, which is commonly used in hummus and baba ganoush."
+      },
+      {
+        "id": "tapi-65056fe67a97013de78b54e9",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "What do we call the center of an atom?",
+        "options": [
+          "Epicenter",
+          "Fulcrum",
+          "Pivot",
+          "Nucleus"
+        ],
+        "answerToken": "95ab1525",
+        "explanation": "The nucleus contains nearly all an atom’s mass, with protons and neutrons held together by the strong nuclear force."
+      },
+      {
+        "id": "tapi-6af0114bc08d94fc732de3b5",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which 1960s rock band took its name from a book by Aldous Huxley?",
+        "options": [
+          "Grateful Dead",
+          "The Byrds",
+          "The Doors",
+          "Jefferson Airplane"
+        ],
+        "answerToken": "f7f70d20",
+        "explanation": "The Doors took their name from Aldous Huxley’s The Doors of Perception, whose title echoes a line by poet William Blake."
+      },
+      {
+        "id": "tapi-65056f537a97013de78b541f",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "How long does a human pregnancy last?",
+        "options": [
+          "9 months",
+          "3 months",
+          "12 months",
+          "2 months"
+        ],
+        "answerToken": "eb721efd",
+        "explanation": "A typical pregnancy lasts about 40 weeks when counted from the first day of the last menstrual period, though birth timing varies."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951ac6",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Which country did Mussolini's Italy invade in 1935?",
+        "options": [
+          "Sudan",
+          "Somalia",
+          "Eritrea",
+          "Ethiopia"
+        ],
+        "answerToken": "1ce5409c",
+        "explanation": "Ethiopia's emperor Haile Selassie appealed to the League of Nations, but its sanctions did not stop Italy's conquest."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fd80",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "Who assassinated John Lennon?",
+        "options": [
+          "John Wilkes Booth",
+          "Mark David Chapman",
+          "Lee Harvey Oswald",
+          "J. D. Salinger"
+        ],
+        "answerToken": "38df07ee",
+        "explanation": "Mark David Chapman shot Lennon outside the Dakota apartment building in New York City in 1980 and remained at the scene until police arrested him."
+      },
+      {
+        "id": "tapi-625fd71fdc0dd3b72da64d24",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "In which year was The Thing first released in the cinema?",
+        "options": [
+          "1987",
+          "1982",
+          "1992",
+          "1977"
+        ],
+        "answerToken": "79f3adc2",
+        "explanation": "The 1982 film is John Carpenter's remake of The Thing from Another World, itself based on John W. Campbell's novella Who Goes There?"
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950385",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Who played the monster in the 1931 film Frankenstein?",
+        "options": [
+          "Buster Keats",
+          "Boris Karloff",
+          "Jack Delaney",
+          "Marlo Fontaine"
+        ],
+        "answerToken": "f1acb0dd",
+        "explanation": "Boris Karloff's monster makeup was designed by Universal artist Jack Pierce, whose flat head and neck bolts became iconic."
+      }
+    ],
+    "2027-03-16": [
+      {
+        "id": "tapi-631d796aa11f90a3bf2a3bf8",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What name is given to the seaweed sheets used to wrap sushi rolls?",
+        "options": [
+          "Nori",
+          "Mirin",
+          "Sake",
+          "Wasabi"
+        ],
+        "answerToken": "c726c32d",
+        "explanation": "Nori is often toasted before use, which gives it a crisp texture and a savory flavor."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950c78",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which Irish rock band released the studio album 'How to Dismantle an Atomic Bomb'?",
+        "options": [
+          "The Cure",
+          "Public Image Ltd.",
+          "U2",
+          "The Script"
+        ],
+        "answerToken": "3c67e155",
+        "explanation": "U2 won the Grammy for Album of the Year for this album at the 2006 awards."
+      },
+      {
+        "id": "tapi-62cde07a6f1416d08c914194",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Chia seeds originated in which continent?",
+        "options": [
+          "North America",
+          "Europe",
+          "Africa",
+          "Asia"
+        ],
+        "answerToken": "78b08826",
+        "explanation": "Chia is native to Mexico and Guatemala, where Mesoamerican peoples cultivated it long before it became popular as a modern health food."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950316",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "Shah Jahan built Agra's famous white marble mausoleum in memory of which wife?",
+        "options": [
+          "Nur Jahan",
+          "Razia Sultan",
+          "Jodha Bai",
+          "Mumtaz Mahal"
+        ],
+        "answerToken": "c04254b8",
+        "explanation": "Emperor Shah Jahan built the Taj Mahal in memory of Mumtaz Mahal, who died in 1631."
+      },
+      {
+        "id": "spo-07",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "In Formula 1, which historic street circuit features the Fairmont Hairpin, Casino Square, and the harbour tunnel?",
+        "options": [
+          "Singapore",
+          "Baku",
+          "Monaco",
+          "Montreal"
+        ],
+        "answerToken": "cc7ac2b0",
+        "explanation": "First run in 1929, the Circuit de Monaco is the shortest and slowest track on the Formula 1 calendar."
+      },
+      {
+        "id": "tapi-624db9ebde6018633d31f6ab",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Who performed the theme song to the James Bond film From Russia With Love?",
+        "options": [
+          "Matt Monro",
+          "Lulu",
+          "Shirley Bassey",
+          "Madonna"
+        ],
+        "answerToken": "d2575536",
+        "explanation": "Matt Monro's vocal version plays over the end credits; the film's opening titles use an instrumental version of the song."
+      },
+      {
+        "id": "tapi-6262af6b4b176d54800e3dc5",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "On internet chats, what do the letters 'AFAIR' mean?",
+        "options": [
+          "All For An Interesting Read",
+          "A Free And Indisputable Right",
+          "As Far As I Remember",
+          "As For All Intelligent Readers"
+        ],
+        "answerToken": "198b54eb",
+        "explanation": "AFAIR means As Far As I Remember; chat writers use it to qualify a recollection rather than state a detail with certainty."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e25",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which author wrote 'The Amber Spyglass'?",
+        "options": [
+          "Christopher Tolkien",
+          "J. R. R. Tolkien",
+          "Neil Gaiman",
+          "Philip Pullman"
+        ],
+        "answerToken": "ade40848",
+        "explanation": "Philip Pullman’s The Amber Spyglass is the third and final novel in his His Dark Materials trilogy."
+      },
+      {
+        "id": "tapi-65056e7f7a97013de78b52f8",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What animals grow up in water and live as adults mostly on land?",
+        "options": [
+          "Mammals",
+          "Amphibians",
+          "Birds",
+          "Reptiles"
+        ],
+        "answerToken": "b88b1b67",
+        "explanation": "Amphibian comes from Greek roots meaning “both lives,” reflecting many species’ shift from aquatic early stages to adult life largely on land."
+      },
+      {
+        "id": "tapi-6239f8149129041bf3925cc4",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What word is used in the NATO Phonetic Alphabet for the letter H?",
+        "options": [
+          "Hill",
+          "Honey",
+          "Heart",
+          "Hotel"
+        ],
+        "answerToken": "bb62d287",
+        "explanation": "Hotel is the standardized code word for H, helping speakers distinguish letters over radio and telephone connections."
+      }
+    ],
+    "2027-03-17": [
+      {
+        "id": "tapi-622a1c3a7cc59eab6f951009",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "Where does a pocket gopher make its home?",
+        "options": [
+          "In a tree",
+          "On a cliff",
+          "Underground",
+          "Underwater"
+        ],
+        "answerToken": "2c1f89cd",
+        "explanation": "Underground, pocket gophers build extensive tunnel systems and use fur-lined cheek pouches to carry food back to their burrows."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950c93",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which English rock band released the studio album 'Sticky Fingers'?",
+        "options": [
+          "Depeche Mode",
+          "McFly",
+          "Delirious?",
+          "The Rolling Stones"
+        ],
+        "answerToken": "bb7e36ad",
+        "explanation": "The Rolling Stones’ original album cover, designed by Andy Warhol, featured a working zipper on some editions."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950078",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "Where were the 1920 Olympics held?",
+        "options": [
+          "France",
+          "Italy",
+          "Austria",
+          "Belgium"
+        ],
+        "answerToken": "efda5a7c",
+        "explanation": "Belgium hosted the first Summer Olympics held after World War I; the 1916 Games had been canceled because of the war."
+      },
+      {
+        "id": "lit-12",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What desert planet is the sole natural source of the spice melange in Frank Herbert’s Dune?",
+        "options": [
+          "Caladan",
+          "Giedi Prime",
+          "Arrakis",
+          "Salusa Secundus"
+        ],
+        "answerToken": "d4bbed35",
+        "explanation": "Control of Arrakis and its giant sandworms drives the political struggle between Houses Atreides and Harkonnen."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950058",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "Which weight division in boxing lies between flyweight and featherweight?",
+        "options": [
+          "Bantamweight",
+          "Lightweight",
+          "Heavyweight",
+          "Cruiserweight"
+        ],
+        "answerToken": "6bd09a1d",
+        "explanation": "Bantamweight takes its name from bantam chickens, which are notably small."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9500cc",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "Green Room, Crystal Cathedral & Walking The Dog are all terms from what?",
+        "options": [
+          "Surfing",
+          "Piano Playing",
+          "Ballroom Dancing",
+          "Yoga"
+        ],
+        "answerToken": "036f66e8",
+        "explanation": "Surfers use “green room” for a wave’s barrel; “walking the dog” describes moving along a longboard."
+      },
+      {
+        "id": "tapi-627164211ba117625baac949",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In which country is cachaca a popular drink?",
+        "options": [
+          "Brazil",
+          "France",
+          "Italy",
+          "Costa Rica"
+        ],
+        "answerToken": "ad2408a2",
+        "explanation": "Brazilian cachaça is distilled from fermented sugarcane juice and is the traditional spirit in a caipirinha."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9503c9",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What was the name of the domestic videocassette tape recorder system introduced by Sony in 1975?",
+        "options": [
+          "Videoman",
+          "Betamax",
+          "VHS",
+          "SuperMotion"
+        ],
+        "answerToken": "727c95b1",
+        "explanation": "Betamax was often praised for picture quality, but VHS eventually dominated in part because it offered longer recording times."
+      },
+      {
+        "id": "tapi-645fcc91541c4d4fc8cf30a8",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which rapper had the hit song 'Big Poppa' in the 1990s?",
+        "options": [
+          "Biggie Smalls",
+          "Ice Cube",
+          "Tupac Shakur",
+          "Dr. Dre"
+        ],
+        "answerToken": "4c322f03",
+        "explanation": "Biggie Smalls also performed as The Notorious B.I.G.; “Big Poppa” appeared on his debut album, Ready to Die."
+      },
+      {
+        "id": "tapi-63983a465c9a75021f310452",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What pen name did the writer Samuel Clemens publish his novels under?",
+        "options": [
+          "Kurt Vonnegut",
+          "Mark Twain",
+          "Jean Paul Sartre",
+          "Charles Dickens"
+        ],
+        "answerToken": "beb78238",
+        "explanation": "Mark Twain was a Mississippi River steamboat term meaning two fathoms deep, a measure used to indicate navigable water."
+      }
+    ],
+    "2027-03-18": [
+      {
+        "id": "tapi-622a1c377cc59eab6f950590",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "What is auxology the study of?",
+        "options": [
+          "Stars",
+          "The application of words",
+          "Human growth",
+          "Acoustics"
+        ],
+        "answerToken": "ca80ada5",
+        "explanation": "Human growth is studied through measurements such as height and weight, especially during childhood and adolescence."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f981",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which book contains the character 'Binx Bolling'?",
+        "options": [
+          "Blood Meridian",
+          "On the Road",
+          "Ulysses",
+          "The Moviegoer"
+        ],
+        "answerToken": "b31993c5",
+        "explanation": "The Moviegoer was Walker Percy’s first novel and won the 1962 National Book Award for Fiction."
+      },
+      {
+        "id": "tec-15",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "Which Bell Labs computer scientists created the C programming language and the Unix operating system?",
+        "options": [
+          "Vint Cerf and Bob Kahn",
+          "Ken Thompson and Dennis Ritchie",
+          "John Backus and Donald Knuth",
+          "Alan Kay and Douglas Engelbart"
+        ],
+        "answerToken": "504b996a",
+        "explanation": "Thompson and Ritchie received the 1983 Turing Award for developing generic operating systems theory and Unix."
+      },
+      {
+        "id": "tapi-637162281bf863c45ca6c358",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "How does that Latin phrase 'Et tu Brute?' translate into English?",
+        "options": [
+          "Are you a brute?",
+          "Live laugh love",
+          "And you Brutus?",
+          "Why be brutal?"
+        ],
+        "answerToken": "ee2672ae",
+        "explanation": "And you, Brutus? translates the Latin directly: et tu means and you, while Brute addresses Brutus. Shakespeare’s play helped make the line synonymous with betrayal."
+      },
+      {
+        "id": "tec-10",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What observation posited in 1965 that the number of transistors on an integrated circuit roughly doubles every two years?",
+        "options": [
+          "Metcalfe’s law",
+          "Amdahl’s law",
+          "Moore’s law",
+          "Shannon’s limit"
+        ],
+        "answerToken": "5d4b9c12",
+        "explanation": "Intel co-founder Gordon Moore originally projected annual doubling in 1965 before revising it to every two years in 1975."
+      },
+      {
+        "id": "tapi-64746b075a4c31088dd9d017",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What does the acronym 'OTOH' stand for in textspeak?",
+        "options": [
+          "On The Other Hand",
+          "Only Truth Out Here",
+          "On Top Of Him",
+          "Out The Offensive Harm"
+        ],
+        "answerToken": "81acef93",
+        "explanation": "On The Other Hand is an initialism used to introduce a contrasting point in online conversation."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950f78",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Night Shift'?",
+        "options": [
+          "Stephen King",
+          "Edgar Allan Poe",
+          "Jack Vance",
+          "H. P. Lovecraft"
+        ],
+        "answerToken": "7d37bc51",
+        "explanation": "Night Shift was Stephen King's first collection of short stories."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94ff6a",
+        "category": "MUSIC",
+        "difficulty": "EASY",
+        "prompt": "Which band had a 1996 hit with 'Don't Look Back in Anger'?",
+        "options": [
+          "Oasis",
+          "Suede",
+          "Pulp",
+          "Blur"
+        ],
+        "answerToken": "4e2c9299",
+        "explanation": "Oasis’s Noel Gallagher wrote the song and sang lead vocals; it became one of the group’s signature anthems."
+      },
+      {
+        "id": "tapi-6237413fcb85f7ce9e949d52",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Malawi?",
+        "options": [
+          "Ouagadougou",
+          "Brasilia",
+          "Lilongwe",
+          "Male"
+        ],
+        "answerToken": "2fdf8acd",
+        "explanation": "Lilongwe replaced Zomba as Malawi’s capital in 1975."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950027",
+        "category": "SPORT",
+        "difficulty": "EASY",
+        "prompt": "With what sport is Jack Nicklaus associated?",
+        "options": [
+          "Cricket",
+          "Golf",
+          "Rugby",
+          "Tennis"
+        ],
+        "answerToken": "f6e3646d",
+        "explanation": "Golf's major championships include the Masters, which Jack Nicklaus won six times."
+      }
+    ],
+    "2027-03-19": [
+      {
+        "id": "his-10",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Apollo mission was the last crewed flight to land astronauts on the Moon in December 1972?",
+        "options": [
+          "Apollo 15",
+          "Apollo 16",
+          "Apollo 17",
+          "Apollo 18"
+        ],
+        "answerToken": "23dfb848",
+        "explanation": "Gene Cernan and Harrison Schmitt walked in the Taurus-Littrow valley aboard Apollo 17."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950153",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Who wrote the epic poem \"The Iliad\"?",
+        "options": [
+          "Plato",
+          "Ovid",
+          "Homer",
+          "Heraclitus"
+        ],
+        "answerToken": "8e65d114",
+        "explanation": "Homer is traditionally credited with both epics; The Iliad focuses on the conflict at Troy, while The Odyssey follows Odysseus's journey home."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951909",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "What type of weapon was the Roman ballista?",
+        "options": [
+          "A type of chariot",
+          "A type of shield",
+          "A siege engine",
+          "A type of helmet"
+        ],
+        "answerToken": "1535f1f5",
+        "explanation": "A Roman ballista used twisted cords to store tension and propel projectiles, making it artillery for attacking fortified positions."
+      },
+      {
+        "id": "tapi-63a03972c7d86251f9b65c5c",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In the nursery rhyme, what animal belonged to a girl named Mary?",
+        "options": [
+          "A Swan",
+          "A Fish",
+          "A Lamb",
+          "A Puppy"
+        ],
+        "answerToken": "3e87db14",
+        "explanation": "A lamb is a young sheep; in the rhyme, it follows Mary to school one day."
+      },
+      {
+        "id": "tapi-64824ee47778562fd76a969f",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What crime, investigated by the International Criminal Court, is a hybrid word derived from the Greek for 'tribe' and the Latin for 'kill'?",
+        "options": [
+          "Fratricide",
+          "Homicide",
+          "Suicide",
+          "Genocide"
+        ],
+        "answerToken": "7aa2e786",
+        "explanation": "Genocide was codified as an international crime by the 1948 UN Genocide Convention, decades before the International Criminal Court began operating."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f8e6",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which actor played the role of George Bailey in It's A Wonderful Life?",
+        "options": [
+          "James Stewart",
+          "Anthony Hopkins",
+          "Peter Finch",
+          "Peter Lorre"
+        ],
+        "answerToken": "3604dbbf",
+        "explanation": "James Stewart starred in several Frank Capra films, including Mr. Smith Goes to Washington."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950212",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "With what is champagne mixed to produce `Buck's Fizz'?",
+        "options": [
+          "Lemon Juice",
+          "Apple Juice",
+          "Orange Juice",
+          "Pineapple Juice"
+        ],
+        "answerToken": "c8728c5f",
+        "explanation": "Orange juice is the mixer in Buck's Fizz, a drink closely related to the mimosa."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fb82",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which song begins with the lyrics: \"Today is gonna be the day that they're gonna throw it back to you\"?",
+        "options": [
+          "\"SpongeBob SquarePants Theme\" by Painty the Pirate",
+          "\"Wonderwall\" by Oasis",
+          "\"I'll Make a Man Out of You\" by Donny Osmond",
+          "\"Baby Got Back\" by Sir Mix-a-Lot"
+        ],
+        "answerToken": "80fb4097",
+        "explanation": "Oasis released Wonderwall in 1995 on the album (What's the Story) Morning Glory?, and it opens with this line."
+      },
+      {
+        "id": "tapi-650570137a97013de78b5529",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "What can we measure with a protractor?",
+        "options": [
+          "Force",
+          "Angles",
+          "Pressure",
+          "Speed"
+        ],
+        "answerToken": "674f117c",
+        "explanation": "Angles are measured in degrees; a standard school protractor is marked from 0° to 180°."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950d49",
+        "category": "MUSIC",
+        "difficulty": "EASY",
+        "prompt": "Which band did Harry Styles start his career with?",
+        "options": [
+          "Boyzone",
+          "One Direction",
+          "Backstreet Boys",
+          "Blur"
+        ],
+        "answerToken": "d979228b",
+        "explanation": "Harry Styles auditioned as a solo singer on The X Factor, then joined four other contestants to form One Direction."
+      }
+    ],
+    "2027-03-20": [
+      {
+        "id": "tapi-65056e877a97013de78b5303",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "Which structure did the ancient Romans build to carry water across valleys to their cities?",
+        "options": [
+          "Aqueduct",
+          "Viaduct",
+          "Causeway",
+          "Reservoir"
+        ],
+        "answerToken": "f0f73ff1",
+        "explanation": "Roman aqueducts used gravity to move water along a slight downward gradient; many sections also ran underground."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950394",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which singer-songwriter released the 1971 album 'Blue'?",
+        "options": [
+          "Leonard Cohen",
+          "Carole King",
+          "Joni Mitchell",
+          "Tom Waits"
+        ],
+        "answerToken": "f2aef6f8",
+        "explanation": "Joni Mitchell wrote every song on Blue, including “River” and “A Case of You.” Its emotionally direct songwriting helped make it a landmark singer-songwriter album."
+      },
+      {
+        "id": "tapi-622a1c3a7cc59eab6f9510a5",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "What shape is the pupil of an octopus's eye?",
+        "options": [
+          "Rectangular",
+          "Triangular",
+          "Circular",
+          "Hexagonal"
+        ],
+        "answerToken": "2766ecfe",
+        "explanation": "An octopus's pupil is rectangular. Its camera-like eye evolved independently of the camera-like eyes of vertebrates."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950dec",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Gulag Archipelago'?",
+        "options": [
+          "Aleksandr Solzhenitsyn",
+          "Ivan Turgenev",
+          "Henryk Sienkiewicz",
+          "Oscar Wilde"
+        ],
+        "answerToken": "3abe7ba8",
+        "explanation": "Aleksandr Solzhenitsyn drew on his own imprisonment and accounts from fellow prisoners to document the Soviet camp system."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fac1",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Who won the Academy Award for Best Actor for playing Freddie Mercury in Bohemian Rhapsody?",
+        "options": [
+          "Willem Dafoe",
+          "Bradley Cooper",
+          "Christian Bale",
+          "Rami Malek"
+        ],
+        "answerToken": "041656ae",
+        "explanation": "Rami Malek won the Academy Award for Best Actor for playing Freddie Mercury in Bohemian Rhapsody, at the 91st Academy Awards held in 2019."
+      },
+      {
+        "id": "tapi-6271645c1ba117625baac95a",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which country is associated with the drink slivovitz?",
+        "options": [
+          "Ghana",
+          "Equador",
+          "Finland",
+          "Serbia"
+        ],
+        "answerToken": "d6dc0b73",
+        "explanation": "Slivovitz is a plum brandy; in Serbia, the traditional plum brandy šljivovica is part of a recognized cultural tradition."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fdf6",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "Which sea is located between Australia and New Zealand?",
+        "options": [
+          "Coral",
+          "Solomon",
+          "Tasman",
+          "Zeelandic"
+        ],
+        "answerToken": "aa1e1d56",
+        "explanation": "The Tasman Sea is named after Abel Tasman, the Dutch explorer credited with the first recorded European sighting of New Zealand."
+      },
+      {
+        "id": "tapi-645b4f1f067ef798d145508d",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What fast food restaurant has Marilyn Monroe's star on the Hollywood Walk of Fame in front of it?",
+        "options": [
+          "KFC",
+          "McDonald's",
+          "Subway",
+          "Burger King"
+        ],
+        "answerToken": "298778ed",
+        "explanation": "McDonald's is near Marilyn Monroe's star on Hollywood Boulevard. Her star honors her work in motion pictures."
+      },
+      {
+        "id": "tapi-64e6fce50b79e5bedd55c81f",
+        "category": "LITERATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Broadway musical includes characters named Kenickie, Frenchie, and Betty Rizzo?",
+        "options": [
+          "<i>Grease</i>",
+          "<i>Les Misérables</i>",
+          "<i>Cats</i>",
+          "<i>Chicago</i>"
+        ],
+        "answerToken": "89b8e9e1",
+        "explanation": "Grease debuted as a stage musical in 1971, before its well-known 1978 film adaptation starring John Travolta and Olivia Newton-John."
+      },
+      {
+        "id": "tapi-624c609150d1a5e051325a64",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which of these dishes is most associated with Greece?",
+        "options": [
+          "Chicken Adobo",
+          "Moussaka",
+          "Verivorst",
+          "Wiener Schnitzel"
+        ],
+        "answerToken": "78a48118",
+        "explanation": "Greek-style moussaka is commonly layered with eggplant, minced meat, and béchamel, though versions are also found across the Balkans and eastern Mediterranean."
+      }
+    ],
+    "2027-03-21": [
+      {
+        "id": "tapi-622a1c3a7cc59eab6f951081",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "What color is Sonic the Hedgehog?",
+        "options": [
+          "Yellow",
+          "Purple",
+          "Red",
+          "Blue"
+        ],
+        "answerToken": "34331d1e",
+        "explanation": "Sonic is blue, matching Sega's corporate color."
+      },
+      {
+        "id": "cin-09",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "In HBO’s Succession, what is the name of the global media and entertainment conglomerate controlled by the Roy family?",
+        "options": [
+          "Lumon Industries",
+          "Waystar Royco",
+          "Massive Dynamic",
+          "Sterling Cooper"
+        ],
+        "answerToken": "c5dd1a27",
+        "explanation": "Logan Roy founded Waystar Royco, sparking a four-season succession battle among his children."
+      },
+      {
+        "id": "tapi-624ab0d4348a461bfc67069d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Where in the world are apricots originally from?",
+        "options": [
+          "Central America",
+          "China",
+          "Africa",
+          "South America"
+        ],
+        "answerToken": "a264729f",
+        "explanation": "Apricots have been cultivated in China for thousands of years and later spread west through trade."
+      },
+      {
+        "id": "tapi-647f9db33a4302a719271628",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the geological term meaning 'to wear away'?",
+        "options": [
+          "Erupt",
+          "Emanate",
+          "Erode",
+          "Elevate"
+        ],
+        "answerToken": "2bee4e99",
+        "explanation": "Erode describes a process driven by water, wind, ice, or gravity. Unlike weathering, erosion involves moving loosened material away."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9500db",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "What was the hybrid pinball/video game in the Pac-Man series?",
+        "options": [
+          "Super Pac-Man",
+          "Mrs Pac-Man",
+          "Baby Pac-Man",
+          "Miss Pac-Man"
+        ],
+        "answerToken": "3859d194",
+        "explanation": "Baby Pac-Man linked the two modes: entering tunnels in the maze led to the pinball section, where successful shots could earn power pellets."
+      },
+      {
+        "id": "tapi-650570487a97013de78b5573",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the condition in the center of a tropical cyclone?",
+        "options": [
+          "High wind speed",
+          "Snowfall",
+          "Ice formation",
+          "Low pressure"
+        ],
+        "answerToken": "34f9ae56",
+        "explanation": "Low pressure characterizes a tropical cyclone’s center. The eye may be relatively calm, while the surrounding eyewall has the storm’s strongest winds."
+      },
+      {
+        "id": "tapi-63a03977c7d86251f9b65c62",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the name of the classic board game where players must discover the circumstances of a murder?",
+        "options": [
+          "Backgammon",
+          "Clue",
+          "Scrabble",
+          "Checkers"
+        ],
+        "answerToken": "b1ea3e74",
+        "explanation": "Clue was first published in Britain under the name Cluedo."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fe95",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which singer released the song 'Te Amo'?",
+        "options": [
+          "Beyoncé",
+          "Alicia Keys",
+          "Rihanna",
+          "Ciara"
+        ],
+        "answerToken": "5f723b8c",
+        "explanation": "Rihanna included “Te Amo” on her album Rated R; the Spanish title means “I love you.”"
+      },
+      {
+        "id": "tapi-64e652fc0b79e5bedd5494c9",
+        "category": "FOOD & CULTURE",
+        "difficulty": "EASY",
+        "prompt": "According to an ad slogan, what brand says, '\"Nothin' says lovin' like something from the oven\"'?",
+        "options": [
+          "General Mills",
+          "Pillsbury",
+          "Nestle",
+          "Kraft"
+        ],
+        "answerToken": "5e6aa3b9",
+        "explanation": "Pillsbury’s Doughboy, officially named Poppin’ Fresh, became one of the brand’s best-known advertising mascots."
+      },
+      {
+        "id": "geo-06",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which South American country is completely landlocked alongside Bolivia?",
+        "options": [
+          "Uruguay",
+          "Ecuador",
+          "Paraguay",
+          "Suriname"
+        ],
+        "answerToken": "6e4ea528",
+        "explanation": "Bolivia and Paraguay are the only two landlocked sovereign nations in the Americas."
+      }
+    ],
+    "2027-03-22": [
+      {
+        "id": "tec-07",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which distributed version-control system was also created by Linus Torvalds in 2005 to manage Linux kernel development?",
+        "options": [
+          "Subversion",
+          "Mercurial",
+          "Git",
+          "Perforce"
+        ],
+        "answerToken": "d24f65ae",
+        "explanation": "Torvalds built the initial working prototype of Git in roughly two weeks in April 2005."
+      },
+      {
+        "id": "his-06",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Carthaginian general led war elephants across the Alps into Italy during the Second Punic War?",
+        "options": [
+          "Hamilcar Barca",
+          "Hannibal",
+          "Scipio Africanus",
+          "Hasdrubal"
+        ],
+        "answerToken": "23dc79d2",
+        "explanation": "Hannibal crossed the Alps in 218 BCE and won decisive victories at Trebia, Trasimene, and Cannae."
+      },
+      {
+        "id": "tapi-645cb17f7d263fd5097043d8",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "How many avenues radiate from the Arc de Triomphe in Paris?",
+        "options": [
+          "4",
+          "8",
+          "10",
+          "12"
+        ],
+        "answerToken": "c78b473c",
+        "explanation": "Twelve avenues give Place Charles de Gaulle its star shape; its former name, Place de l'Étoile, means “Star Square.”"
+      },
+      {
+        "id": "tapi-6aeec074c08d94fc732de261",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which cocktail is the official drink of Puerto Rico?",
+        "options": [
+          "Piña colada",
+          "Margarita",
+          "Mojito",
+          "Daiquiri"
+        ],
+        "answerToken": "caf18574",
+        "explanation": "Piña colada is typically made with rum, coconut cream, and pineapple juice; its name means “strained pineapple” in Spanish."
+      },
+      {
+        "id": "tapi-6463398801d576cfac3aa36a",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What did Jan Vermeer give two of to a baker in exchange for credit?",
+        "options": [
+          "Fingers",
+          "Paintings",
+          "Crowns",
+          "Books"
+        ],
+        "answerToken": "5f0e82d1",
+        "explanation": "Vermeer was a painter, and two of his works were tied to his debt to baker Hendrick van Buyten."
+      },
+      {
+        "id": "foo-12",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Kimchi, the salted and fermented vegetable staple central to Korean cuisine, is most commonly made with Korean radish or which cabbage?",
+        "options": [
+          "Savoy cabbage",
+          "Red cabbage",
+          "Napa cabbage",
+          "Bok choy"
+        ],
+        "answerToken": "fcc190f6",
+        "explanation": "Baechu-kimchi seasons napa cabbage with gochugaru chili flakes, garlic, ginger, and salted seafood aromatics."
+      },
+      {
+        "id": "geo-12",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which African country completely surrounds the mountain kingdom of Lesotho?",
+        "options": [
+          "Mozambique",
+          "Namibia",
+          "South Africa",
+          "Botswana"
+        ],
+        "answerToken": "74536d23",
+        "explanation": "Lesotho is one of only three enclaved sovereign countries in the world, entirely surrounded by South Africa."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95035d",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Who was crowned King of England at Westminster Abbey on Christmas day 1066?",
+        "options": [
+          "William The Conqueror",
+          "Henry VIII",
+          "Victoria",
+          "Albert the Great"
+        ],
+        "answerToken": "a2484f16",
+        "explanation": "William the Conqueror’s rule brought major changes to England’s landholding and government."
+      },
+      {
+        "id": "sci-04",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "Approximately how long does light take to travel from the Sun to Earth?",
+        "options": [
+          "8 seconds",
+          "8 minutes 20 seconds",
+          "42 minutes",
+          "2 hours"
+        ],
+        "answerToken": "3cc48987",
+        "explanation": "At roughly 299,792 km/s across 149.6 million km, sunlight reaches Earth in about 499 seconds."
+      },
+      {
+        "id": "tapi-64f3a941601ffca0b7615ddd",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the name for the container in which an archer keeps their arrows?",
+        "options": [
+          "A pouch",
+          "A sheath",
+          "A quiver",
+          "A holster"
+        ],
+        "answerToken": "0b82d9a6",
+        "explanation": "A quiver keeps arrows together and within reach; designs can be worn on the back, hip, or attached to a belt."
+      }
+    ],
+    "2027-03-23": [
+      {
+        "id": "tapi-623b57e328c24aa8913945da",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "In which country would you find Tikal National Park?",
+        "options": [
+          "Guatemala",
+          "Northern Ireland",
+          "Germany",
+          "Bosnia & Herzegovina"
+        ],
+        "answerToken": "dc7e427b",
+        "explanation": "Guatemala's Tikal preserves the ruins of a major Maya city, including towering temple pyramids, and is a UNESCO World Heritage Site."
+      },
+      {
+        "id": "tapi-64ba2d29fa11352f5124c36b",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which sign of the zodiac is commonly represented by a bull?",
+        "options": [
+          "Leo",
+          "Gemini",
+          "Taurus",
+          "Virgo"
+        ],
+        "answerToken": "36d4cfab",
+        "explanation": "Taurus is an earth sign in astrology, and its bull symbol is traditionally associated with strength and steadiness."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fb4e",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which film won the Academy Award for Best Picture at the ceremony held in 1979?",
+        "options": [
+          "The Deer Hunter",
+          "Midnight Express",
+          "Coming Home",
+          "Heaven Can Wait"
+        ],
+        "answerToken": "43812ac7",
+        "explanation": "The Deer Hunter won Best Picture at the 51st Academy Awards, held in 1979 and honoring films of 1978."
+      },
+      {
+        "id": "tapi-65056eda7a97013de78b5377",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which of these words refers to the scattering of a population away from its origin?",
+        "options": [
+          "Pentecost",
+          "Gromolus",
+          "Diaspora",
+          "Emorgista"
+        ],
+        "answerToken": "8bbca628",
+        "explanation": "Diaspora comes from a Greek term meaning “to scatter”; it often describes communities that maintain ties to a homeland after dispersal."
+      },
+      {
+        "id": "tapi-64b9a297fa11352f5124c35f",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "In French, what does the word 'qui' translate to?",
+        "options": [
+          "What",
+          "When",
+          "Who",
+          "Where"
+        ],
+        "answerToken": "8c8afb55",
+        "explanation": "Qui translates as “who” in French and can also mean “whom,” depending on its role in a sentence."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f9518e9",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "What board game, introduced in the eighties, features six categories of questions and little pie shaped pieces you have to collect?",
+        "options": [
+          "Trivial Pursuit",
+          "Yahtzee!",
+          "Kerplunk",
+          "Settlers of Catan"
+        ],
+        "answerToken": "6a37fb21",
+        "explanation": "Trivial Pursuit was created in Montreal by journalists Chris Haney and Scott Abbott and first released in 1981."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950f8a",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'Richard III'?",
+        "options": [
+          "Arthur C. Clarke",
+          "Enid Blyton",
+          "William Shakespeare",
+          "Isaac Newton"
+        ],
+        "answerToken": "2c1dfabc",
+        "explanation": "William Shakespeare was a leading member of the Lord Chamberlain’s Men, the acting company that performed many of his plays."
+      },
+      {
+        "id": "tapi-62373ff7cb85f7ce9e949cce",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Chile?",
+        "options": [
+          "Castries",
+          "Manama",
+          "Port Vila",
+          "Santiago"
+        ],
+        "answerToken": "6b47b892",
+        "explanation": "Santiago is Chile's largest city and lies in a valley between the Andes and the Chilean Coastal Range."
+      },
+      {
+        "id": "tapi-6461403a4d46e537ca8cd98e",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which 1992 film featured Al Pacino as a blind character who could tango?",
+        "options": [
+          "The Godfather",
+          "Dirty Dancing",
+          "Scent of a Woman",
+          "Scarface"
+        ],
+        "answerToken": "962891fb",
+        "explanation": "Scent of a Woman is a remake of the 1974 Italian film Profumo di donna. Al Pacino won his first Academy Award for his performance."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951a14",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which Spaniard conquered most of Mexico and lead to the downfall of the Aztec Empire?",
+        "options": [
+          "Francisco Pizarro",
+          "Hernando Cortez",
+          "Christopher Columbus",
+          "Ferdinand Magellan"
+        ],
+        "answerToken": "0e2b6084",
+        "explanation": "Hernando Cortez relied on Indigenous allies, including the Tlaxcalans, during the campaign that brought down the Aztec Empire."
+      }
+    ],
+    "2027-03-24": [
+      {
+        "id": "geo-15",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Kazakhstan?",
+        "options": [
+          "Almaty",
+          "Astana",
+          "Tashkent",
+          "Bishkek"
+        ],
+        "answerToken": "6f536024",
+        "explanation": "Astana replaced Almaty as capital in 1997 and reverted from Nur-Sultan back to Astana in 2022."
+      },
+      {
+        "id": "cin-02",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "EASY",
+        "prompt": "In The Matrix (1999), what color pill does Neo swallow to learn the truth about reality?",
+        "options": [
+          "Blue",
+          "Red",
+          "Green",
+          "Amber"
+        ],
+        "answerToken": "fedd1247",
+        "explanation": "Morpheus offers Neo the blue pill to forget or the red pill to leave the simulated Matrix."
+      },
+      {
+        "id": "spo-16",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "In Test cricket, which Australian batsman retired in 1948 with a famously unmatched career batting average of 99.94?",
+        "options": [
+          "Shane Warne",
+          "Ricky Ponting",
+          "Don Bradman",
+          "Allan Border"
+        ],
+        "answerToken": "cd74029b",
+        "explanation": "Sir Donald Bradman needed just four runs in his final innings at The Oval to average 100.00, but was bowled for zero."
+      },
+      {
+        "id": "tapi-64e6fd5e0b79e5bedd55c870",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "In Texas hold 'em, what is the term for betting all of your chips in a single hand?",
+        "options": [
+          "Raise",
+          "All-in",
+          "Call",
+          "Fold"
+        ],
+        "answerToken": "828f2c5d",
+        "explanation": "All-in means wagering your entire chip stack; if opponents continue betting beyond that amount, they compete for a side pot."
+      },
+      {
+        "id": "tapi-64626208ab138b829b81e9a1",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the 2-word final warning to order drinks before the bar closes?",
+        "options": [
+          "closing time",
+          "final chugs",
+          "lights up",
+          "last call"
+        ],
+        "answerToken": "6fc99c73",
+        "explanation": "Last call is a traditional bar announcement; the time before closing varies by venue and local law."
+      },
+      {
+        "id": "tapi-6242cb35d543524f1b19c917",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "HARD",
+        "prompt": "What is the word for a group of goldfinches?",
+        "options": [
+          "A flight",
+          "A paddling",
+          "A charm",
+          "A bevy"
+        ],
+        "answerToken": "69314230",
+        "explanation": "A charm is the traditional collective noun for goldfinches; “flight” is a more general term for birds in the air."
+      },
+      {
+        "id": "tapi-63b0694a4799123c67712f76",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "What hip-hop group is the first to be inducted into the Rock and Roll Hall of Fame?",
+        "options": [
+          "Public Enemy",
+          "Run-DMC",
+          "Grandmaster Flash and the Furious Five",
+          "The Beastie Boys"
+        ],
+        "answerToken": "9ca687c0",
+        "explanation": "Grandmaster Flash and the Furious Five were inducted in 2007. Their song “The Message” is widely regarded as a landmark in socially conscious rap."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95012d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "On which day was the resurrection of Christ?",
+        "options": [
+          "Christmas Day",
+          "Good Friday",
+          "Christmas Eve",
+          "Easter Sunday"
+        ],
+        "answerToken": "ab6e5f35",
+        "explanation": "Easter Sunday celebrates the resurrection of Jesus; Good Friday commemorates his crucifixion."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9501f0",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "EASY",
+        "prompt": "Which director directed Interstellar?",
+        "options": [
+          "Martin Scorsese",
+          "Steven Spielberg",
+          "Christopher Nolan",
+          "Woody Allen"
+        ],
+        "answerToken": "641e3805",
+        "explanation": "Christopher Nolan co-wrote Interstellar with his brother Jonathan Nolan, and Hans Zimmer composed its score."
+      },
+      {
+        "id": "geo-04",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "EASY",
+        "prompt": "What is the capital city of Australia?",
+        "options": [
+          "Sydney",
+          "Melbourne",
+          "Canberra",
+          "Perth"
+        ],
+        "answerToken": "684ea641",
+        "explanation": "Canberra was founded in 1913 as a planned compromise capital between Sydney and Melbourne."
+      }
+    ],
+    "2027-03-25": [
+      {
+        "id": "tapi-622a1c3b7cc59eab6f9515b9",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which hazelnut liqueur is named for the hermit monk who made it 600 years ago?",
+        "options": [
+          "Absinthe",
+          "Frangelico",
+          "Disaronno",
+          "Moscatel"
+        ],
+        "answerToken": "3e10a5f4",
+        "explanation": "Frangelico is a hazelnut liqueur whose name and monk-shaped bottle reference Fra Angelico, a hermit said to have made such liqueurs."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fe94",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which singer released the song 'Pon de Replay'?",
+        "options": [
+          "Alicia Keys",
+          "Ciara",
+          "Rihanna",
+          "Beyoncé"
+        ],
+        "answerToken": "5c7239e1",
+        "explanation": "Rihanna released “Pon de Replay” as the lead single from her debut album, Music of the Sun."
+      },
+      {
+        "id": "tapi-646089cade964ebc39016c75",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which German dog breed features short legs and a long body?",
+        "options": [
+          "Rottweiler",
+          "Dachshund",
+          "German Shepherd",
+          "Doberman Pinscher"
+        ],
+        "answerToken": "7f193b90",
+        "explanation": "Dachshunds were bred to pursue badgers into their underground burrows."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950cd0",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which British rock band released the album 'A Kind of Magic'?",
+        "options": [
+          "The Who",
+          "Pink Floyd",
+          "Led Zeppelin",
+          "Queen"
+        ],
+        "answerToken": "aae54b07",
+        "explanation": "Queen wrote several songs for the fantasy film Highlander, and they appear on A Kind of Magic."
+      },
+      {
+        "id": "tapi-622a1c3a7cc59eab6f9510c1",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "How many chambers does the human heart have?",
+        "options": [
+          "One",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "answerToken": "3769425d",
+        "explanation": "Four chambers means two atria, which receive blood, and two ventricles, which pump it out."
+      },
+      {
+        "id": "tapi-64f4e5cbd361046b195e5808",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "Naturally, the 400-mile-long Connecticut River forms the boundary between Vermont and which state?",
+        "options": [
+          "Maine",
+          "New York",
+          "New Hampshire",
+          "Massachusetts"
+        ],
+        "answerToken": "4efd59a6",
+        "explanation": "New Hampshire lies east of Vermont, and the Connecticut River later flows through Massachusetts and Connecticut to Long Island Sound."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f9519b2",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "What did Marie Curie die of on 4th July, 1934?",
+        "options": [
+          "She was hit by a car",
+          "She was struck by lightning",
+          "Radiation poisoning",
+          "Drowning"
+        ],
+        "answerToken": "16f7febc",
+        "explanation": "Radiation poisoning caused Marie Curie's aplastic anemia, a failure of the bone marrow to produce enough blood cells. Her prolonged exposure came from her work with radioactive materials."
+      },
+      {
+        "id": "tapi-6256988c9da29df7b05f728e",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "MEDIUM",
+        "prompt": "Who plays the role of Hawkeye in the Marvel Cinematic Universe?",
+        "options": [
+          "Jeremy Renner",
+          "Don Cheadle",
+          "Chris Hemsworth",
+          "Benedict Wong"
+        ],
+        "answerToken": "1293bdf8",
+        "explanation": "Jeremy Renner first appeared as Hawkeye in a brief cameo in Thor before taking a larger role in The Avengers."
+      },
+      {
+        "id": "tapi-65056ef87a97013de78b53a1",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "What was the name of the system that kept Black and White people separated in South Africa?",
+        "options": [
+          "Apathy",
+          "Feudalism",
+          "Apartheid",
+          "Caste system"
+        ],
+        "answerToken": "4c8696ed",
+        "explanation": "Apartheid was enforced through laws restricting where people could live, work, and whom they could marry. It was dismantled during South Africa's transition to democracy."
+      },
+      {
+        "id": "tapi-6462624aab138b829b81e9dd",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which insect transmits dengue fever, encephalitis and dog heartworm?",
+        "options": [
+          "Mosquito",
+          "Flea",
+          "Tick",
+          "Fly"
+        ],
+        "answerToken": "bae9acea",
+        "explanation": "Mosquitoes can pass pathogens to people or animals while feeding; dog heartworm is caused by a parasite transmitted by infected mosquitoes."
+      }
+    ],
+    "2027-03-26": [
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951a39",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "The last line of which document is 'Working men of all countries, unite.'?",
+        "options": [
+          "The American Declaration of Independence",
+          "The Gettysberg Address",
+          "Magna Carta",
+          "Communist Manifesto"
+        ],
+        "answerToken": "112fedef",
+        "explanation": "The Communist Manifesto argues that history is shaped by class conflict and calls for workers to unite across national borders."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9501fe",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "EASY",
+        "prompt": "Which director directed Pulp Fiction?",
+        "options": [
+          "Martin Scorsese",
+          "Quentin Tarantino",
+          "Steven Spielberg",
+          "Woody Allen"
+        ],
+        "answerToken": "a91eae14",
+        "explanation": "Quentin Tarantino's Pulp Fiction won the Palme d'Or at the 1994 Cannes Film Festival."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f8b0",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "With which sport is Eddy Merckx associated?",
+        "options": [
+          "Skiing",
+          "Tennis",
+          "Cycling",
+          "Snooker"
+        ],
+        "answerToken": "32799504",
+        "explanation": "Cycling is the sport in which Merckx became famous; he also won the Giro d’Italia five times."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fd61",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which singer's first record was a rocker called 'Ooby Dooby'?",
+        "options": [
+          "Jerry Lee Lewis",
+          "Bill Haley",
+          "Roy Orbison",
+          "Elvis Presley"
+        ],
+        "answerToken": "b7d46fee",
+        "explanation": "Roy Orbison recorded the song with his band the Teen Kings; its release on Sun Records became his first hit."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f862",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "With which sport is Tegla Laroupe associated?",
+        "options": [
+          "Athletics",
+          "Ice hockey",
+          "Figure skating",
+          "Motor racing"
+        ],
+        "answerToken": "b74843ad",
+        "explanation": "Athletics is the answer: Tegla Loroupe became the first African woman to win the New York City Marathon, in 1994."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f9503e0",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What is the common name for cercis canadensis, the state tree of Oklahoma?",
+        "options": [
+          "Magnolia",
+          "Oak",
+          "Redbud",
+          "Mimosa"
+        ],
+        "answerToken": "ff065e2b",
+        "explanation": "Redbud is native to eastern North America, and its small flowers can grow directly along branches and trunks."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fd0d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which philosopher famously said 'It is one thing to show a man that he is in error, and another to put him in possession of truth'?",
+        "options": [
+          "Socrates",
+          "John Locke",
+          "Thomas Hobbes",
+          "Denis Diderot"
+        ],
+        "answerToken": "44c4d73a",
+        "explanation": "John Locke’s writings on natural rights and government helped shape later liberal political thought."
+      },
+      {
+        "id": "tapi-646140b54d46e537ca8cda00",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What engineering achievement made it much easier to sail between the Atlantic and Pacific oceans?",
+        "options": [
+          "The Golden Gate Bridge",
+          "The Sacramento-San Joaquin Delta",
+          "The Panama Canal",
+          "The Bay Bridge"
+        ],
+        "answerToken": "12323333",
+        "explanation": "The Panama Canal connects the Caribbean Sea with the Pacific Ocean, avoiding a much longer voyage around South America."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fce2",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "The language 'Tamil' belongs to which language family?",
+        "options": [
+          "Afroasiatic",
+          "Koreanic",
+          "Dravidian",
+          "Uralic"
+        ],
+        "answerToken": "fc8f9372",
+        "explanation": "Tamil belongs to the Dravidian family, alongside Telugu, Kannada, and Malayalam. It is also one of India’s classical languages, with a literary tradition spanning many centuries."
+      },
+      {
+        "id": "tapi-6237402ecb85f7ce9e949ce4",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the capital city of Czechia?",
+        "options": [
+          "Manama",
+          "Prague",
+          "Berlin",
+          "Valletta"
+        ],
+        "answerToken": "4715f67f",
+        "explanation": "Prague's historic center is a UNESCO World Heritage Site, known for its medieval streets and architecture."
+      }
+    ],
+    "2027-03-27": [
+      {
+        "id": "tapi-62373fb2cb85f7ce9e949cb2",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "What is the capital city of Bhutan?",
+        "options": [
+          "Montevideo",
+          "Bamako",
+          "Thimphu",
+          "Mogadishu"
+        ],
+        "answerToken": "e2fae0ee",
+        "explanation": "Thimphu is known for having no traffic lights; police direct traffic at key intersections."
+      },
+      {
+        "id": "tapi-6af163b8c08d94fc732de4dd",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Herman Melville dedicated Moby-Dick to which fellow American novelist and friend?",
+        "options": [
+          "Nathaniel Hawthorne",
+          "Ralph Waldo Emerson",
+          "Mark Twain",
+          "Edgar Allan Poe"
+        ],
+        "answerToken": "1eb09539",
+        "explanation": "Melville's dedication praised Hawthorne's genius, reflecting the literary friendship the two writers formed in Massachusetts."
+      },
+      {
+        "id": "tapi-645c9f8642ea81e2554c5f32",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which record label from Memphis released five singles from Elvis Presley between July 1954 and August 1955?",
+        "options": [
+          "Capitol Records",
+          "Sun Records",
+          "Atlantic Records",
+          "Columbia Records"
+        ],
+        "answerToken": "59758a0e",
+        "explanation": "Sun Records was founded by Sam Phillips and also released early recordings by Johnny Cash, Jerry Lee Lewis, and Carl Perkins."
+      },
+      {
+        "id": "tapi-62611ff64b176d54800e3d7d",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "In which year was the first commercial jet flight?",
+        "options": [
+          "1936",
+          "1944",
+          "1952",
+          "1928"
+        ],
+        "answerToken": "b542e455",
+        "explanation": "1952 was the year BOAC began scheduled Comet service between London and Johannesburg, ushering in the age of commercial jet travel."
+      },
+      {
+        "id": "tapi-65056e867a97013de78b5301",
+        "category": "FOOD & CULTURE",
+        "difficulty": "EASY",
+        "prompt": "Who did the Twelve Apostles follow?",
+        "options": [
+          "Muhammad",
+          "Moses",
+          "Buddha",
+          "Jesus"
+        ],
+        "answerToken": "fdc333b2",
+        "explanation": "Jesus’s twelve apostles were among his closest disciples, and he sent them out to preach his teachings."
+      },
+      {
+        "id": "tapi-622a1c357cc59eab6f94fdc2",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which song was a 1982 hit for A Flock of Seagulls?",
+        "options": [
+          "I Ran (So Far Away)",
+          "Girls on Film",
+          "Mad World",
+          "Come On Eileen"
+        ],
+        "answerToken": "38156c13",
+        "explanation": "The song reached the Billboard Hot 100's top ten and became A Flock of Seagulls' biggest U.S. hit."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95009b",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "In Greek myth, which object did Apollo accidentally kill his friend Hyacinthus with?",
+        "options": [
+          "A spear",
+          "An arrow",
+          "A chariot",
+          "A discus"
+        ],
+        "answerToken": "35c9fe14",
+        "explanation": "In one version, the wind god Zephyrus diverted the discus into Hyacinthus. Apollo later caused a hyacinth flower to grow from his friend's blood."
+      },
+      {
+        "id": "tapi-6384b47183dddfb71ee5e37e",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "Which sport is played at The Billie Jean King Cup?",
+        "options": [
+          "Athletics",
+          "Tennis",
+          "Baseball",
+          "Motorsports"
+        ],
+        "answerToken": "57376c20",
+        "explanation": "Tennis is the sport of the Billie Jean King Cup, an international team competition for women’s national teams."
+      },
+      {
+        "id": "tapi-63bc3fa20e893d6e5a6a0fcc",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "When was the Ottoman Empire officially dissolved?",
+        "options": [
+          "1860",
+          "1818",
+          "1922",
+          "1945"
+        ],
+        "answerToken": "f6b75fd4",
+        "explanation": "The Ottoman sultanate was abolished in 1922, though the caliphate continued until 1924."
+      },
+      {
+        "id": "tapi-64824eaa7778562fd76a9663",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "EASY",
+        "prompt": "What bay is connected to the Pacific Ocean by the three-mile-long Golden Gate Strait?",
+        "options": [
+          "Monterey Bay",
+          "San Francisco Bay",
+          "San Diego Bay",
+          "Santa Monica Bay"
+        ],
+        "answerToken": "ec9fd1cc",
+        "explanation": "San Francisco Bay is part of a larger estuary system that also includes San Pablo Bay and Suisun Bay."
+      }
+    ],
+    "2027-03-28": [
+      {
+        "id": "tapi-622a1c397cc59eab6f950d46",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "Which band includes 'Lindsey Buckingham'?",
+        "options": [
+          "Alice in Chains",
+          "Paramore",
+          "Fleetwood Mac",
+          "W.A.S.P."
+        ],
+        "answerToken": "d6795554",
+        "explanation": "Lindsey Buckingham joined Fleetwood Mac with Stevie Nicks in 1974, helping shape the band's sound on albums such as Rumours."
+      },
+      {
+        "id": "tapi-6ac2416c7457498440f6ee66",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which city was the capital of Poland before Warsaw?",
+        "options": [
+          "Poznan",
+          "Krakow",
+          "Gdansk",
+          "Wroclaw"
+        ],
+        "answerToken": "fd3f0458",
+        "explanation": "Krakow remained an important cultural center after the royal court moved to Warsaw in the late 16th century."
+      },
+      {
+        "id": "tapi-65056ef37a97013de78b539a",
+        "category": "FOOD & CULTURE",
+        "difficulty": "EASY",
+        "prompt": "What do you call a change or addition to a law?",
+        "options": [
+          "Decree",
+          "Provision",
+          "Repeal",
+          "Amendment"
+        ],
+        "answerToken": "44ee7659",
+        "explanation": "An amendment changes or adds to a law. The U.S. Constitution’s first ten amendments are known as the Bill of Rights."
+      },
+      {
+        "id": "tapi-69a561aa9bec059be77ab9a2",
+        "category": "LITERATURE",
+        "difficulty": "EASY",
+        "prompt": "Which tale features a girl who lives with seven dwarfs?",
+        "options": [
+          "Little Red Riding Hood",
+          "Snow White",
+          "Goldilocks",
+          "Cinderella"
+        ],
+        "answerToken": "dddbe0bb",
+        "explanation": "The Brothers Grimm included Snow White in their collection of fairy tales, though details vary across versions."
+      },
+      {
+        "id": "tapi-625063e4e12f6dec240bdf8a",
+        "category": "MUSIC",
+        "difficulty": "HARD",
+        "prompt": "'Play That Funky Music' was a one hit wonder in 1976 by which artist?",
+        "options": [
+          "Wild Cherry",
+          "Sinead O'Connor",
+          "The Cardigans",
+          "Billy Ray Cyrus"
+        ],
+        "answerToken": "6743c280",
+        "explanation": "Wild Cherry's Rob Parissi wrote and sang the track, which paired a funk groove with hard-rock guitar."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f90d",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which film contains the character 'Margo Channing'?",
+        "options": [
+          "The Good, the Bad, and the Ugly",
+          "All About Eve",
+          "Apocalypse Now",
+          "Citizen Kane"
+        ],
+        "answerToken": "fc2d82f1",
+        "explanation": "All About Eve won six Academy Awards, including Best Picture. Bette Davis was nominated for Best Actress for her portrayal of Margo Channing."
+      },
+      {
+        "id": "tapi-6b0fb730ea2a98719673dd62",
+        "category": "SPORT",
+        "difficulty": "MEDIUM",
+        "prompt": "Which golf major presents its winner with the Claret Jug?",
+        "options": [
+          "The PGA Championship",
+          "The U.S. Open",
+          "The Open Championship",
+          "The Masters"
+        ],
+        "answerToken": "fa560fdb",
+        "explanation": "The Open Championship awards the Claret Jug. The Masters winner receives a green jacket, while the PGA Championship winner receives the Wanamaker Trophy."
+      },
+      {
+        "id": "tapi-624c60ea50d1a5e051325a7c",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which of these dishes is most associated with The Philippines?",
+        "options": [
+          "Nasi Lemak",
+          "Chicken Adobo",
+          "Ramen",
+          "Moules-Frites"
+        ],
+        "answerToken": "e11c8b71",
+        "explanation": "Chicken Adobo is typically braised in a tangy mixture of vinegar, soy sauce, garlic, and spices, though recipes vary across the Philippines."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f950031",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "Who won the Ladies singles title at Wimbledon in 2004?",
+        "options": [
+          "Steffi Graf",
+          "Maria Sharapova",
+          "Martina Hingis",
+          "Victoria Azarenka"
+        ],
+        "answerToken": "7ce076e0",
+        "explanation": "Maria Sharapova won her first Grand Slam singles title at Wimbledon; she went on to win five major singles titles."
+      },
+      {
+        "id": "tapi-650570277a97013de78b5544",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "Which of these snakes kills its prey by coiling around it and squeezing (a method called constriction)?",
+        "options": [
+          "Python",
+          "Rattlesnake",
+          "Puff adder",
+          "Cobra"
+        ],
+        "answerToken": "92c92fbc",
+        "explanation": "Pythons are nonvenomous constrictors that wrap around prey and squeeze; cobras, rattlesnakes, and puff adders rely on venom."
+      }
+    ],
+    "2027-03-29": [
+      {
+        "id": "tapi-622a1c3e7cc59eab6f95226b",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "In 1937 Chester Carlson invented a process called Xerography. What do we call it today?",
+        "options": [
+          "Radiography",
+          "Lock picking",
+          "Photocopying",
+          "Deep fat frying"
+        ],
+        "answerToken": "cf1b328c",
+        "explanation": "We call the process photocopying today. Xerography uses electrostatic charges to attract dry toner to paper."
+      },
+      {
+        "id": "tapi-622a1c397cc59eab6f950e63",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Which author wrote 'The Plague'?",
+        "options": [
+          "Guy de Maupassant",
+          "François-René de Chateaubriand",
+          "Albert Camus",
+          "Anatole France"
+        ],
+        "answerToken": "3ff22877",
+        "explanation": "Albert Camus's novel is often read as an allegory of resistance to Nazi occupation in France."
+      },
+      {
+        "id": "tapi-6371623a1bf863c45ca6c360",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "How does that Latin phrase 'Fons vitae caritas' translate into English?",
+        "options": [
+          "Through fire, nature is reborn whole",
+          "Love is the fountain of life",
+          "Virtue strives for what is difficult",
+          "Such is life"
+        ],
+        "answerToken": "5025a74f",
+        "explanation": "“Love is the fountain of life” renders fons as a spring or source, vitae as “of life,” and caritas as charitable affection. In Christian usage, caritas refers to the virtue of charity."
+      },
+      {
+        "id": "lit-14",
+        "category": "LITERATURE",
+        "difficulty": "HARD",
+        "prompt": "Under what masculine pseudonym did Mary Ann Evans publish Middlemarch in 1871–72?",
+        "options": [
+          "Currer Bell",
+          "George Eliot",
+          "George Sand",
+          "Ellis Bell"
+        ],
+        "answerToken": "d6bbee6d",
+        "explanation": "Mary Ann Evans adopted the pen name George Eliot so Victorian critics would judge her fiction seriously."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951ac4",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "What was the name of Jacques Cousteau's research ship?",
+        "options": [
+          "Terra Nova",
+          "Calypso",
+          "Beagle",
+          "Discovery"
+        ],
+        "answerToken": "12e57c64",
+        "explanation": "Calypso was a former minesweeper that Cousteau converted into an oceanographic research vessel."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fb8c",
+        "category": "MUSIC",
+        "difficulty": "EASY",
+        "prompt": "Which song begins with the lyrics: \"Go shawty, it's your birthday, we gon' party like it's yo birthday.\"?",
+        "options": [
+          "\"In da Club\" by 50 Cent",
+          "\"I Write Sins Not Tragedies\" by Panic! at the Disco",
+          "\"Gimme More\" by Britney Spears",
+          "\"All Star\" by Smash Mouth"
+        ],
+        "answerToken": "71f4c016",
+        "explanation": "50 Cent’s “In da Club” was produced by Dr. Dre and became his first No. 1 hit on the Billboard Hot 100."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95027c",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In which US state did key lime pie originate?",
+        "options": [
+          "California",
+          "Louisiana",
+          "Texas",
+          "Florida"
+        ],
+        "answerToken": "39604cca",
+        "explanation": "Florida designated key lime pie its official state pie in 2006."
+      },
+      {
+        "id": "tapi-6266bc75b0e62e469cf43e95",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which of these is a brass instrument?",
+        "options": [
+          "Flugelhorn",
+          "Cymbal",
+          "Sitar",
+          "Cello"
+        ],
+        "answerToken": "685d3ab5",
+        "explanation": "The flugelhorn has a wider, more conical bore than a trumpet, giving it a darker, softer tone."
+      },
+      {
+        "id": "tapi-6ac9c88a820305a9f62c50b9",
+        "category": "HISTORY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which British women's organization, founded in 1903 by Emmeline Pankhurst, campaigned militantly for the vote?",
+        "options": [
+          "Women's Land Army",
+          "Women's Social and Political Union",
+          "National Union of Women's Suffrage Societies",
+          "Women's Freedom League"
+        ],
+        "answerToken": "9cf56d7b",
+        "explanation": "The Women's Social and Political Union adopted the motto “Deeds, not words,” reflecting its use of direct action."
+      },
+      {
+        "id": "tapi-6aa0f7e07bba16e6425b1e62",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "Which is the only chess piece that can never move backwards?",
+        "options": [
+          "Rook",
+          "Knight",
+          "Bishop",
+          "Pawn"
+        ],
+        "answerToken": "922e53ea",
+        "explanation": "A pawn that reaches the farthest rank is promoted, usually to a queen."
+      }
+    ],
+    "2027-03-30": [
+      {
+        "id": "tapi-64e653000b79e5bedd5494dd",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the correct form of the phrase 'The further could be nothing truth from'?",
+        "options": [
+          "From nothing could be further the truth",
+          "Truth could be further from nothing",
+          "The truth is further from nothing could be",
+          "Nothing could be further from the truth"
+        ],
+        "answerToken": "1b71ce07",
+        "explanation": "Nothing could be further from the truth is used to reject a claim as completely false or mistaken."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94f935",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which film contains the character 'J. J. Hunsecker'?",
+        "options": [
+          "Sweet Smell of Success",
+          "It's A Wonderful Life",
+          "The Shining",
+          "Network"
+        ],
+        "answerToken": "bf35ae98",
+        "explanation": "Sweet Smell of Success also stars Tony Curtis as press agent Sidney Falco, who schemes to end the columnist’s sister’s romance."
+      },
+      {
+        "id": "tapi-622a1c3c7cc59eab6f951890",
+        "category": "HISTORY",
+        "difficulty": "HARD",
+        "prompt": "What was the sister ship of The Olympic?",
+        "options": [
+          "The Victory",
+          "The Titanic",
+          "The Belfast",
+          "The Lusitania"
+        ],
+        "answerToken": "e5f4b234",
+        "explanation": "The Titanic and Olympic were Olympic-class ocean liners built for the White Star Line; the Titanic sank on its maiden voyage after hitting an iceberg."
+      },
+      {
+        "id": "tapi-63f394f6989356ef48370bca",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "What type of instrument is a glockenspiel?",
+        "options": [
+          "Keyboard",
+          "Percussion",
+          "Wind",
+          "String"
+        ],
+        "answerToken": "52b3c9a8",
+        "explanation": "A glockenspiel is a percussion instrument with tuned metal bars; unlike a xylophone, whose bars are usually wooden, its bars are metal."
+      },
+      {
+        "id": "tapi-622a1c347cc59eab6f94fa9a",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Who won the Academy Award for Best Supporting Actress for playing Mary in Precious: Based on the Novel 'Push' by Sapphire?",
+        "options": [
+          "Vera Farmiga",
+          "Penélope Cruz",
+          "Mo'Nique",
+          "Maggie Gyllenhaal"
+        ],
+        "answerToken": "f3695cb9",
+        "explanation": "Mo'Nique won the Academy Award for Best Supporting Actress for playing Mary in Precious: Based on the Novel 'Push' by Sapphire, at the 82nd Academy Awards held in 2010."
+      },
+      {
+        "id": "tapi-623735eacfe13103f55eb581",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "HARD",
+        "prompt": "Which French territory uses '.pf' at the end of its web addresses?",
+        "options": [
+          "New Caledonia",
+          "Fiji",
+          "Samoa",
+          "French Polynesia"
+        ],
+        "answerToken": "aef0a6f2",
+        "explanation": ".pf is the internet country code for French Polynesia, which includes Tahiti."
+      },
+      {
+        "id": "tapi-6266e6baff2394bd44dee060",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "In Dutch, what is the word for for 'nine'?",
+        "options": [
+          "Negen",
+          "Zes",
+          "Nove",
+          "Neuf"
+        ],
+        "answerToken": "9a913487",
+        "explanation": "Negen is cognate with English “nine,” reflecting the languages’ shared Germanic roots."
+      },
+      {
+        "id": "tapi-622a1c367cc59eab6f95008a",
+        "category": "SPORT",
+        "difficulty": "HARD",
+        "prompt": "Which is the most expensive property on the standard British Monopoly board?",
+        "options": [
+          "Trafalgar Square",
+          "Park Lane",
+          "Old Kent Road",
+          "Mayfair"
+        ],
+        "answerToken": "0cc594d3",
+        "explanation": "Mayfair takes its name from the May Fair once held in the area. On the British board, it shares the dark-blue set with Park Lane."
+      },
+      {
+        "id": "tapi-627164661ba117625baac95d",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which of these is a popular drink in Mongolia?",
+        "options": [
+          "Sombai",
+          "Guaro",
+          "Mama Juana",
+          "Kumis"
+        ],
+        "answerToken": "b6689dc1",
+        "explanation": "Kumis is a tangy, lightly alcoholic drink made from fermented mare’s milk."
+      },
+      {
+        "id": "tapi-64d6a3149d5b369223eefd27",
+        "category": "TECHNOLOGY",
+        "difficulty": "HARD",
+        "prompt": "What is the term for words that are pronounced alike but differ in meaning or spelling, such as 'to', 'too' and 'two'?",
+        "options": [
+          "Synonyms",
+          "Homophones",
+          "Antonyms",
+          "Doublets"
+        ],
+        "answerToken": "c4e40c78",
+        "explanation": "Homophones combines Greek roots meaning “same” and “sound.” Homographs, by contrast, share a spelling but may differ in meaning or pronunciation."
+      }
+    ],
+    "2027-03-31": [
+      {
+        "id": "tapi-6adaebccc588a7840e634893",
+        "category": "TECHNOLOGY",
+        "difficulty": "MEDIUM",
+        "prompt": "Which clothing fastener got its name from a brand of rubber boots made by B.F. Goodrich?",
+        "options": [
+          "Button",
+          "Zipper",
+          "Velcro",
+          "Snap"
+        ],
+        "answerToken": "6c4f4d5e",
+        "explanation": "B.F. Goodrich coined the name for a fastener used on its rubber galoshes; the word mimicked the quick sound it made in use."
+      },
+      {
+        "id": "tapi-6b0bc3cbea2a98719673daac",
+        "category": "MUSIC",
+        "difficulty": "MEDIUM",
+        "prompt": "Which producer oversaw Michael Jackson's album Thriller?",
+        "options": [
+          "Nile Rodgers",
+          "Quincy Jones",
+          "Berry Gordy",
+          "Phil Spector"
+        ],
+        "answerToken": "651dbdaf",
+        "explanation": "Thriller was the second of three studio albums Quincy Jones produced for Michael Jackson, between Off the Wall and Bad."
+      },
+      {
+        "id": "tapi-627164741ba117625baac961",
+        "category": "FOOD & CULTURE",
+        "difficulty": "HARD",
+        "prompt": "Which of these is a popular drink in Jordan?",
+        "options": [
+          "Riga Black Balsam",
+          "Soju",
+          "Sombai",
+          "Arak"
+        ],
+        "answerToken": "2cea905e",
+        "explanation": "Arak is commonly made from grapes and flavored with anise; the anise oil causes the drink to turn cloudy when diluted."
+      },
+      {
+        "id": "art-09",
+        "category": "ART & ARCHITECTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "Which German design school founded by Walter Gropius in Weimar in 1919 united fine art, craft, and industrial architecture?",
+        "options": [
+          "De Stijl",
+          "Bauhaus",
+          "Wiener Werkstatte",
+          "Secession"
+        ],
+        "answerToken": "89d37460",
+        "explanation": "Closed under Nazi pressure in 1933, the Bauhaus profoundly shaped modern typography, furniture, and architecture."
+      },
+      {
+        "id": "tapi-622a1c377cc59eab6f95073d",
+        "category": "CINEMA & TELEVISION",
+        "difficulty": "HARD",
+        "prompt": "Which actor has starred in films including One Flew Over the Cuckoo's Nest and Batman Returns?",
+        "options": [
+          "Danny DeVito",
+          "Ben Kingsley",
+          "Michael Douglas",
+          "Kiefer Sutherland"
+        ],
+        "answerToken": "e4cef833",
+        "explanation": "Danny DeVito played the Penguin in Batman Returns and Martini, a patient at the asylum, in One Flew Over the Cuckoo's Nest."
+      },
+      {
+        "id": "tapi-6262afac4b176d54800e3dd6",
+        "category": "TECHNOLOGY",
+        "difficulty": "EASY",
+        "prompt": "What do people mean when type the letters 'BRB' in a message on the internet?",
+        "options": [
+          "Being Really Bad",
+          "Big Raunchy Bro",
+          "Be Right Back",
+          "Beer, Ribs, Bread"
+        ],
+        "answerToken": "0016b617",
+        "explanation": "Be Right Back is a chat abbreviation that signals a temporary absence; unlike AFK, it explicitly says the sender expects to return."
+      },
+      {
+        "id": "tapi-6463398b01d576cfac3aa37d",
+        "category": "WORLD GEOGRAPHY",
+        "difficulty": "MEDIUM",
+        "prompt": "What is the name of the French flag?",
+        "options": [
+          "The Golden Fleece",
+          "The Union Jack",
+          "Red, White, and Blue",
+          "Tricolor"
+        ],
+        "answerToken": "4b98ed8f",
+        "explanation": "The Tricolor’s blue, white, and red design became a symbol of the French Revolution and the republic."
+      },
+      {
+        "id": "mus-05",
+        "category": "MUSIC",
+        "difficulty": "EASY",
+        "prompt": "In standard musical notation, what Italian dynamic marking instructs a performer to play very softly?",
+        "options": [
+          "Fortissimo",
+          "Crescendo",
+          "Pianissimo",
+          "Staccato"
+        ],
+        "answerToken": "5537fac3",
+        "explanation": "Abbreviated pp, pianissimo means \"very soft,\" whereas fortissimo (ff) means \"very loud.\""
+      },
+      {
+        "id": "foo-11",
+        "category": "FOOD & CULTURE",
+        "difficulty": "MEDIUM",
+        "prompt": "In French pastry, folding cold butter repeatedly into dough to create hundreds of flaky alternating layers for croissants is known as what?",
+        "options": [
+          "Proofing",
+          "Lamination",
+          "Tempering",
+          "Blind baking"
+        ],
+        "answerToken": "fdc18e6a",
+        "explanation": "Steam released from thin butter layers during baking puffs laminated dough into crisp honeycomb strata."
+      },
+      {
+        "id": "tapi-65056f697a97013de78b543f",
+        "category": "SCIENCE & NATURE",
+        "difficulty": "EASY",
+        "prompt": "Which fish has whisker-like feelers next to its mouth?",
+        "options": [
+          "Dogfish",
+          "Catfish",
+          "White shark",
+          "Lungfish"
+        ],
+        "answerToken": "9bb04208",
+        "explanation": "Catfish use their barbels, which contain sensory receptors, to locate food, especially when visibility is poor."
+      }
+    ]
+  }
+}

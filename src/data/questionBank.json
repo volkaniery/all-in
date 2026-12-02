@@ -1,0 +1,2471 @@
+{
+  "curatedSets": [
+    {
+      "dateKey": "2026-12-02",
+      "questionIds": [
+        "tec-06",
+        "mus-01",
+        "spo-06",
+        "foo-06",
+        "cin-06",
+        "lit-06",
+        "sci-14",
+        "his-14",
+        "geo-01",
+        "art-01"
+      ]
+    },
+    {
+      "dateKey": "2026-12-03",
+      "questionIds": [
+        "tec-01",
+        "lit-14",
+        "geo-06",
+        "mus-14",
+        "cin-01",
+        "foo-07",
+        "sci-06",
+        "art-06",
+        "his-01",
+        "spo-07"
+      ]
+    },
+    {
+      "dateKey": "2026-12-04",
+      "questionIds": [
+        "cin-07",
+        "sci-15",
+        "his-02",
+        "art-02",
+        "geo-07",
+        "spo-01",
+        "foo-14",
+        "mus-06",
+        "lit-07",
+        "tec-07"
+      ]
+    },
+    {
+      "dateKey": "2026-12-05",
+      "questionIds": [
+        "lit-15",
+        "geo-14",
+        "spo-02",
+        "tec-08",
+        "mus-07",
+        "sci-07",
+        "art-07",
+        "his-03",
+        "foo-08",
+        "cin-02"
+      ]
+    },
+    {
+      "dateKey": "2026-12-06",
+      "questionIds": [
+        "tec-02",
+        "spo-08",
+        "his-15",
+        "art-08",
+        "lit-08",
+        "sci-01",
+        "geo-15",
+        "mus-08",
+        "foo-09",
+        "cin-03"
+      ]
+    },
+    {
+      "dateKey": "2026-12-07",
+      "questionIds": [
+        "tec-14",
+        "geo-16",
+        "art-09",
+        "cin-08",
+        "sci-02",
+        "lit-09",
+        "his-06",
+        "spo-03",
+        "mus-09",
+        "foo-01"
+      ]
+    },
+    {
+      "dateKey": "2026-12-08",
+      "questionIds": [
+        "cin-04",
+        "his-16",
+        "tec-15",
+        "art-10",
+        "geo-08",
+        "lit-01",
+        "foo-02",
+        "mus-10",
+        "sci-08",
+        "spo-09"
+      ]
+    },
+    {
+      "dateKey": "2026-12-09",
+      "questionIds": [
+        "spo-10",
+        "his-07",
+        "tec-16",
+        "foo-10",
+        "mus-02",
+        "lit-16",
+        "geo-09",
+        "art-03",
+        "sci-03",
+        "cin-09"
+      ]
+    },
+    {
+      "dateKey": "2026-12-10",
+      "questionIds": [
+        "cin-14",
+        "lit-10",
+        "foo-03",
+        "spo-11",
+        "mus-11",
+        "geo-02",
+        "sci-04",
+        "art-11",
+        "his-08",
+        "tec-03"
+      ]
+    },
+    {
+      "dateKey": "2026-12-11",
+      "questionIds": [
+        "art-04",
+        "tec-09",
+        "geo-10",
+        "spo-14",
+        "lit-02",
+        "his-09",
+        "mus-03",
+        "foo-11",
+        "cin-15",
+        "sci-09"
+      ]
+    },
+    {
+      "dateKey": "2026-12-12",
+      "questionIds": [
+        "lit-03",
+        "art-05",
+        "mus-12",
+        "sci-05",
+        "geo-03",
+        "foo-15",
+        "cin-10",
+        "spo-12",
+        "his-10",
+        "tec-10"
+      ]
+    },
+    {
+      "dateKey": "2026-12-13",
+      "questionIds": [
+        "sci-10",
+        "lit-11",
+        "spo-15",
+        "his-11",
+        "art-14",
+        "mus-13",
+        "foo-04",
+        "cin-05",
+        "tec-04",
+        "geo-11"
+      ]
+    },
+    {
+      "dateKey": "2026-12-14",
+      "questionIds": [
+        "tec-05",
+        "art-12",
+        "lit-04",
+        "geo-12",
+        "foo-12",
+        "sci-11",
+        "his-12",
+        "cin-11",
+        "mus-15",
+        "spo-13"
+      ]
+    },
+    {
+      "dateKey": "2026-12-15",
+      "questionIds": [
+        "tec-11",
+        "his-04",
+        "geo-04",
+        "spo-04",
+        "cin-12",
+        "lit-05",
+        "art-13",
+        "mus-16",
+        "sci-12",
+        "foo-13"
+      ]
+    },
+    {
+      "dateKey": "2026-12-16",
+      "questionIds": [
+        "spo-16",
+        "his-05",
+        "tec-12",
+        "geo-13",
+        "mus-04",
+        "art-15",
+        "cin-13",
+        "foo-05",
+        "lit-12",
+        "sci-13"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "geo-01",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "EASY",
+      "prompt": "Which sovereign nation has the longest coastline in the world?",
+      "options": [
+        "Russia",
+        "Indonesia",
+        "Canada",
+        "Australia"
+      ],
+      "answerToken": "6f4ea29e",
+      "explanation": "Canada borders three oceans and has over 202,000 km of coastline."
+    },
+    {
+      "id": "geo-02",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "EASY",
+      "prompt": "Which river flows through the cities of Vienna, Bratislava, Budapest, and Belgrade?",
+      "options": [
+        "Rhine",
+        "Danube",
+        "Elbe",
+        "Dniester"
+      ],
+      "answerToken": "624edfd7",
+      "explanation": "The Danube passes through four national capitals, more than any other river in the world."
+    },
+    {
+      "id": "geo-03",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "EASY",
+      "prompt": "Mount Kilimanjaro stands within the borders of which African nation?",
+      "options": [
+        "Kenya",
+        "Tanzania",
+        "Uganda",
+        "Ethiopia"
+      ],
+      "answerToken": "6d4ede61",
+      "explanation": "Kilimanjaro rises 5,895 meters in northeastern Tanzania near the Kenyan border."
+    },
+    {
+      "id": "geo-04",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "EASY",
+      "prompt": "What is the capital city of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "answerToken": "684ea641",
+      "explanation": "Canberra was founded in 1913 as a planned compromise capital between Sydney and Melbourne."
+    },
+    {
+      "id": "geo-05",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "EASY",
+      "prompt": "Which strait separates Spain from Morocco at the entrance to the Mediterranean Sea?",
+      "options": [
+        "Strait of Hormuz",
+        "Strait of Gibraltar",
+        "Bosporus Strait",
+        "Strait of Malacca"
+      ],
+      "answerToken": "6b4ea8d0",
+      "explanation": "At its narrowest point, the Strait of Gibraltar spans roughly 13 kilometers."
+    },
+    {
+      "id": "geo-06",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which South American country is completely landlocked alongside Bolivia?",
+      "options": [
+        "Uruguay",
+        "Ecuador",
+        "Paraguay",
+        "Suriname"
+      ],
+      "answerToken": "6e4ea528",
+      "explanation": "Bolivia and Paraguay are the only two landlocked sovereign nations in the Americas."
+    },
+    {
+      "id": "geo-07",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Lake Baikal, the deepest freshwater lake on Earth, is located in which region?",
+      "options": [
+        "Patagonia",
+        "Siberia",
+        "Yukon",
+        "Lapland"
+      ],
+      "answerToken": "694ea7b4",
+      "explanation": "Located in southern Siberia, Lake Baikal reaches a maximum depth of 1,642 meters."
+    },
+    {
+      "id": "geo-08",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which European microstate is doubly landlocked between Switzerland and Austria?",
+      "options": [
+        "Andorra",
+        "San Marino",
+        "Luxembourg",
+        "Liechtenstein"
+      ],
+      "answerToken": "644ed567",
+      "explanation": "Liechtenstein and Uzbekistan are the only two doubly landlocked nations on Earth."
+    },
+    {
+      "id": "geo-09",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "The Atacama Desert lies primarily along the Pacific coast of which country?",
+      "options": [
+        "Peru",
+        "Chile",
+        "Argentina",
+        "Colombia"
+      ],
+      "answerToken": "674ed7f7",
+      "explanation": "Northern Chile hosts the Atacama, widely regarded as the driest non-polar desert on Earth."
+    },
+    {
+      "id": "geo-10",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which sea has no coastlines at all and is bounded entirely by Atlantic ocean currents?",
+      "options": [
+        "Timor Sea",
+        "Sargasso Sea",
+        "Celebes Sea",
+        "Kara Sea"
+      ],
+      "answerToken": "6a536804",
+      "explanation": "The Sargasso Sea is defined by four surrounding currents in the North Atlantic Gyre."
+    },
+    {
+      "id": "geo-11",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Istanbul straddles Europe and Asia across which narrow waterway?",
+      "options": [
+        "Dardanelles",
+        "Bosporus",
+        "Suez Canal",
+        "Kerch Strait"
+      ],
+      "answerToken": "6b53667b",
+      "explanation": "The Bosporus links the Black Sea to the Sea of Marmara while dividing Istanbul across two continents."
+    },
+    {
+      "id": "geo-12",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which African country completely surrounds the mountain kingdom of Lesotho?",
+      "options": [
+        "Mozambique",
+        "Namibia",
+        "South Africa",
+        "Botswana"
+      ],
+      "answerToken": "74536d23",
+      "explanation": "Lesotho is one of only three enclaved sovereign countries in the world, entirely surrounded by South Africa."
+    },
+    {
+      "id": "geo-13",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "MEDIUM",
+      "prompt": "On which island is the Indonesian capital city of Jakarta situated?",
+      "options": [
+        "Sumatra",
+        "Borneo",
+        "Sulawesi",
+        "Java"
+      ],
+      "answerToken": "75536a90",
+      "explanation": "Jakarta sits on the northwest coast of Java, the world’s most populous island."
+    },
+    {
+      "id": "geo-14",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "HARD",
+      "prompt": "Which U.S. state lies closest to the continent of Africa?",
+      "options": [
+        "Florida",
+        "Maine",
+        "North Carolina",
+        "Massachusetts"
+      ],
+      "answerToken": "6e5362b2",
+      "explanation": "Quoddy Head, Maine is roughly 5,075 km from El Beddouza, Morocco—closer than any point in Florida."
+    },
+    {
+      "id": "geo-15",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "HARD",
+      "prompt": "What is the capital city of Kazakhstan?",
+      "options": [
+        "Almaty",
+        "Astana",
+        "Tashkent",
+        "Bishkek"
+      ],
+      "answerToken": "6f536024",
+      "explanation": "Astana replaced Almaty as capital in 1997 and reverted from Nur-Sultan back to Astana in 2022."
+    },
+    {
+      "id": "geo-16",
+      "category": "WORLD GEOGRAPHY",
+      "difficulty": "HARD",
+      "prompt": "Through which two oceans does the Panama Canal directly link shipping — running northwest to southeast?",
+      "options": [
+        "Atlantic to Pacific (NW to SE)",
+        "Pacific to Atlantic (NW to SE)",
+        "Atlantic to Indian",
+        "Due East to Due West"
+      ],
+      "answerToken": "685367ec",
+      "explanation": "Due to the S-curve of the Isthmus of Panama, ships sailing from the Atlantic to the Pacific travel northwest to southeast."
+    },
+    {
+      "id": "sci-01",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "EASY",
+      "prompt": "Which chemical element is represented on the periodic table by the symbol Au?",
+      "options": [
+        "Silver",
+        "Gold",
+        "Argon",
+        "Aluminum"
+      ],
+      "answerToken": "3bc48e6a",
+      "explanation": "Au derives from aurum, the Latin word for gold."
+    },
+    {
+      "id": "sci-02",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "EASY",
+      "prompt": "Which planet in our solar system has the highest surface temperature due to its runaway greenhouse atmosphere?",
+      "options": [
+        "Mercury",
+        "Mars",
+        "Venus",
+        "Jupiter"
+      ],
+      "answerToken": "3ec48aa0",
+      "explanation": "Venus averages roughly 465 degrees Celsius, hotter than Mercury despite orbiting farther from the Sun."
+    },
+    {
+      "id": "sci-03",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "EASY",
+      "prompt": "What is the powerhouse organelle responsible for generating most of a eukaryotic cell’s ATP?",
+      "options": [
+        "Ribosome",
+        "Golgi apparatus",
+        "Mitochondrion",
+        "Lysosome"
+      ],
+      "answerToken": "39c48d4d",
+      "explanation": "Mitochondria convert chemical energy from nutrients into adenosine triphosphate (ATP)."
+    },
+    {
+      "id": "sci-04",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "EASY",
+      "prompt": "Approximately how long does light take to travel from the Sun to Earth?",
+      "options": [
+        "8 seconds",
+        "8 minutes 20 seconds",
+        "42 minutes",
+        "2 hours"
+      ],
+      "answerToken": "3cc48987",
+      "explanation": "At roughly 299,792 km/s across 149.6 million km, sunlight reaches Earth in about 499 seconds."
+    },
+    {
+      "id": "sci-05",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "EASY",
+      "prompt": "Which gas makes up roughly 78 percent of Earth’s dry atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "answerToken": "3fc48816",
+      "explanation": "Molecular nitrogen (N2) accounts for 78.08 percent of Earth’s atmosphere by volume."
+    },
+    {
+      "id": "sci-06",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Alongside mercury, which is the only other element that is liquid at standard room temperature and pressure (25 °C)?",
+      "options": [
+        "Gallium",
+        "Bromine",
+        "Cesium",
+        "Francium"
+      ],
+      "answerToken": "32c4856e",
+      "explanation": "Bromine melts at -7.2 degrees Celsius and boils at 58.8 degrees Celsius, making it liquid at room temperature."
+    },
+    {
+      "id": "sci-07",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What scale is used by seismologists today as the standard measure of total energy released by an earthquake?",
+      "options": [
+        "Fujita scale",
+        "Mohs scale",
+        "Moment magnitude scale",
+        "Beaufort scale"
+      ],
+      "answerToken": "3dc487fb",
+      "explanation": "The moment magnitude scale (Mw) superseded the older local Richter scale for accurately measuring large earthquakes."
+    },
+    {
+      "id": "sci-08",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which mammal is capable of true sustained flight rather than gliding?",
+      "options": [
+        "Sugar glider",
+        "Colugo",
+        "Fruit bat",
+        "Flying squirrel"
+      ],
+      "answerToken": "00c49b60",
+      "explanation": "Bats (order Chiroptera) are the only mammals capable of true powered flight."
+    },
+    {
+      "id": "sci-09",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What phenomenon causes ambulance sirens to drop in pitch as the vehicle passes an observer?",
+      "options": [
+        "Rayleigh scattering",
+        "Doppler effect",
+        "Coriolis effect",
+        "Photoelectric effect"
+      ],
+      "answerToken": "03c49df1",
+      "explanation": "Wavefronts compress on approach and stretch upon recession, shifting perceived frequency."
+    },
+    {
+      "id": "sci-10",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "How many hearts does a common octopus possess?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answerToken": "06c957d0",
+      "explanation": "An octopus has two branchial hearts that pump blood through the gills and one systemic heart for the body."
+    },
+    {
+      "id": "sci-11",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which blood type is known as the universal red-blood-cell donor?",
+      "options": [
+        "AB positive",
+        "O negative",
+        "O positive",
+        "AB negative"
+      ],
+      "answerToken": "07c95545",
+      "explanation": "O-negative red blood cells lack A, B, and RhD surface antigens, minimizing transfusion reactions."
+    },
+    {
+      "id": "sci-12",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which moon of Saturn possesses a thick nitrogen-rich atmosphere and liquid hydrocarbon lakes?",
+      "options": [
+        "Enceladus",
+        "Europa",
+        "Titan",
+        "Ganymede"
+      ],
+      "answerToken": "00c9580f",
+      "explanation": "Titan is the only moon in the solar system known to hold a dense atmosphere and stable surface liquids."
+    },
+    {
+      "id": "sci-13",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What metal has the highest melting point of all pure chemical elements?",
+      "options": [
+        "Titanium",
+        "Platinum",
+        "Tungsten",
+        "Osmium"
+      ],
+      "answerToken": "01c9567d",
+      "explanation": "Tungsten melts at 3,422 degrees Celsius, explaining its classic use in incandescent filaments and rocket nozzles."
+    },
+    {
+      "id": "sci-14",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "HARD",
+      "prompt": "What name is given to the boundary temperature and pressure at which solid, liquid, and gas phases of a substance coexist in equilibrium?",
+      "options": [
+        "Curie point",
+        "Triple point",
+        "Eutectic point",
+        "Lagrange point"
+      ],
+      "answerToken": "02c95d25",
+      "explanation": "For pure water, the triple point occurs at 0.01 degrees Celsius and 611.657 pascals."
+    },
+    {
+      "id": "sci-15",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "HARD",
+      "prompt": "Which physicist formulated the exclusion principle stating that no two identical fermions can occupy the same quantum state simultaneously?",
+      "options": [
+        "Werner Heisenberg",
+        "Wolfgang Pauli",
+        "Erwin Schrodinger",
+        "Paul Dirac"
+      ],
+      "answerToken": "03c95a9a",
+      "explanation": "Wolfgang Pauli proposed the exclusion principle in 1925, explaining atomic electron shell structure."
+    },
+    {
+      "id": "sci-16",
+      "category": "SCIENCE & NATURE",
+      "difficulty": "HARD",
+      "prompt": "What class of catalytic RNA molecules proved that proteins are not the only biological enzymes?",
+      "options": [
+        "Prions",
+        "Ribozymes",
+        "Telomeres",
+        "Plasmids"
+      ],
+      "answerToken": "0cc95e41",
+      "explanation": "Thomas Cech and Sidney Altman shared the 1989 Nobel Prize in Chemistry for discovering catalytic RNA (ribozymes)."
+    },
+    {
+      "id": "his-01",
+      "category": "HISTORY",
+      "difficulty": "EASY",
+      "prompt": "In which year did the Berlin Wall fall?",
+      "options": [
+        "1987",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "answerToken": "2edc41b3",
+      "explanation": "East Germany opened checkpoints through the Berlin Wall on the night of November 9, 1989."
+    },
+    {
+      "id": "his-02",
+      "category": "HISTORY",
+      "difficulty": "EASY",
+      "prompt": "Which ancient civilization built the citadel of Machu Picchu in the Andes?",
+      "options": [
+        "Aztec",
+        "Maya",
+        "Inca",
+        "Olmec"
+      ],
+      "answerToken": "2fdc7f27",
+      "explanation": "Machu Picchu was constructed in the mid-15th century as a royal estate for Inca emperor Pachacuti."
+    },
+    {
+      "id": "his-03",
+      "category": "HISTORY",
+      "difficulty": "EASY",
+      "prompt": "Who was the first woman to win a Nobel Prize, and the only person to win in two different scientific fields?",
+      "options": [
+        "Rosalind Franklin",
+        "Lise Meitner",
+        "Marie Curie",
+        "Dorothy Hodgkin"
+      ],
+      "answerToken": "2cdc7c98",
+      "explanation": "Marie Curie won the Nobel Prize in Physics in 1903 and in Chemistry in 1911."
+    },
+    {
+      "id": "his-04",
+      "category": "HISTORY",
+      "difficulty": "EASY",
+      "prompt": "Which ship rescued the surviving passengers of the RMS Titanic in April 1912?",
+      "options": [
+        "RMS Lusitania",
+        "RMS Carpathia",
+        "RMS Olympic",
+        "SS Californian"
+      ],
+      "answerToken": "2ddc7a0d",
+      "explanation": "Under Captain Arthur Rostron, RMS Carpathia steamed through icefields to rescue over 700 Titanic survivors."
+    },
+    {
+      "id": "his-05",
+      "category": "HISTORY",
+      "difficulty": "EASY",
+      "prompt": "In 1215, King John of England affixed his seal to which foundational constitutional charter at Runnymede?",
+      "options": [
+        "Domesday Book",
+        "Magna Carta",
+        "Bill of Rights",
+        "Edict of Nantes"
+      ],
+      "answerToken": "22dc787f",
+      "explanation": "Magna Carta established the principle that the monarch was subject to the rule of law."
+    },
+    {
+      "id": "his-06",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Carthaginian general led war elephants across the Alps into Italy during the Second Punic War?",
+      "options": [
+        "Hamilcar Barca",
+        "Hannibal",
+        "Scipio Africanus",
+        "Hasdrubal"
+      ],
+      "answerToken": "23dc79d2",
+      "explanation": "Hannibal crossed the Alps in 218 BCE and won decisive victories at Trebia, Trasimene, and Cannae."
+    },
+    {
+      "id": "his-07",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "The Rosetta Stone features the same decree inscribed in Egyptian hieroglyphs, Demotic script, and which third language?",
+      "options": [
+        "Latin",
+        "Phoenician",
+        "Ancient Greek",
+        "Aramaic"
+      ],
+      "answerToken": "20dc7747",
+      "explanation": "Because scholars still read Ancient Greek, Jean-Francois Champollion deciphered Egyptian hieroglyphs in 1822."
+    },
+    {
+      "id": "his-08",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which 1494 treaty divided newly discovered lands outside Europe between Portugal and Castile?",
+      "options": [
+        "Treaty of Utrecht",
+        "Treaty of Tordesillas",
+        "Peace of Westphalia",
+        "Treaty of Ghent"
+      ],
+      "answerToken": "21dc74bb",
+      "explanation": "The Treaty of Tordesillas drew a meridian west of Cape Verde, explaining why Portuguese took root in Brazil."
+    },
+    {
+      "id": "his-09",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "What was the capital of the Byzantine Empire until its fall to Ottoman forces in 1453?",
+      "options": [
+        "Alexandria",
+        "Antioch",
+        "Constantinople",
+        "Ravenna"
+      ],
+      "answerToken": "26dc722a",
+      "explanation": "Sultan Mehmed II captured Constantinople on May 29, 1453, ending over a millennium of Eastern Roman rule."
+    },
+    {
+      "id": "his-10",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Apollo mission was the last crewed flight to land astronauts on the Moon in December 1972?",
+      "options": [
+        "Apollo 15",
+        "Apollo 16",
+        "Apollo 17",
+        "Apollo 18"
+      ],
+      "answerToken": "23dfb848",
+      "explanation": "Gene Cernan and Harrison Schmitt walked in the Taurus-Littrow valley aboard Apollo 17."
+    },
+    {
+      "id": "his-11",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Haitian revolutionary leader spearheaded the uprising that established the first independent Black republic in the Americas?",
+      "options": [
+        "Simon Bolivar",
+        "Toussaint Louverture",
+        "Benito Juarez",
+        "Jose Marti"
+      ],
+      "answerToken": "22dfbad4",
+      "explanation": "Toussaint Louverture led the Haitian Revolution through the 1790s before independence was proclaimed in 1804."
+    },
+    {
+      "id": "his-12",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "During the Meiji Restoration of 1868, the Japanese imperial court moved from Kyoto to Edo and renamed the city what?",
+      "options": [
+        "Osaka",
+        "Yokohama",
+        "Tokyo",
+        "Nagoya"
+      ],
+      "answerToken": "2ddfbd61",
+      "explanation": "Edo was renamed Tokyo, literally meaning Eastern Capital."
+    },
+    {
+      "id": "his-13",
+      "category": "HISTORY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which epidemic of 1347 to 1351 wiped out an estimated 30 to 50 percent of Europe’s population?",
+      "options": [
+        "Antonine Plague",
+        "Plague of Justinian",
+        "Black Death",
+        "Great Plague of London"
+      ],
+      "answerToken": "2cdfbff3",
+      "explanation": "Caused by Yersinia pestis, the Black Death reshaped European labor, medicine, and society."
+    },
+    {
+      "id": "his-14",
+      "category": "HISTORY",
+      "difficulty": "HARD",
+      "prompt": "Which 1648 series of treaties ended the Thirty Years’ War and established foundational principles of modern state sovereignty?",
+      "options": [
+        "Congress of Vienna",
+        "Peace of Westphalia",
+        "Peace of Augsburg",
+        "Treaty of Karlowitz"
+      ],
+      "answerToken": "27dfb2f4",
+      "explanation": "Signed in Osnabruck and Munster, the Peace of Westphalia reorganized central Europe after decades of conflict."
+    },
+    {
+      "id": "his-15",
+      "category": "HISTORY",
+      "difficulty": "HARD",
+      "prompt": "Who served as Prime Minister of the United Kingdom immediately after Winston Churchill lost the July 1945 general election?",
+      "options": [
+        "Anthony Eden",
+        "Clement Attlee",
+        "Harold Macmillan",
+        "Neville Chamberlain"
+      ],
+      "answerToken": "26dfb482",
+      "explanation": "Labour leader Clement Attlee won a landslide victory in July 1945 and founded the National Health Service."
+    },
+    {
+      "id": "his-16",
+      "category": "HISTORY",
+      "difficulty": "HARD",
+      "prompt": "Which wealthy 14th-century ruler of the Mali Empire famously disrupted gold markets in Cairo during his 1324 pilgrimage to Mecca?",
+      "options": [
+        "Sundiata Keita",
+        "Mansa Musa",
+        "Askia Muhammad",
+        "Shaka Zulu"
+      ],
+      "answerToken": "21dfb72f",
+      "explanation": "Mansa Musa distributed so much gold along his hajj route that gold prices in Egypt remained depressed for years."
+    },
+    {
+      "id": "cin-01",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "EASY",
+      "prompt": "Which 2019 South Korean thriller became the first non-English-language film to win the Academy Award for Best Picture?",
+      "options": [
+        "Oldboy",
+        "Parasite",
+        "Minari",
+        "Burning"
+      ],
+      "answerToken": "fddd0e9c",
+      "explanation": "Directed by Bong Joon-ho, Parasite won four Oscars including Best Picture and Best Director."
+    },
+    {
+      "id": "cin-02",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "EASY",
+      "prompt": "In The Matrix (1999), what color pill does Neo swallow to learn the truth about reality?",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Amber"
+      ],
+      "answerToken": "fedd1247",
+      "explanation": "Morpheus offers Neo the blue pill to forget or the red pill to leave the simulated Matrix."
+    },
+    {
+      "id": "cin-03",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "EASY",
+      "prompt": "Who directed the original 1993 science-fiction adventure film Jurassic Park?",
+      "options": [
+        "James Cameron",
+        "George Lucas",
+        "Steven Spielberg",
+        "Ridley Scott"
+      ],
+      "answerToken": "ffdd13b6",
+      "explanation": "Steven Spielberg adapted Michael Crichton’s novel into the highest-grossing film of its era."
+    },
+    {
+      "id": "cin-04",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "EASY",
+      "prompt": "Which real New Mexico city serves as the primary setting of Breaking Bad and Better Call Saul?",
+      "options": [
+        "Santa Fe",
+        "Albuquerque",
+        "Roswell",
+        "Las Cruces"
+      ],
+      "answerToken": "f8dd177c",
+      "explanation": "Creator Vince Gilligan relocated the script from Riverside, California to Albuquerque due to New Mexico film incentives."
+    },
+    {
+      "id": "cin-05",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "EASY",
+      "prompt": "What is the name of the hotel haunted over winter in Stanley Kubrick’s The Shining?",
+      "options": [
+        "Bates Motel",
+        "Overlook Hotel",
+        "Continental Hotel",
+        "Grand Budapest Hotel"
+      ],
+      "answerToken": "f9dd14d1",
+      "explanation": "Jack Torrance takes the winter caretaker job at the isolated Overlook Hotel in the Colorado Rockies."
+    },
+    {
+      "id": "cin-06",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "Which composer wrote the iconic two-note shark theme for Jaws as well as the scores for Star Wars and Indiana Jones?",
+      "options": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "John Williams",
+        "Howard Shore"
+      ],
+      "answerToken": "fadd1b9b",
+      "explanation": "John Williams has received over 50 Academy Award nominations across six decades of film scoring."
+    },
+    {
+      "id": "cin-07",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "In Citizen Kane (1941), what object turns out to be the meaning of Charles Foster Kane’s dying word, \"Rosebud\"?",
+      "options": [
+        "A pocket watch",
+        "A childhood sled",
+        "A snow globe",
+        "A racehorse"
+      ],
+      "answerToken": "fbdd190a",
+      "explanation": "The final shot reveals \"Rosebud\" painted across Kane’s boyhood wooden sled as it burns in a furnace."
+    },
+    {
+      "id": "cin-08",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Studio Ghibli film written and directed by Hayao Miyazaki won the 2003 Academy Award for Best Animated Feature?",
+      "options": [
+        "Princess Mononoke",
+        "My Neighbor Totoro",
+        "Spirited Away",
+        "Howl’s Moving Castle"
+      ],
+      "answerToken": "c4dd1cb2",
+      "explanation": "Spirited Away held Japan’s all-time box office record for nearly two decades after its 2001 release."
+    },
+    {
+      "id": "cin-09",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "In HBO’s Succession, what is the name of the global media and entertainment conglomerate controlled by the Roy family?",
+      "options": [
+        "Lumon Industries",
+        "Waystar Royco",
+        "Massive Dynamic",
+        "Sterling Cooper"
+      ],
+      "answerToken": "c5dd1a27",
+      "explanation": "Logan Roy founded Waystar Royco, sparking a four-season succession battle among his children."
+    },
+    {
+      "id": "cin-10",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "Which actor portrayed Anton Chigurh in the Coen brothers’ 2007 thriller No Country for Old Men?",
+      "options": [
+        "Josh Brolin",
+        "Benicio del Toro",
+        "Javier Bardem",
+        "Viggo Mortensen"
+      ],
+      "answerToken": "d6df3b73",
+      "explanation": "Javier Bardem won the Academy Award for Best Supporting Actor for his chilling performance as Chigurh."
+    },
+    {
+      "id": "cin-11",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "Ridley Scott’s 1982 sci-fi noir Blade Runner was adapted from a novel by which science-fiction author?",
+      "options": [
+        "Isaac Asimov",
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "William Gibson"
+      ],
+      "answerToken": "d1df3d01",
+      "explanation": "Blade Runner adapts Philip K. Dick’s 1968 novel Do Androids Dream of Electric Sheep?."
+    },
+    {
+      "id": "cin-12",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "Which 1957 courtroom drama directed by Sidney Lumet takes place almost entirely inside a single jury deliberation room?",
+      "options": [
+        "Witness for the Prosecution",
+        "Anatomy of a Murder",
+        "12 Angry Men",
+        "Judgment at Nuremberg"
+      ],
+      "answerToken": "d4df365a",
+      "explanation": "Henry Fonda stars as Juror 8, initially the lone holdout for acquittal in 12 Angry Men."
+    },
+    {
+      "id": "cin-13",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "MEDIUM",
+      "prompt": "What company employs the \"severed\" office workers led by Mark Scout in the Apple TV+ series Severance?",
+      "options": [
+        "Delos Inc.",
+        "Lumon Industries",
+        "Tyrell Corporation",
+        "Cyberdyne Systems"
+      ],
+      "answerToken": "d7df38e6",
+      "explanation": "Lumon Industries surgically separates employees’ work memories (\"innies\") from their personal lives (\"outies\")."
+    },
+    {
+      "id": "cin-14",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "HARD",
+      "prompt": "Which Akira Kurosawa film inspired both The Magnificent Seven (1960) and Pixar’s A Bug’s Life (1998)?",
+      "options": [
+        "Rashomon",
+        "Yojimbo",
+        "Seven Samurai",
+        "Ran"
+      ],
+      "answerToken": "cadf353e",
+      "explanation": "Released in 1954, Seven Samurai pioneered the \"assembling a team to defend a village\" narrative blueprint."
+    },
+    {
+      "id": "cin-15",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "HARD",
+      "prompt": "Only three films have swept the \"Big Five\" Oscars (Picture, Director, Actor, Actress, Screenplay): It Happened One Night, One Flew Over the Cuckoo’s Nest, and which 1991 film?",
+      "options": [
+        "Unforgiven",
+        "The Silence of the Lambs",
+        "Schindler’s List",
+        "American Beauty"
+      ],
+      "answerToken": "d5df37cf",
+      "explanation": "Directed by Jonathan Demme, The Silence of the Lambs swept all five top Academy Award categories at the 64th Oscars."
+    },
+    {
+      "id": "cin-16",
+      "category": "CINEMA & TELEVISION",
+      "difficulty": "HARD",
+      "prompt": "Which cinematographer shot Blade Runner 2049, 1917, Fargo, and No Country for Old Men?",
+      "options": [
+        "Emmanuel Lubezki",
+        "Roger Deakins",
+        "Hoyte van Hoytema",
+        "Greig Fraser"
+      ],
+      "answerToken": "c8df3006",
+      "explanation": "Sir Roger Deakins won back-to-back Best Cinematography Oscars for Blade Runner 2049 and 1917 after 13 prior nominations."
+    },
+    {
+      "id": "mus-01",
+      "category": "MUSIC",
+      "difficulty": "EASY",
+      "prompt": "Which British rock band released the 1973 concept album The Dark Side of the Moon?",
+      "options": [
+        "Led Zeppelin",
+        "Pink Floyd",
+        "The Rolling Stones",
+        "Genesis"
+      ],
+      "answerToken": "5137c017",
+      "explanation": "Pink Floyd’s eighth studio album spent over 980 weeks on the Billboard 200 chart."
+    },
+    {
+      "id": "mus-02",
+      "category": "MUSIC",
+      "difficulty": "EASY",
+      "prompt": "How many strings does a standard concert violin have?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "answerToken": "5037c2a0",
+      "explanation": "A standard violin has four strings tuned in perfect fifths: G, D, A, and E."
+    },
+    {
+      "id": "mus-03",
+      "category": "MUSIC",
+      "difficulty": "EASY",
+      "prompt": "Which artist released the best-selling 1982 album Thriller?",
+      "options": [
+        "Prince",
+        "Michael Jackson",
+        "Stevie Wonder",
+        "Lionel Richie"
+      ],
+      "answerToken": "5337c533",
+      "explanation": "Produced with Quincy Jones, Thriller remains the best-selling studio album in recorded music history."
+    },
+    {
+      "id": "mus-04",
+      "category": "MUSIC",
+      "difficulty": "EASY",
+      "prompt": "Freddie Mercury served as the lead vocalist and frontman of which rock band?",
+      "options": [
+        "Queen",
+        "Deep Purple",
+        "Fleetwood Mac",
+        "Electric Light Orchestra"
+      ],
+      "answerToken": "4a37f837",
+      "explanation": "Formed in London in 1970, Queen featured Freddie Mercury, Brian May, Roger Taylor, and John Deacon."
+    },
+    {
+      "id": "mus-05",
+      "category": "MUSIC",
+      "difficulty": "EASY",
+      "prompt": "In standard musical notation, what Italian dynamic marking instructs a performer to play very softly?",
+      "options": [
+        "Fortissimo",
+        "Crescendo",
+        "Pianissimo",
+        "Staccato"
+      ],
+      "answerToken": "5537fac3",
+      "explanation": "Abbreviated pp, pianissimo means \"very soft,\" whereas fortissimo (ff) means \"very loud.\""
+    },
+    {
+      "id": "mus-06",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Miles Davis recorded Kind of Blue (1959), the best-selling jazz album of all time, playing which primary instrument?",
+      "options": [
+        "Tenor saxophone",
+        "Double bass",
+        "Trumpet",
+        "Piano"
+      ],
+      "answerToken": "5437fd6e",
+      "explanation": "Miles Davis led a legendary sextet featuring John Coltrane, Cannonball Adderley, and Bill Evans."
+    },
+    {
+      "id": "mus-07",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Which French electronic duo released the albums Homework, Discovery, and Random Access Memories?",
+      "options": [
+        "Justice",
+        "Air",
+        "Daft Punk",
+        "Cassius"
+      ],
+      "answerToken": "5737fffc",
+      "explanation": "Thomas Bangalter and Guy-Manuel de Homem-Christo formed Daft Punk in Paris in 1993."
+    },
+    {
+      "id": "mus-08",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Ludwig van Beethoven incorporated Friedrich Schiller’s \"Ode to Joy\" into the final movement of which symphony?",
+      "options": [
+        "Symphony No. 3",
+        "Symphony No. 5",
+        "Symphony No. 7",
+        "Symphony No. 9"
+      ],
+      "answerToken": "4e37f2e2",
+      "explanation": "Premiered in Vienna in 1824, Beethoven’s Ninth was the first major symphony to include vocal soloists and a chorus."
+    },
+    {
+      "id": "mus-09",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Which city in England was the birthplace of The Beatles?",
+      "options": [
+        "Manchester",
+        "Birmingham",
+        "Liverpool",
+        "Sheffield"
+      ],
+      "answerToken": "4937f48e",
+      "explanation": "John Lennon, Paul McCartney, George Harrison, and Ringo Starr all grew up in Liverpool."
+    },
+    {
+      "id": "mus-10",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Johnny Cash recorded a celebrated 1968 live album inside which California state prison?",
+      "options": [
+        "San Quentin",
+        "Alcatraz",
+        "Folsom Prison",
+        "Pelican Bay"
+      ],
+      "answerToken": "5c358980",
+      "explanation": "At Folsom Prison revived Cash’s career and opened with a live rendition of \"Folsom Prison Blues.\""
+    },
+    {
+      "id": "mus-11",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Icelandic singer-songwriter rose to international fame fronting The Sugarcubes before releasing Debut, Post, and Homogenic?",
+      "options": [
+        "Sigur Ros",
+        "Bjork",
+        "Emiliana Torrini",
+        "Laufey"
+      ],
+      "answerToken": "5d3587f1",
+      "explanation": "Bjork launched her solo career with Debut in 1993 after The Sugarcubes disbanded."
+    },
+    {
+      "id": "mus-12",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "What early electronic instrument is played without physical contact by moving both hands near two metal antennas?",
+      "options": [
+        "Mellotron",
+        "Ondes Martenot",
+        "Theremin",
+        "Clavinet"
+      ],
+      "answerToken": "52358564",
+      "explanation": "Patented by Leon Theremin in 1928, one antenna controls pitch while the other controls volume."
+    },
+    {
+      "id": "mus-13",
+      "category": "MUSIC",
+      "difficulty": "MEDIUM",
+      "prompt": "Fleetwood Mac’s 1977 blockbuster album Rumours was recorded predominantly in which U.S. state?",
+      "options": [
+        "New York",
+        "Tennessee",
+        "California",
+        "Florida"
+      ],
+      "answerToken": "533582db",
+      "explanation": "Most of Rumours was tracked at the Record Plant in Sausalito, California."
+    },
+    {
+      "id": "mus-14",
+      "category": "MUSIC",
+      "difficulty": "HARD",
+      "prompt": "Which Italian town was home to famed Baroque violin luthier Antonio Stradivari?",
+      "options": [
+        "Modena",
+        "Cremona",
+        "Verona",
+        "Bologna"
+      ],
+      "answerToken": "5035804e",
+      "explanation": "Stradivari crafted violins, cellos, and guitars in Cremona during the late 17th and early 18th centuries."
+    },
+    {
+      "id": "mus-15",
+      "category": "MUSIC",
+      "difficulty": "HARD",
+      "prompt": "Dave Brubeck’s jazz standard \"Take Five\" (composed by Paul Desmond) is written in which unusual time signature?",
+      "options": [
+        "7/8",
+        "5/4",
+        "9/8",
+        "6/4"
+      ],
+      "answerToken": "513581bc",
+      "explanation": "Driven by Joe Morello’s drum groove, \"Take Five\" popularized 5/4 meter on mainstream radio in 1959."
+    },
+    {
+      "id": "mus-16",
+      "category": "MUSIC",
+      "difficulty": "HARD",
+      "prompt": "Which producer pioneered the \"Wall of Sound\" recording technique before later producing The Beatles’ Let It Be and the Ramones’ End of the Century?",
+      "options": [
+        "George Martin",
+        "Brian Eno",
+        "Phil Spector",
+        "Quincy Jones"
+      ],
+      "answerToken": "5635bf13",
+      "explanation": "Phil Spector developed his dense orchestral layering at Gold Star Studios in Los Angeles in the early 1960s."
+    },
+    {
+      "id": "lit-01",
+      "category": "LITERATURE",
+      "difficulty": "EASY",
+      "prompt": "Who wrote the dystopian novels Animal Farm and Nineteen Eighty-Four?",
+      "options": [
+        "Aldous Huxley",
+        "George Orwell",
+        "Ray Bradbury",
+        "H. G. Wells"
+      ],
+      "answerToken": "2fb514f1",
+      "explanation": "Eric Arthur Blair published both classics under his pen name George Orwell in 1945 and 1949."
+    },
+    {
+      "id": "lit-02",
+      "category": "LITERATURE",
+      "difficulty": "EASY",
+      "prompt": "What is the opening three-word sentence of Herman Melville’s 1851 novel Moby-Dick?",
+      "options": [
+        "It was dark.",
+        "Call me Ishmael.",
+        "Once at sea.",
+        "Behold the whale."
+      ],
+      "answerToken": "22b5114a",
+      "explanation": "\"Call me Ishmael.\" introduces the narrator aboard Captain Ahab’s whaling ship Pequod."
+    },
+    {
+      "id": "lit-03",
+      "category": "LITERATURE",
+      "difficulty": "EASY",
+      "prompt": "Which British author created the Belgian detective Hercule Poirot and Miss Marple?",
+      "options": [
+        "Dorothy L. Sayers",
+        "Arthur Conan Doyle",
+        "Agatha Christie",
+        "P. D. James"
+      ],
+      "answerToken": "2db513d6",
+      "explanation": "Agatha Christie wrote 66 detective novels and 14 short-story collections, making her the best-selling novelist in history."
+    },
+    {
+      "id": "lit-04",
+      "category": "LITERATURE",
+      "difficulty": "EASY",
+      "prompt": "In Mary Shelley’s gothic novel Frankenstein, what is the first name of the scientist who creates the creature?",
+      "options": [
+        "Henry",
+        "Victor",
+        "Robert",
+        "Arthur"
+      ],
+      "answerToken": "20b50c2e",
+      "explanation": "Victor Frankenstein assembles and animates the nameless creature while studying at Ingolstadt."
+    },
+    {
+      "id": "lit-05",
+      "category": "LITERATURE",
+      "difficulty": "EASY",
+      "prompt": "Which Shakespearean tragedy opens with three witches asking when they shall meet again?",
+      "options": [
+        "Hamlet",
+        "Othello",
+        "King Lear",
+        "Macbeth"
+      ],
+      "answerToken": "23b50ebe",
+      "explanation": "Macbeth opens in thunder and lightning with the Weird Sisters on a Scottish heath."
+    },
+    {
+      "id": "lit-06",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Gabriel Garcia Marquez set his landmark magical-realist novel One Hundred Years of Solitude in which fictional town?",
+      "options": [
+        "Comala",
+        "Macondo",
+        "Santa Teresa",
+        "Yoknapatawpha"
+      ],
+      "answerToken": "26b50bf5",
+      "explanation": "Seven generations of the Buendia family rise and fall in the mythical Colombian town of Macondo."
+    },
+    {
+      "id": "lit-07",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "At what temperature does Ray Bradbury state book paper catches fire and burns in the title of his 1953 novel?",
+      "options": [
+        "Fahrenheit 212",
+        "Fahrenheit 351",
+        "Fahrenheit 451",
+        "Fahrenheit 541"
+      ],
+      "answerToken": "21b50d80",
+      "explanation": "Guy Montag works as a book-burning \"fireman\" in Bradbury’s Fahrenheit 451."
+    },
+    {
+      "id": "lit-08",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "James Joyce’s modernist novel Ulysses chronicles a single day (June 16, 1904) in which European capital?",
+      "options": [
+        "London",
+        "Paris",
+        "Dublin",
+        "Trieste"
+      ],
+      "answerToken": "24b506db",
+      "explanation": "June 16 is celebrated worldwide as Bloomsday after protagonist Leopold Bloom’s walk across Dublin."
+    },
+    {
+      "id": "lit-09",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Who wrote The Handmaid’s Tale (1985) and its 2019 sequel The Testaments?",
+      "options": [
+        "Ursula K. Le Guin",
+        "Margaret Atwood",
+        "Kazuo Ishiguro",
+        "Doris Lessing"
+      ],
+      "answerToken": "27b5096a",
+      "explanation": "Canadian author Margaret Atwood won her second Booker Prize for The Testaments in 2019."
+    },
+    {
+      "id": "lit-10",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "In F. Scott Fitzgerald’s The Great Gatsby, who narrates the story of his mysterious neighbor Jay Gatsby?",
+      "options": [
+        "Tom Buchanan",
+        "Nick Carraway",
+        "Meyer Wolfsheim",
+        "George Wilson"
+      ],
+      "answerToken": "cabbe81b",
+      "explanation": "Bond salesman Nick Carraway rents the small cottage next door to Gatsby’s West Egg mansion."
+    },
+    {
+      "id": "lit-11",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Russian novelist authored both Crime and Punishment and The Brothers Karamazov?",
+      "options": [
+        "Leo Tolstoy",
+        "Anton Chekhov",
+        "Fyodor Dostoevsky",
+        "Ivan Turgenev"
+      ],
+      "answerToken": "cbbbe98e",
+      "explanation": "Dostoevsky published Crime and Punishment in 1866 and completed The Brothers Karamazov shortly before his death in 1881."
+    },
+    {
+      "id": "lit-12",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What desert planet is the sole natural source of the spice melange in Frank Herbert’s Dune?",
+      "options": [
+        "Caladan",
+        "Giedi Prime",
+        "Arrakis",
+        "Salusa Secundus"
+      ],
+      "answerToken": "d4bbed35",
+      "explanation": "Control of Arrakis and its giant sandworms drives the political struggle between Houses Atreides and Harkonnen."
+    },
+    {
+      "id": "lit-13",
+      "category": "LITERATURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which epic Old English poem sees its Geatish hero battle the monster Grendel, Grendel’s mother, and a dragon?",
+      "options": [
+        "Sir Gawain",
+        "The Canterbury Tales",
+        "Beowulf",
+        "Paradise Lost"
+      ],
+      "answerToken": "d5bbeaa7",
+      "explanation": "Surviving in a single medieval manuscript, Beowulf is one of the oldest major works of Old English literature."
+    },
+    {
+      "id": "lit-14",
+      "category": "LITERATURE",
+      "difficulty": "HARD",
+      "prompt": "Under what masculine pseudonym did Mary Ann Evans publish Middlemarch in 1871–72?",
+      "options": [
+        "Currer Bell",
+        "George Eliot",
+        "George Sand",
+        "Ellis Bell"
+      ],
+      "answerToken": "d6bbee6d",
+      "explanation": "Mary Ann Evans adopted the pen name George Eliot so Victorian critics would judge her fiction seriously."
+    },
+    {
+      "id": "lit-15",
+      "category": "LITERATURE",
+      "difficulty": "HARD",
+      "prompt": "Which Argentine writer, blind in his later decades, crafted labyrinthine short-story collections Ficciones and The Aleph?",
+      "options": [
+        "Julio Cortazar",
+        "Jorge Luis Borges",
+        "Roberto Bolano",
+        "Adolfo Bioy Casares"
+      ],
+      "answerToken": "d7bbefc0",
+      "explanation": "Borges served as director of Argentina’s National Library and reshaped 20th-century speculative fiction."
+    },
+    {
+      "id": "lit-16",
+      "category": "LITERATURE",
+      "difficulty": "HARD",
+      "prompt": "Written around the year 1000 CE by court noblewoman Murasaki Shikibu, what Japanese work is widely regarded as the world’s first modern novel?",
+      "options": [
+        "The Pillow Book",
+        "The Tale of the Heike",
+        "The Tale of Genji",
+        "Rashomon"
+      ],
+      "answerToken": "d0bbf28a",
+      "explanation": "The Tale of Genji portrays courtly life during Japan’s Heian period across 54 chapters."
+    },
+    {
+      "id": "tec-01",
+      "category": "TECHNOLOGY",
+      "difficulty": "EASY",
+      "prompt": "What does the \"HTTP\" at the start of a web address stand for?",
+      "options": [
+        "HyperText Transfer Protocol",
+        "High Transmission Text Process",
+        "Host Terminal Transfer Path",
+        "Hybrid Text Transport Protocol"
+      ],
+      "answerToken": "d84f6c1a",
+      "explanation": "Invented by Tim Berners-Lee at CERN in 1989, HTTP underpins data communication on the World Wide Web."
+    },
+    {
+      "id": "tec-02",
+      "category": "TECHNOLOGY",
+      "difficulty": "EASY",
+      "prompt": "How many bits make up one standard byte in modern computing?",
+      "options": [
+        "Four",
+        "Eight",
+        "Sixteen",
+        "Thirty-two"
+      ],
+      "answerToken": "d94f6d8d",
+      "explanation": "An 8-bit byte can represent 256 distinct values (0 through 255)."
+    },
+    {
+      "id": "tec-03",
+      "category": "TECHNOLOGY",
+      "difficulty": "EASY",
+      "prompt": "Which open-source operating system kernel was created by Linus Torvalds in 1991 while studying in Helsinki?",
+      "options": [
+        "FreeBSD",
+        "Solaris",
+        "Linux",
+        "Minix"
+      ],
+      "answerToken": "de4f6be3",
+      "explanation": "Linux now powers the vast majority of cloud servers, supercomputers, and Android devices."
+    },
+    {
+      "id": "tec-04",
+      "category": "TECHNOLOGY",
+      "difficulty": "EASY",
+      "prompt": "In which year did Apple unveil and ship the original first-generation iPhone?",
+      "options": [
+        "2005",
+        "2007",
+        "2009",
+        "2010"
+      ],
+      "answerToken": "df4f6956",
+      "explanation": "Steve Jobs introduced the original iPhone in January 2007, and it went on sale in June 2007."
+    },
+    {
+      "id": "tec-05",
+      "category": "TECHNOLOGY",
+      "difficulty": "EASY",
+      "prompt": "What common short-range wireless standard was named after 10th-century Danish King Harald \"Blatand\" Gormsson?",
+      "options": [
+        "Wi-Fi",
+        "Zigbee",
+        "Bluetooth",
+        "Near-Field"
+      ],
+      "answerToken": "dc4f66c7",
+      "explanation": "Engineers chose \"Bluetooth\" because Harald Bluetooth united Scandinavian tribes just as the protocol united devices."
+    },
+    {
+      "id": "tec-06",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "Who wrote the famed 1843 notes containing an algorithm for Charles Babbage’s Analytical Engine, earning recognition as the first computer programmer?",
+      "options": [
+        "Grace Hopper",
+        "Ada Lovelace",
+        "Alan Turing",
+        "Margaret Hamilton"
+      ],
+      "answerToken": "dd4f643b",
+      "explanation": "Ada Lovelace’s Note G computed Bernoulli numbers and envisioned computers processing music and symbols beyond arithmetic."
+    },
+    {
+      "id": "tec-07",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which distributed version-control system was also created by Linus Torvalds in 2005 to manage Linux kernel development?",
+      "options": [
+        "Subversion",
+        "Mercurial",
+        "Git",
+        "Perforce"
+      ],
+      "answerToken": "d24f65ae",
+      "explanation": "Torvalds built the initial working prototype of Git in roughly two weeks in April 2005."
+    },
+    {
+      "id": "tec-08",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "What HTTP response status code indicates \"Not Found\" when a requested resource does not exist on the server?",
+      "options": [
+        "401",
+        "403",
+        "404",
+        "502"
+      ],
+      "answerToken": "234f7a31",
+      "explanation": "404 indicates the server is reachable, whereas the specific URL path has no matching resource."
+    },
+    {
+      "id": "tec-09",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "At which legendary California research center were the graphical user interface, Ethernet, and laser printing pioneered in the 1970s?",
+      "options": [
+        "Bell Labs",
+        "Xerox PARC",
+        "SRI International",
+        "Lincoln Lab"
+      ],
+      "answerToken": "204f7ba0",
+      "explanation": "Xerox Palo Alto Research Center (PARC) developed the Xerox Alto workstation in 1973."
+    },
+    {
+      "id": "tec-10",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "What observation posited in 1965 that the number of transistors on an integrated circuit roughly doubles every two years?",
+      "options": [
+        "Metcalfe’s law",
+        "Amdahl’s law",
+        "Moore’s law",
+        "Shannon’s limit"
+      ],
+      "answerToken": "5d4b9c12",
+      "explanation": "Intel co-founder Gordon Moore originally projected annual doubling in 1965 before revising it to every two years in 1975."
+    },
+    {
+      "id": "tec-11",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which programming language was created in just 10 days in May 1995 by Brendan Eich at Netscape?",
+      "options": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "Ruby"
+      ],
+      "answerToken": "5c4b9ebf",
+      "explanation": "Initially codenamed Mocha and LiveScript, JavaScript became the universal scripting language of web browsers."
+    },
+    {
+      "id": "tec-12",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "In cryptography and network security, what does TLS stand for (the successor to SSL)?",
+      "options": [
+        "Trusted Link Standard",
+        "Transport Layer Security",
+        "Tokenized Ledger System",
+        "Terminal Lock Specification"
+      ],
+      "answerToken": "5f4a6149",
+      "explanation": "TLS encrypts HTTPS traffic in transit between clients and servers."
+    },
+    {
+      "id": "tec-13",
+      "category": "TECHNOLOGY",
+      "difficulty": "MEDIUM",
+      "prompt": "Which IBM chess supercomputer defeated reigning world champion Garry Kasparov in a six-game match in 1997?",
+      "options": [
+        "Watson",
+        "Deep Thought",
+        "Deep Blue",
+        "AlphaZero"
+      ],
+      "answerToken": "5e4a63d8",
+      "explanation": "Deep Blue won the May 1997 rematch 3.5–2.5 by evaluating roughly 200 million chess positions per second."
+    },
+    {
+      "id": "tec-14",
+      "category": "TECHNOLOGY",
+      "difficulty": "HARD",
+      "prompt": "What landmark 2017 research paper by Vaswani et al. introduced the Transformer architecture powering modern large language models?",
+      "options": [
+        "ImageNet Classification",
+        "Attention Is All You Need",
+        "Playing Atari with Deep RL",
+        "Distilling the Knowledge"
+      ],
+      "answerToken": "514b96dc",
+      "explanation": "\"Attention Is All You Need\" replaced recurrent networks with multi-head self-attention."
+    },
+    {
+      "id": "tec-15",
+      "category": "TECHNOLOGY",
+      "difficulty": "HARD",
+      "prompt": "Which Bell Labs computer scientists created the C programming language and the Unix operating system?",
+      "options": [
+        "Vint Cerf and Bob Kahn",
+        "Ken Thompson and Dennis Ritchie",
+        "John Backus and Donald Knuth",
+        "Alan Kay and Douglas Engelbart"
+      ],
+      "answerToken": "504b996a",
+      "explanation": "Thompson and Ritchie received the 1983 Turing Award for developing generic operating systems theory and Unix."
+    },
+    {
+      "id": "tec-16",
+      "category": "TECHNOLOGY",
+      "difficulty": "HARD",
+      "prompt": "In distributed systems, Eric Brewer’s CAP theorem states a networked data store can simultaneously guarantee at most two of Consistency, Availability, and what third property?",
+      "options": [
+        "Persistence",
+        "Partition tolerance",
+        "Parallelism",
+        "Predictability"
+      ],
+      "answerToken": "534b9bf5",
+      "explanation": "When network partitions inevitably occur, engineers must trade off strict linearizable consistency against availability."
+    },
+    {
+      "id": "spo-01",
+      "category": "SPORT",
+      "difficulty": "EASY",
+      "prompt": "How many players from a single team are on the pitch at the start of a standard FIFA soccer match?",
+      "options": [
+        "Nine",
+        "Ten",
+        "Eleven",
+        "Twelve"
+      ],
+      "answerToken": "c27ac194",
+      "explanation": "Each side fields 10 outfield players plus one goalkeeper."
+    },
+    {
+      "id": "spo-02",
+      "category": "SPORT",
+      "difficulty": "EASY",
+      "prompt": "Which Jamaican sprinter holds the men’s 100-meter world record of 9.58 seconds?",
+      "options": [
+        "Yohan Blake",
+        "Asafa Powell",
+        "Usain Bolt",
+        "Carl Lewis"
+      ],
+      "answerToken": "c37aff0a",
+      "explanation": "Usain Bolt set both the 9.58s (100m) and 19.19s (200m) world records at the 2009 Berlin World Championships."
+    },
+    {
+      "id": "spo-03",
+      "category": "SPORT",
+      "difficulty": "EASY",
+      "prompt": "On what court surface is the Wimbledon Championships tennis tournament played?",
+      "options": [
+        "Red clay",
+        "Grass",
+        "Acrylic hardcourt",
+        "Carpet"
+      ],
+      "answerToken": "c07afd7f",
+      "explanation": "Played at the All England Club since 1877, Wimbledon is the only Grand Slam still contested on grass."
+    },
+    {
+      "id": "spo-04",
+      "category": "SPORT",
+      "difficulty": "EASY",
+      "prompt": "What is the exact official distance of a modern marathon race?",
+      "options": [
+        "24.8 miles (40 km)",
+        "26.22 miles (42.195 km)",
+        "28.0 miles (45 km)",
+        "31.07 miles (50 km)"
+      ],
+      "answerToken": "c97ac67a",
+      "explanation": "Standardized from the 1908 London Olympics course between Windsor Castle and White City Stadium, a marathon spans 42.195 km."
+    },
+    {
+      "id": "spo-05",
+      "category": "SPORT",
+      "difficulty": "EASY",
+      "prompt": "In golf, what term describes completing a hole in two strokes fewer than par?",
+      "options": [
+        "Birdie",
+        "Eagle",
+        "Albatross",
+        "Bogey"
+      ],
+      "answerToken": "ce7ac7e8",
+      "explanation": "One under par is a birdie, two under is an eagle, and three under is an albatross."
+    },
+    {
+      "id": "spo-06",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "Which country won the inaugural FIFA Men’s World Cup in 1930 as tournament host?",
+      "options": [
+        "Brazil",
+        "Argentina",
+        "Uruguay",
+        "Italy"
+      ],
+      "answerToken": "cf7ac55d",
+      "explanation": "Uruguay defeated Argentina 4–2 at Montevideo’s Estadio Centenario in July 1930."
+    },
+    {
+      "id": "spo-07",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "In Formula 1, which historic street circuit features the Fairmont Hairpin, Casino Square, and the harbour tunnel?",
+      "options": [
+        "Singapore",
+        "Baku",
+        "Monaco",
+        "Montreal"
+      ],
+      "answerToken": "cc7ac2b0",
+      "explanation": "First run in 1929, the Circuit de Monaco is the shortest and slowest track on the Formula 1 calendar."
+    },
+    {
+      "id": "spo-08",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "What color jersey is worn by the overall general-classification leader during the Tour de France?",
+      "options": [
+        "Polka-dot",
+        "Green",
+        "Yellow",
+        "White"
+      ],
+      "answerToken": "d57acfcf",
+      "explanation": "Introduced in 1919, the maillot jaune (yellow jersey) echoed the yellow newsprint of organizing newspaper L’Auto."
+    },
+    {
+      "id": "spo-09",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "Which NBA franchise shares the all-time record lead with 18 championships after winning the 2024 Finals?",
+      "options": [
+        "Los Angeles Lakers",
+        "Chicago Bulls",
+        "Boston Celtics",
+        "Golden State Warriors"
+      ],
+      "answerToken": "ca7acd3d",
+      "explanation": "Boston captured Banner 18 in June 2024, edging one title ahead of the 17-time champion Lakers."
+    },
+    {
+      "id": "spo-10",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "In Olympic target archery, what is the distance from the shooting line to the target?",
+      "options": [
+        "30 meters",
+        "50 meters",
+        "70 meters",
+        "100 meters"
+      ],
+      "answerToken": "c774382c",
+      "explanation": "Olympic recurve archers shoot at a 122 cm target face set 70 meters away, with a 12.2 cm ten-ring."
+    },
+    {
+      "id": "spo-11",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "What maximum break score can a snooker player achieve in a standard frame without opponent fouls?",
+      "options": [
+        "140",
+        "147",
+        "155",
+        "180"
+      ],
+      "answerToken": "c6743ab9",
+      "explanation": "Potting all 15 reds paired with 15 blacks (120) plus the six colors (27) yields a 147 maximum break."
+    },
+    {
+      "id": "spo-12",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "Which boxer famously defeated undefeated heavyweight champion George Foreman in the 1974 \"Rumble in the Jungle\" in Kinshasa?",
+      "options": [
+        "Joe Frazier",
+        "Larry Holmes",
+        "Muhammad Ali",
+        "Ken Norton"
+      ],
+      "answerToken": "c1743d45",
+      "explanation": "Muhammad Ali used his \"rope-a-dope\" strategy to knock out Foreman in the eighth round."
+    },
+    {
+      "id": "spo-13",
+      "category": "SPORT",
+      "difficulty": "MEDIUM",
+      "prompt": "In baseball, how many outs must a pitcher record without allowing a baserunner to complete a nine-inning perfect game?",
+      "options": [
+        "21",
+        "24",
+        "27",
+        "30"
+      ],
+      "answerToken": "c0743fd7",
+      "explanation": "Three outs per inning across nine innings equals 27 consecutive batters retired."
+    },
+    {
+      "id": "spo-14",
+      "category": "SPORT",
+      "difficulty": "HARD",
+      "prompt": "Which American high jumper revolutionized track and field at the 1968 Mexico City Olympics by clearing the bar backward head-first?",
+      "options": [
+        "Bob Beamon",
+        "Dick Fosbury",
+        "Javier Sotomayor",
+        "Dwight Stones"
+      ],
+      "answerToken": "c3743e62",
+      "explanation": "Dick Fosbury won gold at 2.24m with the \"Fosbury Flop,\" which quickly became the universal technique."
+    },
+    {
+      "id": "spo-15",
+      "category": "SPORT",
+      "difficulty": "HARD",
+      "prompt": "What oldest continually contested international trophy in world sport was first raced around the Isle of Wight in 1851?",
+      "options": [
+        "Davis Cup",
+        "Stanley Cup",
+        "America’s Cup",
+        "Calcutta Cup"
+      ],
+      "answerToken": "c274000d",
+      "explanation": "Named after the schooner America’s 1851 victory, the America’s Cup predates the modern Olympic Games by 45 years."
+    },
+    {
+      "id": "spo-16",
+      "category": "SPORT",
+      "difficulty": "HARD",
+      "prompt": "In Test cricket, which Australian batsman retired in 1948 with a famously unmatched career batting average of 99.94?",
+      "options": [
+        "Shane Warne",
+        "Ricky Ponting",
+        "Don Bradman",
+        "Allan Border"
+      ],
+      "answerToken": "cd74029b",
+      "explanation": "Sir Donald Bradman needed just four runs in his final innings at The Oval to average 100.00, but was bowled for zero."
+    },
+    {
+      "id": "art-01",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "EASY",
+      "prompt": "In which Paris museum does Leonardo da Vinci’s Mona Lisa hang?",
+      "options": [
+        "Musee d’Orsay",
+        "Centre Pompidou",
+        "The Louvre",
+        "Musee de l’Orangerie"
+      ],
+      "answerToken": "81d368d8",
+      "explanation": "Acquired by King Francis I of France, the Mona Lisa has been displayed at the Louvre since 1797."
+    },
+    {
+      "id": "art-02",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "EASY",
+      "prompt": "Which Dutch Post-Impressionist artist painted The Starry Night in 1889?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Vincent van Gogh",
+        "Piet Mondrian"
+      ],
+      "answerToken": "84d36511",
+      "explanation": "Van Gogh painted The Starry Night looking east from his asylum window at Saint-Remy-de-Provence."
+    },
+    {
+      "id": "art-03",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "EASY",
+      "prompt": "In which Spanish city stands Antoni Gaudi’s still-unfinished basilica, the Sagrada Familia?",
+      "options": [
+        "Madrid",
+        "Seville",
+        "Bilbao",
+        "Barcelona"
+      ],
+      "answerToken": "87d367bd",
+      "explanation": "Construction on Barcelona’s Sagrada Familia began in 1882, with Gaudi dedicating over 40 years to the project."
+    },
+    {
+      "id": "art-04",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "EASY",
+      "prompt": "Who painted the ceiling frescoes of the Sistine Chapel between 1508 and 1512?",
+      "options": [
+        "Raphael",
+        "Donatello",
+        "Michelangelo",
+        "Caravaggio"
+      ],
+      "answerToken": "bad360f5",
+      "explanation": "Commissioned by Pope Julius II, Michelangelo painted over 300 figures across the chapel vault."
+    },
+    {
+      "id": "art-05",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "EASY",
+      "prompt": "Which Surrealist painter created The Persistence of Memory, famous for its melting pocket watches?",
+      "options": [
+        "Rene Magritte",
+        "Salvador Dali",
+        "Joan Miro",
+        "Max Ernst"
+      ],
+      "answerToken": "85d36284",
+      "explanation": "Salvador Dali completed the compact 24 × 33 cm oil canvas in 1931; it now resides at MoMA in New York."
+    },
+    {
+      "id": "art-06",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Pablo Picasso painted his monumental anti-war canvas Guernica in response to the 1937 aerial bombing of a town in which region?",
+      "options": [
+        "Catalonia",
+        "Basque Country",
+        "Andalusia",
+        "Normandy"
+      ],
+      "answerToken": "b8cc9fdc",
+      "explanation": "Guernica depicts the devastation of the historic Basque market town during the Spanish Civil War."
+    },
+    {
+      "id": "art-07",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which American architect designed Fallingwater, built cantilevered directly over a waterfall in rural Pennsylvania?",
+      "options": [
+        "Louis Sullivan",
+        "Frank Lloyd Wright",
+        "I. M. Pei",
+        "Philip Johnson"
+      ],
+      "answerToken": "bbcc9e6a",
+      "explanation": "Completed in 1937 for the Kaufmann family, Fallingwater is a landmark of organic architecture."
+    },
+    {
+      "id": "art-08",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Katsushika Hokusai’s famous woodblock print The Great Wave off Kanagawa includes which snow-capped peak in the background?",
+      "options": [
+        "Mount Kita",
+        "Mount Fuji",
+        "Mount Asama",
+        "Mount Ontake"
+      ],
+      "answerToken": "8ed375d2",
+      "explanation": "The Great Wave is the opening print in Hokusai’s series Thirty-Six Views of Mount Fuji (c. 1831)."
+    },
+    {
+      "id": "art-09",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which German design school founded by Walter Gropius in Weimar in 1919 united fine art, craft, and industrial architecture?",
+      "options": [
+        "De Stijl",
+        "Bauhaus",
+        "Wiener Werkstatte",
+        "Secession"
+      ],
+      "answerToken": "89d37460",
+      "explanation": "Closed under Nazi pressure in 1933, the Bauhaus profoundly shaped modern typography, furniture, and architecture."
+    },
+    {
+      "id": "art-10",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which Chinese-American architect designed the glass-and-steel pyramid entrance to the Louvre Museum?",
+      "options": [
+        "Maya Lin",
+        "I. M. Pei",
+        "Zaha Hadid",
+        "Frank Gehry"
+      ],
+      "answerToken": "0cd078c0",
+      "explanation": "Inaugurated in 1989, I. M. Pei’s glass pyramid transformed visitor circulation beneath the Louvre courtyard."
+    },
+    {
+      "id": "art-11",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "In classical Greek architecture, which column order is the simplest, featuring a plain unfluted cushion capital rather than scrolls or acanthus leaves?",
+      "options": [
+        "Ionic",
+        "Corinthian",
+        "Doric",
+        "Composite"
+      ],
+      "answerToken": "0dd07635",
+      "explanation": "The Parthenon in Athens exemplifies the sturdy Doric order; Ionic uses volute scrolls and Corinthian uses acanthus leaves."
+    },
+    {
+      "id": "art-12",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Edward Hopper’s 1942 painting of four figures inside a brightly lit late-night corner diner is titled what?",
+      "options": [
+        "Automat",
+        "Early Sunday Morning",
+        "Nighthawks",
+        "Chop Suey"
+      ],
+      "answerToken": "0ed07dfc",
+      "explanation": "Housed at the Art Institute of Chicago, Nighthawks famously omits any visible exterior door to the diner."
+    },
+    {
+      "id": "art-13",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which ancient Roman temple in Rome still holds the world’s largest unreinforced solid concrete dome, crowned by a central open oculus?",
+      "options": [
+        "Colosseum",
+        "Pantheon",
+        "Basilica of Maxentius",
+        "Temple of Saturn"
+      ],
+      "answerToken": "0fd07b6d",
+      "explanation": "Rebuilt under Emperor Hadrian around 126 CE, the Pantheon’s coffered dome spans 43.3 meters in diameter."
+    },
+    {
+      "id": "art-14",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "HARD",
+      "prompt": "Which Danish architect won the 1957 international competition to design the sail-like shells of the Sydney Opera House?",
+      "options": [
+        "Arne Jacobsen",
+        "Jorn Utzon",
+        "Eero Saarinen",
+        "Alvar Aalto"
+      ],
+      "answerToken": "08d07e16",
+      "explanation": "Jorn Utzon resolved the complex roof geometry by slicing every shell segment from a single uniform sphere."
+    },
+    {
+      "id": "art-15",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "HARD",
+      "prompt": "Which Baroque master pioneered dramatic chiaroscuro (\"tenebrism\") in works such as The Calling of Saint Matthew and Judith Beheading Holofernes?",
+      "options": [
+        "Gian Lorenzo Bernini",
+        "Caravaggio",
+        "Peter Paul Rubens",
+        "Diego Velazquez"
+      ],
+      "answerToken": "09d07f89",
+      "explanation": "Michelangelo Merisi da Caravaggio revolutionized 17th-century painting with stark theatrical lighting and gritty realism."
+    },
+    {
+      "id": "art-16",
+      "category": "ART & ARCHITECTURE",
+      "difficulty": "HARD",
+      "prompt": "In 1917, Marcel Duchamp submitted a porcelain urinal signed \"R. Mutt\" under what title, launching conceptual \"readymade\" art?",
+      "options": [
+        "Bicycle Wheel",
+        "Fountain",
+        "Prelude",
+        "The Bride"
+      ],
+      "answerToken": "0ad04333",
+      "explanation": "Fountain challenged traditional definitions of authorship and craft at the Society of Independent Artists in New York."
+    },
+    {
+      "id": "foo-01",
+      "category": "FOOD & CULTURE",
+      "difficulty": "EASY",
+      "prompt": "Traditional Japanese miso paste is fermented primarily from salt, koji starter, and which legume?",
+      "options": [
+        "Chickpeas",
+        "Lentils",
+        "Soybeans",
+        "Black beans"
+      ],
+      "answerToken": "79c69fc4",
+      "explanation": "Aspergillus oryzae (koji) breaks down cooked soybeans over months or years into savory umami-rich miso."
+    },
+    {
+      "id": "foo-02",
+      "category": "FOOD & CULTURE",
+      "difficulty": "EASY",
+      "prompt": "Which spice—the most expensive in the world by weight—is harvested by hand from the crimson stigmas of Crocus sativus flowers?",
+      "options": [
+        "Cardamom",
+        "Vanilla",
+        "Saffron",
+        "Turmeric"
+      ],
+      "answerToken": "7ec69d3b",
+      "explanation": "Producing a single kilogram of dry saffron requires hand-picking roughly 150,000 crocus blossoms."
+    },
+    {
+      "id": "foo-03",
+      "category": "FOOD & CULTURE",
+      "difficulty": "EASY",
+      "prompt": "From which Italian city did true Neapolitan pizza (Pizza Margherita) originate?",
+      "options": [
+        "Rome",
+        "Milan",
+        "Naples",
+        "Florence"
+      ],
+      "answerToken": "7fc69aad",
+      "explanation": "Bakers in Naples refined flatbread topped with San Marzano tomatoes, mozzarella, and basil in the 18th and 19th centuries."
+    },
+    {
+      "id": "foo-04",
+      "category": "FOOD & CULTURE",
+      "difficulty": "EASY",
+      "prompt": "What primary base ingredient gives Middle Eastern hummus its creamy body alongside tahini, lemon, and garlic?",
+      "options": [
+        "Eggplant",
+        "Chickpeas",
+        "Fava beans",
+        "White kidney beans"
+      ],
+      "answerToken": "44c567a9",
+      "explanation": "In Arabic, the word hummus literally means \"chickpeas.\""
+    },
+    {
+      "id": "foo-05",
+      "category": "FOOD & CULTURE",
+      "difficulty": "EASY",
+      "prompt": "Sushi rice (shari) is seasoned specifically with sugar, salt, and which key acidic ingredient?",
+      "options": [
+        "Lemon juice",
+        "Rice vinegar",
+        "Mirin wine only",
+        "Tamarind"
+      ],
+      "answerToken": "45c5651b",
+      "explanation": "The word sushi refers to the vinegared rice itself rather than raw fish."
+    },
+    {
+      "id": "foo-06",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "By European protected-origin law, sparkling wine may only be labeled \"Champagne\" if produced within the Champagne region of which country?",
+      "options": [
+        "Italy",
+        "Spain",
+        "France",
+        "Switzerland"
+      ],
+      "answerToken": "7ac5628e",
+      "explanation": "Located northeast of Paris, Champagne uses predominantly Chardonnay, Pinot Noir, and Pinot Meunier grapes."
+    },
+    {
+      "id": "foo-07",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What chemical reaction between amino acids and reducing sugars gives seared steak, toasted bread, and roasted coffee their browned crust and savory aroma?",
+      "options": [
+        "Caramelization",
+        "Maillard reaction",
+        "Saponification",
+        "Nixtamalization"
+      ],
+      "answerToken": "7bc560e0",
+      "explanation": "Described by French chemist Louis-Camille Maillard in 1912, it accelerates rapidly above 140 degrees Celsius."
+    },
+    {
+      "id": "foo-08",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Authentic Roman pasta alla carbonara builds its silky sauce without cream using pecorino cheese, black pepper, guanciale, and what binder?",
+      "options": [
+        "Ricotta",
+        "Eggs",
+        "Butter",
+        "Mascarpone"
+      ],
+      "answerToken": "40c56dff",
+      "explanation": "Tempered eggs emulsify with rendered guanciale fat, grated Pecorino Romano, and starchy pasta water."
+    },
+    {
+      "id": "foo-09",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "In Mesoamerican cooking, soaking and cooking dried corn in an alkaline limewater solution to make masa for tortillas is called what?",
+      "options": [
+        "Conching",
+        "Clarification",
+        "Nixtamalization",
+        "Lamination"
+      ],
+      "answerToken": "41c56b6e",
+      "explanation": "Nixtamalization loosens hulls, enables dough formation, and unlocks bioavailable niacin (vitamin B3)."
+    },
+    {
+      "id": "foo-10",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Which country is the world’s largest producer and exporter of coffee beans?",
+      "options": [
+        "Colombia",
+        "Ethiopia",
+        "Vietnam",
+        "Brazil"
+      ],
+      "answerToken": "f2c18fde",
+      "explanation": "Brazil has led global coffee production for over 150 years, supplying roughly a third of the world’s beans."
+    },
+    {
+      "id": "foo-11",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "In French pastry, folding cold butter repeatedly into dough to create hundreds of flaky alternating layers for croissants is known as what?",
+      "options": [
+        "Proofing",
+        "Lamination",
+        "Tempering",
+        "Blind baking"
+      ],
+      "answerToken": "fdc18e6a",
+      "explanation": "Steam released from thin butter layers during baking puffs laminated dough into crisp honeycomb strata."
+    },
+    {
+      "id": "foo-12",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "Kimchi, the salted and fermented vegetable staple central to Korean cuisine, is most commonly made with Korean radish or which cabbage?",
+      "options": [
+        "Savoy cabbage",
+        "Red cabbage",
+        "Napa cabbage",
+        "Bok choy"
+      ],
+      "answerToken": "fcc190f6",
+      "explanation": "Baechu-kimchi seasons napa cabbage with gochugaru chili flakes, garlic, ginger, and salted seafood aromatics."
+    },
+    {
+      "id": "foo-13",
+      "category": "FOOD & CULTURE",
+      "difficulty": "MEDIUM",
+      "prompt": "What scale conceived by an American pharmacist in 1912 measures the pungency (capsaicin concentration) of chili peppers?",
+      "options": [
+        "Brix scale",
+        "Scoville scale",
+        "Plato scale",
+        "Lovibond scale"
+      ],
+      "answerToken": "ffc19287",
+      "explanation": "Wilbur Scoville originally measured how many dilutions of sugar water were needed to mask a pepper’s heat."
+    },
+    {
+      "id": "foo-14",
+      "category": "FOOD & CULTURE",
+      "difficulty": "HARD",
+      "prompt": "Which Japanese chemist isolated glutamate from kombu seaweed broth in 1908 and coined the fifth basic taste, \"umami\"?",
+      "options": [
+        "Jokichi Takamine",
+        "Kikunae Ikeda",
+        "Momofuku Ando",
+        "Akira Endo"
+      ],
+      "answerToken": "fec19511",
+      "explanation": "Tokyo Imperial University professor Kikunae Ikeda identified glutamic acid as the savory compound behind dashi."
+    },
+    {
+      "id": "foo-15",
+      "category": "FOOD & CULTURE",
+      "difficulty": "HARD",
+      "prompt": "In 1855, Emperor Napoleon III commissioned the famous Official Classification of Grand Cru wines ahead of the Paris Universal Exposition for which French region?",
+      "options": [
+        "Burgundy",
+        "Rhone Valley",
+        "Bordeaux",
+        "Loire Valley"
+      ],
+      "answerToken": "f9c197bf",
+      "explanation": "Brokers ranked Medoc chateaux into five growths—led originally by Lafite, Latour, Margaux, and Haut-Brion."
+    },
+    {
+      "id": "foo-16",
+      "category": "FOOD & CULTURE",
+      "difficulty": "HARD",
+      "prompt": "Which botanical species of coffee accounts for roughly 60 percent of global production and grows best at higher mountain altitudes?",
+      "options": [
+        "Coffea canephora",
+        "Coffea arabica",
+        "Coffea liberica",
+        "Coffea excelsa"
+      ],
+      "answerToken": "f8c1964a",
+      "explanation": "Originating in the highlands of Ethiopia, Coffea arabica is prized for sweeter, more complex aromatics than lowland Robusta (Coffea canephora)."
+    }
+  ]
+}
