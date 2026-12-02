@@ -121,9 +121,8 @@ export function getDailyQuestions(dateKey: string): RawTriviaQuestion[] {
   };
 
   const targetMix: Array<{ tier: DifficultyTier; count: number }> = [
-    { tier: 'EASY', count: 3 },
-    { tier: 'MEDIUM', count: 5 },
-    { tier: 'HARD', count: 2 },
+    { tier: 'EASY', count: 6 },
+    { tier: 'MEDIUM', count: 4 },
   ];
 
   const picked: RawTriviaQuestion[] = [];

@@ -11,12 +11,13 @@ function getAudioContextClass(): AudioContextConstructor | null {
 class EscalationSoundEngine {
   private ctx: AudioContext | null = null;
   private masterGain: GainNode | null = null;
-  private ambientGain: GainNode | null = null;
-  private ambientFilter: BiquadFilterNode | null = null;
-  private ambientStarted = false;
+  private musicTimerId: number | null = null;
+  private musicStep = 0;
+  private musicStarted = false;
   private muted: boolean = loadMutedPreference();
   private lastSliderTickMs = 0;
   private visibilityBound = false;
+  private ladderRung = 0;
 
   public isMuted(): boolean {
     return this.muted;
@@ -73,8 +74,8 @@ class EscalationSoundEngine {
         void this.ctx.resume();
       }
 
-      if (!this.ambientStarted && this.ctx && this.masterGain) {
-        this.startAmbientBed();
+      if (!this.musicStarted && this.ctx && this.masterGain) {
+        this.startMusicLoop();
       }
     } catch {
       // Gracefully degrade if Web Audio is blocked
@@ -97,68 +98,94 @@ class EscalationSoundEngine {
     });
   }
 
-  private startAmbientBed(): void {
-    if (!this.ctx || !this.masterGain || this.ambientStarted) return;
-    this.ambientStarted = true;
+  /**
+   * Plays a cozy, zero-buzz retro pixel chiptune music-box loop in D major pentatonic
+   * (4-bar progression: Dmaj7 -> Bm7 -> Gmaj7 -> A6) using short plucked notes.
+   */
+  private startMusicLoop(): void {
+    if (this.musicStarted || typeof window === 'undefined') return;
+    this.musicStarted = true;
 
-    const now = this.ctx.currentTime;
+    // 4 chords x 8 eighth-note steps = 32-step gentle retro melody loop
+    // Frequencies (Hz): warm mid-register notes that sound clean on laptop & phone speakers
+    const chords: Array<{ bass: number; arp: number[] }> = [
+      // Bar 1: Dmaj7 (D3 bass, D4 F#4 A4 C#5 A4 F#4 E5 A4)
+      { bass: 146.83, arp: [293.66, 369.99, 440.0, 554.37, 440.0, 369.99, 659.25, 440.0] },
+      // Bar 2: Bm7 (B2 bass, B3 D4 F#4 A4 F#4 D4 E4 F#4)
+      { bass: 123.47, arp: [246.94, 293.66, 369.99, 440.0, 369.99, 293.66, 329.63, 369.99] },
+      // Bar 3: Gmaj7 (G3 bass, G4 B4 D5 F#5 D5 B4 A4 B4)
+      { bass: 196.0, arp: [392.0, 493.88, 587.33, 739.99, 587.33, 493.88, 440.0, 493.88] },
+      // Bar 4: A6 (A2 bass, A3 C#4 E4 F#4 E4 C#4 D4 E4)
+      { bass: 110.0, arp: [220.0, 277.18, 329.63, 369.99, 329.63, 277.18, 293.66, 329.63] },
+    ];
 
-    const filter = this.ctx.createBiquadFilter();
-    filter.type = 'lowpass';
-    filter.frequency.setValueAtTime(240, now);
-    filter.Q.setValueAtTime(1.2, now);
+    const triggerPluck = (
+      freq: number,
+      volume: number,
+      durationSec: number,
+      wave: OscillatorType,
+    ) => {
+      if (!this.ctx || !this.masterGain || this.muted || this.ctx.state !== 'running') {
+        return;
+      }
+      const now = this.ctx.currentTime;
+      const osc = this.ctx.createOscillator();
+      const filter = this.ctx.createBiquadFilter();
+      const gain = this.ctx.createGain();
 
-    const ambGain = this.ctx.createGain();
-    ambGain.gain.setValueAtTime(0.0001, now);
-    ambGain.gain.linearRampToValueAtTime(0.032, now + 1.8);
+      osc.type = wave;
+      osc.frequency.setValueAtTime(freq, now);
 
-    // Subtle dark D2 + A2 fifth drone
-    const oscRoot = this.ctx.createOscillator();
-    oscRoot.type = 'sine';
-    oscRoot.frequency.setValueAtTime(73.42, now); // D2
+      filter.type = 'lowpass';
+      filter.frequency.setValueAtTime(1400 + this.ladderRung * 80, now);
 
-    const oscFifth = this.ctx.createOscillator();
-    oscFifth.type = 'triangle';
-    oscFifth.frequency.setValueAtTime(110.0, now); // A2
-    oscFifth.detune.setValueAtTime(4, now);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(volume, now + 0.014);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
 
-    const fifthTrim = this.ctx.createGain();
-    fifthTrim.gain.setValueAtTime(0.42, now);
+      osc.connect(filter);
+      filter.connect(gain);
+      gain.connect(this.masterGain);
 
-    // Ultra-slow filter breathing LFO (0.07 Hz)
-    const lfo = this.ctx.createOscillator();
-    lfo.type = 'sine';
-    lfo.frequency.setValueAtTime(0.07, now);
-    const lfoDepth = this.ctx.createGain();
-    lfoDepth.gain.setValueAtTime(55, now);
+      osc.start(now);
+      osc.stop(now + durationSec + 0.02);
+    };
 
-    lfo.connect(lfoDepth);
-    lfoDepth.connect(filter.frequency);
+    const tick = () => {
+      if (typeof document !== 'undefined' && document.hidden) return;
+      if (!this.ctx || this.muted || this.ctx.state !== 'running') return;
 
-    oscRoot.connect(filter);
-    oscFifth.connect(fifthTrim);
-    fifthTrim.connect(filter);
+      const barIdx = Math.floor(this.musicStep / 8) % chords.length;
+      const beatIdx = this.musicStep % 8;
+      const bar = chords[barIdx];
 
-    filter.connect(ambGain);
-    ambGain.connect(this.masterGain);
+      // Gentle retro music-box lead pluck
+      const leadFreq = bar.arp[beatIdx];
+      const accent = beatIdx === 0 || beatIdx === 4 ? 0.032 : 0.022;
+      triggerPluck(leadFreq, accent, 0.28, 'triangle');
 
-    oscRoot.start(now);
-    oscFifth.start(now);
-    lfo.start(now);
+      // Soft warm plucked bass on beat 0 and beat 4 (no continuous buzz!)
+      if (beatIdx === 0 || beatIdx === 4) {
+        triggerPluck(bar.bass, 0.026, 0.36, 'sine');
+      }
 
-    this.ambientFilter = filter;
-    this.ambientGain = ambGain;
+      this.musicStep = (this.musicStep + 1) % 32;
+    };
+
+    // ~96 BPM eighth-note pulse (310ms)
+    this.musicTimerId = window.setInterval(tick, 310);
+    tick();
   }
 
-  /**
-   * Gently opens the ambient low-pass filter as the player climbs higher rungs.
-   */
   public setLadderRung(questionIndex: number): void {
-    if (!this.ctx || !this.ambientFilter || !this.ambientGain) return;
-    const now = this.ctx.currentTime;
-    const clampedRung = Math.max(0, Math.min(9, questionIndex));
-    const targetCutoff = 220 + clampedRung * 18;
-    this.ambientFilter.frequency.setTargetAtTime(targetCutoff, now, 0.4);
+    this.ladderRung = Math.max(0, Math.min(9, questionIndex));
+  }
+
+  public dispose(): void {
+    if (this.musicTimerId !== null) {
+      window.clearInterval(this.musicTimerId);
+      this.musicTimerId = null;
+    }
   }
 
   private ensureReady(): AudioContext | null {

@@ -132,19 +132,22 @@ function loadOrInitPool() {
   return [...seedBank.questions];
 }
 
-async function fetchTriviaBatch(apiCategory, limit = 50) {
-  const url = `https://the-trivia-api.com/v2/questions?limit=${limit}&categories=${encodeURIComponent(apiCategory)}&types=text_choice`;
+async function fetchTriviaBatch(apiCategory, difficulty, limit = 50) {
+  const url = `https://the-trivia-api.com/v2/questions?limit=${limit}&categories=${encodeURIComponent(apiCategory)}&difficulties=${encodeURIComponent(difficulty)}&types=text_choice`;
   const res = await fetch(url, {
     headers: { Accept: 'application/json' },
   });
   if (!res.ok) {
-    throw new Error(`Trivia API HTTP ${res.status} for ${apiCategory}`);
+    throw new Error(`Trivia API HTTP ${res.status} for ${apiCategory}/${difficulty}`);
   }
   return res.json();
 }
 
 function convertApiQuestion(item) {
   if (!item || item.isNiche) return null;
+  const diff = mapDifficulty(item.difficulty);
+  if (diff === 'HARD') return null;
+
   const prompt = item.question?.text?.trim();
   const correct = item.correctAnswer?.trim();
   const incorrect = Array.isArray(item.incorrectAnswers)
@@ -168,7 +171,7 @@ function convertApiQuestion(item) {
   return {
     id,
     category: mapApiCategory(item.category, item.tags),
-    difficulty: mapDifficulty(item.difficulty),
+    difficulty: diff,
     prompt,
     options,
     answerToken: encodeAnswerToken(id, correctIndex),
@@ -193,16 +196,16 @@ async function topUpPoolFromTriviaApi(pool, minFreshNeeded) {
     'general_knowledge',
   ];
 
-  let added = 0;
-  let round = 0;
-  const maxRounds = 4;
+  // Fetch EASY heavily first, then MEDIUM — zero HARD questions
+  const difficultyPlan = ['easy', 'easy', 'medium', 'easy', 'medium'];
 
-  while (added < minFreshNeeded && round < maxRounds) {
-    round += 1;
+  let added = 0;
+  for (const diff of difficultyPlan) {
+    if (added >= minFreshNeeded) break;
     for (const apiCat of apiCategories) {
       if (added >= minFreshNeeded) break;
       try {
-        const batch = await fetchTriviaBatch(apiCat, 50);
+        const batch = await fetchTriviaBatch(apiCat, diff, 50);
         for (const item of batch) {
           const converted = convertApiQuestion(item);
           if (!converted) continue;
@@ -214,7 +217,7 @@ async function topUpPoolFromTriviaApi(pool, minFreshNeeded) {
           added += 1;
         }
       } catch (err) {
-        console.warn(`Warning: failed batch for ${apiCat}: ${err.message}`);
+        console.warn(`Warning: failed batch for ${apiCat}/${diff}: ${err.message}`);
       }
     }
   }
@@ -254,11 +257,15 @@ function addMonths(yearMonth, delta) {
 function selectDailyTen(dateKey, pool, history) {
   const rng = createSeededRng(`schedule_v1::${dateKey}`);
 
+  // Prefer approachable EASY + MEDIUM questions (skip HARD)
+  const approachablePool = pool.filter((q) => q.difficulty !== 'HARD');
+  const workingPool = approachablePool.length >= QUESTIONS_PER_DAY ? approachablePool : pool;
+
   // Split pool into never-used vs eligible-recycled (last used >= 150 days ago)
   const neverUsed = [];
   const eligibleRecycled = [];
 
-  for (const q of pool) {
+  for (const q of workingPool) {
     const lastDate = history[q.id];
     if (!lastDate) {
       neverUsed.push(q);
@@ -272,7 +279,23 @@ function selectDailyTen(dateKey, pool, history) {
     .sort((a, b) => b.ageDays - a.ageDays)
     .map((x) => x.question);
 
-  const freshPool = seededShuffle(neverUsed, rng);
+  // Favor ~65% EASY + ~35% MEDIUM in each daily run so players feel confident & rewarded
+  const freshEasy = seededShuffle(
+    neverUsed.filter((q) => q.difficulty === 'EASY'),
+    rng,
+  );
+  const freshMedium = seededShuffle(
+    neverUsed.filter((q) => q.difficulty !== 'EASY'),
+    rng,
+  );
+  const freshPool = [];
+  let eIdx = 0;
+  let mIdx = 0;
+  while (eIdx < freshEasy.length || mIdx < freshMedium.length) {
+    if (eIdx < freshEasy.length) freshPool.push(freshEasy[eIdx++]);
+    if (eIdx < freshEasy.length) freshPool.push(freshEasy[eIdx++]);
+    if (mIdx < freshMedium.length) freshPool.push(freshMedium[mIdx++]);
+  }
 
   // Target: up to 1-2 recycled questions ONLY when recycled >= 150 days old exist,
   // and at least 8-9 brand-new questions whenever available.
@@ -337,6 +360,7 @@ async function main() {
   const monthsCountArg = args.find((a) => a.startsWith('--months='));
   const monthsAhead = monthsCountArg ? Number.parseInt(monthsCountArg.split('=')[1], 10) : 3;
   const skipFetch = args.includes('--no-fetch');
+  const freshRebuild = args.includes('--fresh');
 
   const now = new Date();
   const defaultMonth = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, '0')}`;
@@ -350,7 +374,16 @@ async function main() {
   fs.mkdirSync(path.dirname(POOL_PATH), { recursive: true });
   fs.mkdirSync(DAILY_DIR, { recursive: true });
 
-  const pool = loadOrInitPool();
+  if (freshRebuild) {
+    if (fs.existsSync(POOL_PATH)) fs.unlinkSync(POOL_PATH);
+    if (fs.existsSync(HISTORY_PATH)) fs.unlinkSync(HISTORY_PATH);
+    for (const ym of targetMonths) {
+      const fp = path.join(DAILY_DIR, `${ym}.json`);
+      if (fs.existsSync(fp)) fs.unlinkSync(fp);
+    }
+  }
+
+  const pool = loadOrInitPool().filter((q) => q.difficulty !== 'HARD');
   const history = readJsonIfExists(HISTORY_PATH, {});
 
   // Count how many unscheduled days exist across target months
